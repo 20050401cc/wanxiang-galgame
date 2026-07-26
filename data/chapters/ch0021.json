@@ -111,8 +111,8 @@
     {
       "id": "ch0021_b0013",
       "text": "陆沉渊淡淡道：“让开。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -138,7 +138,7 @@
       "id": "ch0021_b0016",
       "text": "“外门来的废物，还以为自己是少主？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -148,7 +148,7 @@
       "id": "ch0021_b0017",
       "text": "“你父亲陆镇南再有名，也管不到宗门杂役院。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -181,8 +181,8 @@
     {
       "id": "ch0021_b0021",
       "text": "陆沉渊道：“宗规第三卷，杂役条，第四十一款：杂役月供由执事堂按名册发放，私扣者按夺供论，轻则罚十倍贡献，重则逐出宗门。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -191,8 +191,8 @@
     {
       "id": "ch0021_b0022",
       "text": "周魁脸上的笑僵了一瞬，随即嗤笑：“宗规？你拿宗规压我？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -257,7 +257,7 @@
     {
       "id": "ch0021_b0030",
       "text": "周魁低声道：“陆沉渊，你今日完成三百六十贡献，我承认你有点本事。但这里夜深人静，摔断几根骨头，执事堂不会来问。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_mission_panel",
       "characters": [
@@ -370,7 +370,7 @@
       "id": "ch0021_b0043",
       "text": "“我本来只想睡一觉。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -450,7 +450,7 @@
       "id": "ch0021_b0052",
       "text": "“并肩！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -475,8 +475,8 @@
     {
       "id": "ch0021_b0055",
       "text": "剑魂在剑中低笑：“用它杀这些人有些浪费，但用来立规矩，倒也不错。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -574,7 +574,7 @@
       "id": "ch0021_b0067",
       "text": "“伤人？”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": []
     },
@@ -633,8 +633,8 @@
     {
       "id": "ch0021_b0074",
       "text": "陆沉渊道，“我只是在等账目自己走到我面前。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -774,7 +774,7 @@
       "id": "ch0021_b0090",
       "text": "“第二，贡献私收多少？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -782,7 +782,7 @@
       "id": "ch0021_b0091",
       "text": "“每人每月二十到五十不等。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -815,15 +815,15 @@
     {
       "id": "ch0021_b0095",
       "text": "那头目脸色惨白，立刻道：“赵岳身边的人传话，说你进了杂役院，身上所有东西都可以拿，尤其是今日从库房带出的剑。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": []
     },
     {
       "id": "ch0021_b0096",
       "text": "周魁怒道：“闭嘴！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_mission_panel",
       "characters": []
@@ -894,7 +894,7 @@
       "id": "ch0021_b0104",
       "text": "“我只说一次。今日不拿，以后也不用拿。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -1119,8 +1119,8 @@
     {
       "id": "ch0021_b0131",
       "text": "陆沉渊取出贡献牌，冷声道：“明早，周魁等人随我去执事堂自报。该罚贡献，罚贡献；该降职，降职。谁敢逃，按畏罪论。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"

@@ -62,7 +62,7 @@
       "id": "ch0007_b0007",
       "text": "“沉渊来了。”他笑道，“今日设宴，一是庆你大比胜出，二是族中有些旧事，也该趁诸位族老在场，好好理一理。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -125,8 +125,8 @@
     {
       "id": "ch0007_b0014",
       "text": "“林家也来观礼？”陆沉渊淡淡道。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -135,8 +135,8 @@
     {
       "id": "ch0007_b0015",
       "text": "陆承远笑容不变：“清雪侄女与我陆家渊源不浅。今日族中议少主之位，她旁听一二，也算见证。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -147,8 +147,8 @@
     {
       "id": "ch0007_b0016",
       "text": "林怀岳轻咳一声：“陆家内部之事，林家自然不会插手。只是清雪小姐将来要入天玄书院，青岚城几大家族之间的秩序，总不能因一枚少主令乱了分寸。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -226,8 +226,8 @@
     {
       "id": "ch0007_b0025",
       "text": "三族老陆景山沉声道：“沉渊，慎言！林家是客。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -244,8 +244,8 @@
     {
       "id": "ch0007_b0027",
       "text": "陆承远放下酒盏，声音温和了些：“沉渊，你误会了。你父亲失踪多年，你年少失恃，族中念旧情，才一直留着少主令。但这次大比虽胜，你毕竟根基浅薄，心性又过于锋锐。少主令关乎陆家产业与调兵权，不该被一时意气掌控。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -296,7 +296,7 @@
       "id": "ch0007_b0032",
       "text": "“放肆！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -354,7 +354,7 @@
       "id": "ch0007_b0038",
       "text": "“账面入族库，不过三千灵石。剩下的，去了二房私库。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -369,8 +369,8 @@
     {
       "id": "ch0007_b0040",
       "text": "陆承远眼底寒光一闪，随即笑道：“一本来路不明的账册，也能作证？沉渊，你若想争产业，大可明说，何必伪造证据，污蔑长辈？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -380,7 +380,7 @@
       "id": "ch0007_b0041",
       "text": "“伪造？”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "管事",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -406,7 +406,7 @@
       "id": "ch0007_b0044",
       "text": "“老奴陆和，曾管药阁暗库。”他声音发颤，“二爷命我改账，抽走大房产业收益，又从黑市购入爆血丹，供陆川少爷大比使用。老奴若有半句虚言，愿受族规剜舌之刑！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "老者",
       "background": "rebirth_room",
       "characters": [
         "lu_chuan",
@@ -416,8 +416,8 @@
     {
       "id": "ch0007_b0045",
       "text": "陆川猛地站起：“你胡说！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -462,7 +462,7 @@
     {
       "id": "ch0007_b0050",
       "text": "众人目光投来，他不好装聋，只能淡淡道：“确有几分相似。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -491,7 +491,7 @@
       "id": "ch0007_b0053",
       "text": "“就算陆川用丹有错，也不代表二房侵占产业。”他道，“年轻人争胜心切，难免犯错。族规有罚，但少主之位牵涉陆家未来，你今日咄咄逼人，更证明你心性不足。”",
       "kind": "dialogue",
-      "speaker": "陆川",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -501,7 +501,7 @@
     {
       "id": "ch0007_b0054",
       "text": "五族老立刻接话：“不错。少主令应交族老会暂管。至于产业，待查清后再议。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": [
@@ -560,7 +560,7 @@
       "id": "ch0007_b0060",
       "text": "“族规第四卷，第七条。”他继续道，“代管嫡系产业者，须每年封账入库，由族长、三名族老、产业原主共同验印。无原主验印者，收益不得转移。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -576,7 +576,7 @@
       "id": "ch0007_b0062",
       "text": "“我父亲失踪，我是唯一继承人。五年封账，可有我的验印？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -591,8 +591,8 @@
     {
       "id": "ch0007_b0064",
       "text": "陆承远冷冷道：“你当年不过十岁。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -602,7 +602,7 @@
       "id": "ch0007_b0065",
       "text": "“十岁便不是人？”陆沉渊问，“陆家族规写的是原主或继承人，不写年岁。你们不让我验印，是怜我年幼，还是怕我看懂？”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -611,8 +611,8 @@
     {
       "id": "ch0007_b0066",
       "text": "有年轻子弟忍不住低声道：“他说得好像没错……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "clan_stage",
       "characters": []
     },
@@ -719,8 +719,8 @@
     {
       "id": "ch0007_b0078",
       "text": "五族老脸色大变：“陆沉渊，你太过了！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -730,7 +730,7 @@
       "id": "ch0007_b0079",
       "text": "“过？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -768,7 +768,7 @@
       "id": "ch0007_b0083",
       "text": "“陆家大比，陆川服爆血丹败于我手。祖祠之中，镇天玄骨认我为主。药阁账册，管事人证俱在。族规在此，少主令在此。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "sacrifice_hall",
       "characters": [
         "lu_chenyuan",
@@ -787,7 +787,7 @@
       "id": "ch0007_b0085",
       "text": "“诸位今日若觉得我不配，那便请一人出来，按陆家规矩，与我同阶一战。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "clan_stage",
       "characters": []
     },
@@ -882,8 +882,8 @@
     {
       "id": "ch0007_b0096",
       "text": "他站起身，拍了拍手：“好，好一个陆家少主。沉渊，你能记族规，能镇同辈，二叔很欣慰。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -902,7 +902,7 @@
       "id": "ch0007_b0098",
       "text": "“南街药铺、城西灵田，先归还你名下。至于玄铁矿脉牵涉外账，三日内二房补齐账册。另拨灵石五千，开脉丹一百，淬体药材三百斤，算作这几年代管亏欠的先行补偿。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -933,8 +933,8 @@
     {
       "id": "ch0007_b0102",
       "text": "陆承远看着陆沉渊，笑意却越发森寒：“但你既然执掌少主令，也该担起少主责任。陆家不养只会翻旧账的人。三日后，生死台开。二房陆峥，向你请战。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan",
@@ -952,7 +952,7 @@
     {
       "id": "ch0007_b0104",
       "text": "他身形如枪，眉骨锋利，声音沙哑：“陆沉渊，你敢接吗？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
@@ -972,8 +972,8 @@
     {
       "id": "ch0007_b0106",
       "text": "林怀岳也笑了：“陆家少主若能连胜同辈，林家自然无话可说。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1001,8 +1001,8 @@
     {
       "id": "ch0007_b0109",
       "text": "陆承远缓缓道：“族规允许少主拒战。只是拒战之后，少主令是否还能服众，就要另议了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -1056,8 +1056,8 @@
     {
       "id": "ch0007_b0115",
       "text": "陆峥眼中杀机一闪：“希望你到时还能笑得出来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },

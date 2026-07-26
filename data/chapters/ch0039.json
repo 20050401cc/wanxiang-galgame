@@ -190,7 +190,7 @@
       "id": "ch0039_b0023",
       "text": "“以阵开天，需要多少代价？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -338,7 +338,7 @@
       "id": "ch0039_b0041",
       "text": "“长老呢？外面的长老为什么不开门？”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -562,14 +562,14 @@
       "id": "ch0039_b0068",
       "text": "“玄烬。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
     {
       "id": "ch0039_b0069",
       "text": "残剑剑魂低哑开口：“小子，你这是要拿本剑当门栓？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
@@ -578,7 +578,7 @@
       "id": "ch0039_b0070",
       "text": "“暂时。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -586,7 +586,7 @@
       "id": "ch0039_b0071",
       "text": "“暂时也疼。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -594,7 +594,7 @@
       "id": "ch0039_b0072",
       "text": "“记账。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -692,7 +692,7 @@
       "id": "ch0039_b0084",
       "text": "“他在开出口！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -700,7 +700,7 @@
       "id": "ch0039_b0085",
       "text": "“可那里是核心区，过去会不会被他杀？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -734,7 +734,7 @@
       "id": "ch0039_b0089",
       "text": "“陆师兄！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -768,7 +768,7 @@
       "id": "ch0039_b0093",
       "text": "“出去后，按我先前说的做。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -809,16 +809,16 @@
     {
       "id": "ch0039_b0098",
       "text": "一名百川谷女弟子低声道：“陆公子，我们曾误信谣言，方才……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0039_b0099",
       "text": "陆沉渊道：“出去后说实话。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -827,8 +827,8 @@
     {
       "id": "ch0039_b0100",
       "text": "女弟子一怔，随即郑重道：“我百川谷弟子愿作证。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -942,7 +942,7 @@
       "id": "ch0039_b0113",
       "text": "“你呢？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -993,8 +993,8 @@
     {
       "id": "ch0039_b0119",
       "text": "她低声道：“我会作证。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1070,7 +1070,7 @@
       "id": "ch0039_b0127",
       "text": "“是。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1132,15 +1132,15 @@
       "id": "ch0039_b0134",
       "text": "“他在救人？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "sect_trial_realm",
       "characters": []
     },
     {
       "id": "ch0039_b0135",
       "text": "随从低头道：“是。各宗弟子都往他那边去了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1156,7 +1156,7 @@
       "id": "ch0039_b0137",
       "text": "“救得越多，越好。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1171,7 +1171,7 @@
     {
       "id": "ch0039_b0139",
       "text": "秦无极道：“秘境核心被取，外宗执阵者死绝，秦氏暗阵残盘在他脚下，所有人又都由他送出秘境。出去之后，谁会相信这是救人，而不是他借禁区邪阵操控众人？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
@@ -1340,7 +1340,7 @@
       "id": "ch0039_b0159",
       "text": "“小子，还不出来？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -1468,7 +1468,7 @@
       "id": "ch0039_b0174",
       "text": "“接剑！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1572,7 +1572,7 @@
       "id": "ch0039_b0186",
       "text": "“陆沉渊，你可知罪？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1616,7 +1616,7 @@
       "id": "ch0039_b0191",
       "text": "“终于开始了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     }

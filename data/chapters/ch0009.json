@@ -78,7 +78,7 @@
       "id": "ch0009_b0009",
       "text": "“陆峥已经半步凝脉了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -86,7 +86,7 @@
       "id": "ch0009_b0010",
       "text": "“听说他早就开脉圆满，只差临门一脚，连青岚宗都看中了他。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -94,7 +94,7 @@
       "id": "ch0009_b0011",
       "text": "“陆沉渊再能打，也不过刚把开脉境撑起来。三日时间，难道还能跨过凝脉门槛？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -104,7 +104,7 @@
       "id": "ch0009_b0012",
       "text": "“他这次怕是真要死在台上。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -170,8 +170,8 @@
     {
       "id": "ch0009_b0020",
       "text": "陆峥抬眼，看向台下尚未出现的陆沉渊，嘴角一勾：“少主不会不敢来了吧？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -189,7 +189,7 @@
       "id": "ch0009_b0022",
       "text": "“他敢撕账册，敢顶撞二爷，怎么不敢上台？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -199,7 +199,7 @@
       "id": "ch0009_b0023",
       "text": "“也许昨夜就已经收拾东西逃出青岚城了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -207,7 +207,7 @@
       "id": "ch0009_b0024",
       "text": "“逃？生死约立在祖祠前，他若逃了，主脉还有脸执掌陆家？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "clan_stage",
       "characters": []
     },
@@ -364,8 +364,8 @@
     {
       "id": "ch0009_b0042",
       "text": "陆峥看着他，眼中杀意终于不再遮掩：“陆沉渊，你真敢来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -374,8 +374,8 @@
     {
       "id": "ch0009_b0043",
       "text": "“你都敢站上来，我为何不敢？”陆沉渊淡声道。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -384,7 +384,7 @@
     {
       "id": "ch0009_b0044",
       "text": "陆峥冷笑：“三日前家宴，你凭几句账册，坏我二房大局。今日，我会让你明白，嘴皮子再利，也挡不住刀。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": []
@@ -392,8 +392,8 @@
     {
       "id": "ch0009_b0045",
       "text": "陆沉渊扫了一眼他腰间长刀：“刀不错。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -436,8 +436,8 @@
     {
       "id": "ch0009_b0050",
       "text": "陆峥很快笑了：“死到临头，还在看刀？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -462,8 +462,8 @@
     {
       "id": "ch0009_b0053",
       "text": "台下立刻有人惊呼：“青岚宗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -471,7 +471,7 @@
       "id": "ch0009_b0054",
       "text": "“那云纹确实像青岚宗外门兵器上的印记。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -479,15 +479,15 @@
       "id": "ch0009_b0055",
       "text": "“陆峥不是还没入宗吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0009_b0056",
       "text": "陆承远冷声开口：“沉渊，生死台上少逞口舌。青岚宗惜才，赠一柄刀，有何不可？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -514,8 +514,8 @@
     {
       "id": "ch0009_b0059",
       "text": "陆沉渊继续道：“拿出来吧。否则等我打碎你的衣襟，掉出来就不好看了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -543,7 +543,7 @@
       "id": "ch0009_b0062",
       "text": "“你既然想看，我便让你看个明白。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -583,7 +583,7 @@
       "id": "ch0009_b0067",
       "text": "“可陆家子弟入宗，按族规必须由家主堂登记，资源分配也要过族账。他怎么能私下拿令？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -591,7 +591,7 @@
       "id": "ch0009_b0068",
       "text": "“二房这是绕过家族，自己把人送进青岚宗了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -636,8 +636,8 @@
     {
       "id": "ch0009_b0073",
       "text": "他将令牌高高举起，眼神倨傲：“不错，我已得青岚宗许长老赏识，半月后便入外门。陆沉渊，你以为少主之名很值钱？出了陆家，你不过是一个被主脉旧名吊着的废物。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -711,7 +711,7 @@
       "id": "ch0009_b0081",
       "text": "“生死约已立。上台者，胜负由命。若一方认输，须得另一方允准。若有外人插手，以叛族论处。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -761,7 +761,7 @@
       "id": "ch0009_b0087",
       "text": "“青岚断风刀！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -836,16 +836,16 @@
     {
       "id": "ch0009_b0096",
       "text": "陆峥冷笑：“只会躲？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0009_b0097",
       "text": "陆沉渊看着那道刀痕，语气平静：“青岚断风刀第一式，借风开刃。许长老教你的？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -854,8 +854,8 @@
     {
       "id": "ch0009_b0098",
       "text": "陆峥眼神一变：“你怎么知道许长老？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -889,7 +889,7 @@
       "id": "ch0009_b0102",
       "text": "“这哪里是赠刀？这分明是私下授武！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -897,7 +897,7 @@
       "id": "ch0009_b0103",
       "text": "“陆家子弟未入宗便受外宗长老私授武技，二房到底给了什么好处？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -905,15 +905,15 @@
       "id": "ch0009_b0104",
       "text": "“难怪药阁账册对不上，难怪主脉产业年年亏空。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0009_b0105",
       "text": "陆承远猛地拍案：“闭嘴！生死台上，胜负未分，谁敢扰乱族规？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1015,7 +1015,7 @@
       "id": "ch0009_b0117",
       "text": "“陆沉渊，你不是很会审账吗？躲什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1024,8 +1024,8 @@
     {
       "id": "ch0009_b0118",
       "text": "陆沉渊抬手，以陆家碎山掌震偏一刀，脚下退到生死台边缘：“半步凝脉，也不过如此。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1061,7 +1061,7 @@
       "id": "ch0009_b0122",
       "text": "“你找死！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1092,7 +1092,7 @@
     {
       "id": "ch0009_b0126",
       "text": "台下有人骇然：“那是什么？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -1101,7 +1101,7 @@
       "id": "ch0009_b0127",
       "text": "“禁器！那是噬脉符！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1109,15 +1109,15 @@
       "id": "ch0009_b0128",
       "text": "“以损伤脉络为代价强提气血，这东西青岚城早被禁了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "clan_stage",
       "characters": []
     },
     {
       "id": "ch0009_b0129",
       "text": "陆家大长老猛地起身：“陆承远！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1126,8 +1126,8 @@
     {
       "id": "ch0009_b0130",
       "text": "陆承远脸色铁青：“峥儿！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1171,7 +1171,7 @@
       "id": "ch0009_b0135",
       "text": "“陆沉渊，今日谁也救不了你！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1300,8 +1300,8 @@
     {
       "id": "ch0009_b0150",
       "text": "陆沉渊贴身而入，左手扣住陆峥持刀手腕，低声道：“许长老给你刀，给你令，给你禁器，二房给了他什么？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1310,8 +1310,8 @@
     {
       "id": "ch0009_b0151",
       "text": "陆峥瞳孔收缩：“你套我？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1319,7 +1319,7 @@
       "id": "ch0009_b0152",
       "text": "“你现在才知道？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1336,8 +1336,8 @@
     {
       "id": "ch0009_b0154",
       "text": "陆沉渊脚下一滑，避开刀锋，同时扬声道：“陆峥，青岚宗许长老答应你入外门，是不是因为二房交出了主脉三座药田的供契？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1346,8 +1346,8 @@
     {
       "id": "ch0009_b0155",
       "text": "陆峥怒吼：“住口！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1449,7 +1449,7 @@
       "id": "ch0009_b0167",
       "text": "“我让你闭嘴！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1472,8 +1472,8 @@
     {
       "id": "ch0009_b0170",
       "text": "陆承远脸色骤变：“峥儿，不要！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1499,7 +1499,7 @@
       "id": "ch0009_b0173",
       "text": "“断风绝命！”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },

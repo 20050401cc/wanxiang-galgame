@@ -132,7 +132,7 @@
       "id": "ch0011_b0015",
       "text": "“陆沉渊，你我终究不是一路人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -158,7 +158,7 @@
       "id": "ch0011_b0018",
       "text": "“陆少主。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -176,7 +176,7 @@
       "id": "ch0011_b0020",
       "text": "“今日登门，是为两家婚约而来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -235,7 +235,7 @@
     {
       "id": "ch0011_b0027",
       "text": "但想到今日目的，他忍住了不悦，淡淡道：“清雪已得青岚宗名额，不日便要离开青岚城。宗门规矩森严，弟子入门之前，不宜背负俗世婚约。林陆两家本是世交，若强留这门亲事，反倒误了两家颜面。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
@@ -245,8 +245,8 @@
     {
       "id": "ch0011_b0028",
       "text": "“所以呢？”陆沉渊道。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -264,7 +264,7 @@
       "id": "ch0011_b0030",
       "text": "“解除婚约。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -361,8 +361,8 @@
     {
       "id": "ch0011_b0041",
       "text": "林清雪轻声道：“你我自幼相识，婚约本是长辈定下。以前我不懂事，也曾觉得两家门当户对，或许真能走到一起。但如今局势不同了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -380,7 +380,7 @@
       "id": "ch0011_b0043",
       "text": "“我即将入青岚宗。那里有更高的山，更远的道。你虽夺回了少主之位，可青岚城终究太小，陆家也困不住我。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -399,8 +399,8 @@
     {
       "id": "ch0011_b0045",
       "text": "林清雪继续道：“我今日亲自来，是不想让你太难堪。只要你愿意点头，林家可以给陆家三个青岚宗外门杂役举荐名额，还可以把城南两间铺子的三年收益让出来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -434,7 +434,7 @@
       "id": "ch0011_b0049",
       "text": "“少主，这事……倒也不是不能谈。”一个管事干咳一声，“清雪小姐天资不凡，入青岚宗是好事。两家好聚好散，总比撕破脸强。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "管事",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan",
@@ -444,8 +444,8 @@
     {
       "id": "ch0011_b0050",
       "text": "另一人也道：“是啊，林家愿给三个杂役名额，这对族中子弟也是机会。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "管事",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -453,7 +453,7 @@
       "id": "ch0011_b0051",
       "text": "“少主如今掌权，更该从大局考虑。儿女私情，何必执着？”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -463,7 +463,7 @@
       "id": "ch0011_b0052",
       "text": "“忍一时不算丢人。等林小姐在青岚宗站稳脚跟，陆家也能跟着沾光。”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -538,8 +538,8 @@
     {
       "id": "ch0011_b0061",
       "text": "林清雪看着陆沉渊，语气放缓：“沉渊哥哥，我知你心里不甘。可人与人之间，终究要认清差距。你若还念旧情，就别让我为难，也别让陆家难看。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -633,8 +633,8 @@
     {
       "id": "ch0011_b0072",
       "text": "陆沉渊看向林清雪：“你要退婚，我没有意见。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -700,8 +700,8 @@
     {
       "id": "ch0011_b0079",
       "text": "林问鹤眼神一冷：“陆少主，此事我们自然会按礼处置。今日先定解除婚约，信物改日送还。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -731,7 +731,7 @@
       "id": "ch0011_b0082",
       "text": "“是忘了，还是不想还？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -766,16 +766,16 @@
     {
       "id": "ch0011_b0086",
       "text": "林问鹤冷哼：“一枚旧物罢了，林家岂会贪你？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0011_b0087",
       "text": "“既是旧物，今日还我。”陆沉渊道。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -784,8 +784,8 @@
     {
       "id": "ch0011_b0088",
       "text": "“信物不在我身上。”林清雪终于开口。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -812,8 +812,8 @@
     {
       "id": "ch0011_b0091",
       "text": "林清雪眼底掠过一抹冷色：“陆沉渊，你是在搜我的身？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -904,16 +904,16 @@
     {
       "id": "ch0011_b0101",
       "text": "陆家大长老终于开口：“林长老，既然是退婚，信物婚契理应当场交割。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0011_b0102",
       "text": "林问鹤看向大长老，冷声道：“陆景山，你想好了？为了这点细枝末节，坏两家情面？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -965,7 +965,7 @@
       "id": "ch0011_b0108",
       "text": "“你们觉得三个杂役名额很值钱？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "管事",
       "background": "clan_stage",
       "characters": []
     },
@@ -980,8 +980,8 @@
     {
       "id": "ch0011_b0110",
       "text": "陆沉渊道：“要不这样，谁想要林家的名额，现在跪下给林长老磕三个头。我不拦。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -991,7 +991,7 @@
       "id": "ch0011_b0111",
       "text": "“陆沉渊！”一名管事怒道，“你怎可如此羞辱族人？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "管事",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1019,7 +1019,7 @@
       "id": "ch0011_b0114",
       "text": "“我不求复合，不求林家回头，更不求林清雪留下。我要的只有两样。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -1029,7 +1029,7 @@
       "id": "ch0011_b0115",
       "text": "“婚契原件。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1037,7 +1037,7 @@
       "id": "ch0011_b0116",
       "text": "“母亲信物。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1045,7 +1045,7 @@
       "id": "ch0011_b0117",
       "text": "“今日少一样，林家就别想把退婚二字写完。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1071,7 +1071,7 @@
       "id": "ch0011_b0120",
       "text": "“陆沉渊，你变了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1080,8 +1080,8 @@
     {
       "id": "ch0011_b0121",
       "text": "陆沉渊平静道：“人总不能死两次还不长记性。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1100,8 +1100,8 @@
     {
       "id": "ch0011_b0123",
       "text": "她抬起下巴：“你以为这样就能挽回颜面？你逼我交出信物，只会让所有人知道，你放不下我。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1109,7 +1109,7 @@
       "id": "ch0011_b0124",
       "text": "“你错了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1143,7 +1143,7 @@
       "id": "ch0011_b0128",
       "text": "“我是嫌脏。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1169,15 +1169,15 @@
       "id": "ch0011_b0131",
       "text": "“你说什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0011_b0132",
       "text": "陆沉渊道：“一份婚约，从今日起于我而言就是污点。污点可以洗，亡母遗物不能丢。这个道理很难懂？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1211,7 +1211,7 @@
       "id": "ch0011_b0136",
       "text": "“陆沉渊！你莫要得寸进尺！清雪入青岚宗已成定局，你陆家若今日闹得太难看，日后在青岚城未必好过！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan",
@@ -1229,8 +1229,8 @@
     {
       "id": "ch0011_b0138",
       "text": "陆家这边，几个支脉管事神色慌乱，有人低声道：“少主，算了吧……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1240,7 +1240,7 @@
       "id": "ch0011_b0139",
       "text": "“闭嘴。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -1350,7 +1350,7 @@
       "id": "ch0011_b0152",
       "text": "“不过你最好想清楚，今日你若在陆家主厅动手，林家退婚便不是退婚，是上门夺我亡母遗物。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1358,7 +1358,7 @@
       "id": "ch0011_b0153",
       "text": "“青岚城三大家族都在看。青岚宗收弟子，也会看名声。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1438,15 +1438,15 @@
       "id": "ch0011_b0162",
       "text": "“信物可以还你。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0011_b0163",
       "text": "她望着陆沉渊，一字一句道：“但你要亲口承认，是你陆沉渊配不上我林清雪，是你自愿解除婚约。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",

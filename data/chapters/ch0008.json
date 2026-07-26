@@ -42,7 +42,7 @@
       "id": "ch0008_b0005",
       "text": "“少主，二房送来的第一批资源已经入库。五千灵石，开脉丹一百枚，淬体药材三百斤，一样不少。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -51,8 +51,8 @@
     {
       "id": "ch0008_b0006",
       "text": "陆沉渊点头：“药材分类，烈性淬体的留下，温养的给院中护卫。开脉丹取三十枚，其余封存。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -61,7 +61,7 @@
     {
       "id": "ch0008_b0007",
       "text": "福伯一惊：“少主，三十枚开脉丹一次用？丹力太冲，会伤脉的！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": [
@@ -72,7 +72,7 @@
       "id": "ch0008_b0008",
       "text": "“普通人会。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -316,7 +316,7 @@
       "id": "ch0008_b0037",
       "text": "“开启。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -497,8 +497,8 @@
     {
       "id": "ch0008_b0059",
       "text": "陆沉渊双目猩红：“不终止。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -695,7 +695,7 @@
     {
       "id": "ch0008_b0081",
       "text": "陆镇南持剑断后，对她说：“若渊儿活着，陆家可弃，命不可弃。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "clan_stage",
       "characters": []
@@ -713,7 +713,7 @@
     {
       "id": "ch0008_b0083",
       "text": "她声音淡漠：“陆沉渊，你的骨，本就不是你的。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": [
@@ -826,7 +826,7 @@
       "id": "ch0008_b0096",
       "text": "“那就借未来杀势。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -1032,7 +1032,7 @@
       "id": "ch0008_b0120",
       "text": "“少主，你……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": [
         "lu_chenyuan"
@@ -1052,14 +1052,14 @@
       "id": "ch0008_b0122",
       "text": "“二房动静如何？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0008_b0123",
       "text": "福伯压低声音：“陆峥这三日一直在二房武院闭关。陆承远请了林家的人入府，据说还送来一枚破脉丹。族中许多人已经押陆峥胜，连几位族老都说，少主若不去，也算识时务。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": [
@@ -1071,7 +1071,7 @@
       "id": "ch0008_b0124",
       "text": "“破脉丹。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1126,8 +1126,8 @@
     {
       "id": "ch0008_b0130",
       "text": "福伯犹豫道：“少主，生死台不同大比。上台之后，除非一方认输且对方愿停，否则旁人不得插手。陆承远摆明要你的命。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -1317,7 +1317,7 @@
       "id": "ch0008_b0152",
       "text": "“陆沉渊，上来受死！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_city_night",
       "characters": [
         "lu_chenyuan"

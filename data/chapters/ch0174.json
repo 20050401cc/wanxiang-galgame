@@ -73,8 +73,8 @@
     {
       "id": "ch0174_b0008",
       "text": "陆沉渊心中回应：“按最公开的方式来。”他已经不再满足于单纯打赢某个人。真正要撼动天命棋局，就必须让每一次胜利都变成旁人无法抹掉的记录。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -83,8 +83,8 @@
     {
       "id": "ch0174_b0009",
       "text": "殷长烛冷笑道：“你又想拿规矩压人？”陆沉渊看着他，淡淡回道：“规矩若只压弱者，那就不是规矩，是锁链。锁链到了我手里，自然要先套回锻锁的人脖子上。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -139,8 +139,8 @@
     {
       "id": "ch0174_b0015",
       "text": "陆沉渊抬眼：“你说这是宗门问罪印，为何里面有各域天才与伪天命联盟的私纹？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -149,8 +149,8 @@
     {
       "id": "ch0174_b0016",
       "text": "殷长烛脸色微变，立刻道：“你以邪剑污染印记，当然能照出你想要的东西。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -251,8 +251,8 @@
     {
       "id": "ch0174_b0027",
       "text": "陆沉渊道：“你们要的不是查清，是让我没机会把证据带到更多人面前。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -261,7 +261,7 @@
     {
       "id": "ch0174_b0028",
       "text": "澹台明月轻声补了一句：“也不想让万宗誓碑继续亮下去。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "tianjiao_banquet",
       "characters": []
@@ -289,8 +289,8 @@
     {
       "id": "ch0174_b0031",
       "text": "陆沉渊问：“谁让你来的？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -307,8 +307,8 @@
     {
       "id": "ch0174_b0033",
       "text": "陆沉渊又问：“秦无极残党在这件事里，是什么位置？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -325,16 +325,16 @@
     {
       "id": "ch0174_b0035",
       "text": "殷长烛咬牙道：“你查不到最后的。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0174_b0036",
       "text": "陆沉渊收剑，声音平稳：“我不需要你相信我查得到。欠账的人相信就够了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"

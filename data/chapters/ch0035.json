@@ -84,7 +84,7 @@
       "id": "ch0035_b0010",
       "text": "“陆沉渊，走到这里，已经算你有几分本事。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -102,7 +102,7 @@
       "id": "ch0035_b0012",
       "text": "“可惜，本事越大，越该死。秦公子说过，你若安分，或许还能留几日性命。你偏偏不肯安分，还敢查赤月秘境的核心区。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -118,7 +118,7 @@
       "id": "ch0035_b0014",
       "text": "“何必与他废话？他身上有秘宝，能在外区连破三关，又能逼得我们提前动手，绝不能给他喘息机会。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -203,7 +203,7 @@
     {
       "id": "ch0035_b0024",
       "text": "下一瞬，黑金斗篷人猛地喝道：“动手！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
@@ -339,8 +339,8 @@
     {
       "id": "ch0035_b0040",
       "text": "黑金斗篷人脸色大变：“禁区之力为何只镇他们，不镇你？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -457,7 +457,7 @@
     {
       "id": "ch0035_b0054",
       "text": "赤衡怒吼：“稳阵！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
@@ -528,7 +528,7 @@
       "id": "ch0035_b0062",
       "text": "“他在借禁区的势！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -536,7 +536,7 @@
       "id": "ch0035_b0063",
       "text": "“退！快退！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -612,7 +612,7 @@
       "id": "ch0035_b0072",
       "text": "“触发。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -696,7 +696,7 @@
       "id": "ch0035_b0082",
       "text": "“这不可能！”赤衡嘶声道，“你只是凝脉初期，凭什么压我？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -754,7 +754,7 @@
       "id": "ch0035_b0089",
       "text": "“那是什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -762,7 +762,7 @@
       "id": "ch0035_b0090",
       "text": "“有人在禁区线显圣！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -770,7 +770,7 @@
       "id": "ch0035_b0091",
       "text": "“赤月秘境开了这么多年，从未有人能借赤月现身！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -778,7 +778,7 @@
       "id": "ch0035_b0092",
       "text": "“那是陆沉渊！我见过他的背影！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -870,7 +870,7 @@
       "id": "ch0035_b0103",
       "text": "“陆沉渊，你以为只有你能借势？”他冷声道，“秦公子早知你有诡异手段，这枚天雷符，专为你备下！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -905,7 +905,7 @@
     {
       "id": "ch0035_b0107",
       "text": "赤衡眼中重新燃起凶光：“好！天雷落下，看你如何借禁区！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
@@ -1093,8 +1093,8 @@
     {
       "id": "ch0035_b0130",
       "text": "有人失声喊道：“那是秦无极的因果影！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1102,7 +1102,7 @@
       "id": "ch0035_b0131",
       "text": "“赤云门真的受他指使！”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "众人",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1110,7 +1110,7 @@
       "id": "ch0035_b0132",
       "text": "“他们围杀陆沉渊，不是临时起意，是早有布局！”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "众人",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1171,8 +1171,8 @@
     {
       "id": "ch0035_b0139",
       "text": "林清雪脸色微白，低声道：“他连我也算进去了……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -1242,7 +1242,7 @@
       "id": "ch0035_b0147",
       "text": "“秦公子不会放过你……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1309,8 +1309,8 @@
     {
       "id": "ch0035_b0155",
       "text": "赤衡脸色惨白，强撑着怒吼：“陆沉渊，你敢杀我，赤云门必与你不死不休！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1443,8 +1443,8 @@
     {
       "id": "ch0035_b0171",
       "text": "有人低声喃喃：“今日之后，谁还敢说陆沉渊只是陆家弃子？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1454,7 +1454,7 @@
       "id": "ch0035_b0172",
       "text": "“弃子？”旁边一名散修咽了口唾沫，“你见过能让赤月显圣的弃子？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -1594,7 +1594,7 @@
       "id": "ch0035_b0189",
       "text": "“有意思。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1689,8 +1689,8 @@
     {
       "id": "ch0035_b0200",
       "text": "远处有人惊呼：“他还要进去？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1698,7 +1698,7 @@
       "id": "ch0035_b0201",
       "text": "“刚经历围杀，还敢入禁区？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "ancient_battlefield",
       "characters": []
     },

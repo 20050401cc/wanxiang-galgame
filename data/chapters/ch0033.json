@@ -342,7 +342,7 @@
       "id": "ch0033_b0041",
       "text": "“陆沉渊，你还真以为秘境机缘看的是本事？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -352,7 +352,7 @@
       "id": "ch0033_b0042",
       "text": "“有些东西，从你踏进来那一刻，就已经注定不是你的。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -376,7 +376,7 @@
       "id": "ch0033_b0045",
       "text": "“沉渊，若有一日你发现所有路都被人提前铺好，那就别急着走，先看看铺路的人，把坑挖在了哪里。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -516,7 +516,7 @@
       "id": "ch0033_b0062",
       "text": "“秦氏后人？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "burial_emperor_plain",
       "characters": []
     },
@@ -574,7 +574,7 @@
       "id": "ch0033_b0069",
       "text": "“抢来的。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -616,7 +616,7 @@
       "id": "ch0033_b0074",
       "text": "“擅入赤月古葬者，死。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "burial_emperor_plain",
       "characters": []
     },
@@ -764,7 +764,7 @@
       "id": "ch0033_b0092",
       "text": "“玄烬……竟还认得路。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "burial_emperor_plain",
       "characters": []
     },
@@ -798,7 +798,7 @@
       "id": "ch0033_b0096",
       "text": "“你知道禁区？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -806,7 +806,7 @@
       "id": "ch0033_b0097",
       "text": "“知道一点。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -840,7 +840,7 @@
       "id": "ch0033_b0101",
       "text": "“知道一点还敢来？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -848,7 +848,7 @@
       "id": "ch0033_b0102",
       "text": "“正因为只知道一点，所以要先把剩下的拿到手。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1008,7 +1008,7 @@
       "id": "ch0033_b0121",
       "text": "“吾名已朽，不必问。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "burial_emperor_plain",
       "characters": []
     },
@@ -1016,7 +1016,7 @@
       "id": "ch0033_b0122",
       "text": "“持玄烬者，入禁区，补剑槽，断赤月祸根。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1024,7 +1024,7 @@
       "id": "ch0033_b0123",
       "text": "“若做不到，传承会反噬，你也会成为下一枚棺钉。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1074,7 +1074,7 @@
       "id": "ch0033_b0129",
       "text": "“系统，结算。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -1188,7 +1188,7 @@
       "id": "ch0033_b0143",
       "text": "“河道尽头有反应，令牌被激活了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1196,7 +1196,7 @@
       "id": "ch0033_b0144",
       "text": "“少主吩咐过，若有人先开古葬，不必夺令，直接把人赶进禁区。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -1206,7 +1206,7 @@
       "id": "ch0033_b0145",
       "text": "“外宗那边已经到了，宗内也有人配合。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1255,8 +1255,8 @@
     {
       "id": "ch0033_b0151",
       "text": "古棺内声音低沉：“传承已取，追兵将至。你若现在逃，尚有一线生路。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1406,7 +1406,7 @@
       "id": "ch0033_b0169",
       "text": "“古葬开了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1414,7 +1414,7 @@
       "id": "ch0033_b0170",
       "text": "“不是秦少主？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"

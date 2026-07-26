@@ -125,8 +125,8 @@
     {
       "id": "ch0027_b0015",
       "text": "台下有人低声道：“陆沉渊会来吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -136,7 +136,7 @@
       "id": "ch0027_b0016",
       "text": "“他刚从戒律堂出来，若聪明些，就该先避开。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -144,7 +144,7 @@
       "id": "ch0027_b0017",
       "text": "“避？叶寒把战帖挂到榜石上，他若避了，前面赢下的声势就散一半。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -152,7 +152,7 @@
       "id": "ch0027_b0018",
       "text": "“可叶寒是外门第一，听说已经半只脚踏入凝脉中期。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -293,8 +293,8 @@
     {
       "id": "ch0027_b0035",
       "text": "叶寒道：“赵岳之事，我不知情。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacred_judgement_hall",
       "characters": []
     },
@@ -375,8 +375,8 @@
     {
       "id": "ch0027_b0045",
       "text": "陆沉渊道：“你若想要名额，可以按规矩争。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -385,7 +385,7 @@
     {
       "id": "ch0027_b0046",
       "text": "叶寒淡淡道：“所以我下战帖。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -394,7 +394,7 @@
       "id": "ch0027_b0047",
       "text": "“那就把账写清楚。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -462,7 +462,7 @@
       "id": "ch0027_b0055",
       "text": "“同意。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -584,7 +584,7 @@
       "id": "ch0027_b0070",
       "text": "“寒脉掌。”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -714,15 +714,15 @@
       "id": "ch0027_b0085",
       "text": "“你确实比我想的强。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
     {
       "id": "ch0027_b0086",
       "text": "陆沉渊道：“你比我想的弱。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -756,7 +756,7 @@
       "id": "ch0027_b0090",
       "text": "“寒星落。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -799,16 +799,16 @@
     {
       "id": "ch0027_b0095",
       "text": "剑魂低声道：“这招不错，至少有点样子。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0027_b0096",
       "text": "陆沉渊道：“借火。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -818,7 +818,7 @@
       "id": "ch0027_b0097",
       "text": "“借多少？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -993,8 +993,8 @@
     {
       "id": "ch0027_b0118",
       "text": "陆沉渊冷声道：“外门第一，就靠袖里的符？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1020,7 +1020,7 @@
       "id": "ch0027_b0121",
       "text": "“我没有用！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1028,15 +1028,15 @@
       "id": "ch0027_b0122",
       "text": "“所以你还站着。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0027_b0123",
       "text": "陆沉渊道，“若你用了，今日就不是战败，是作弊。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1086,7 +1086,7 @@
       "id": "ch0027_b0129",
       "text": "“陆沉渊，你真以为我只有这些？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1348,7 +1348,7 @@
       "id": "ch0027_b0159",
       "text": "“叶寒败了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1356,7 +1356,7 @@
       "id": "ch0027_b0160",
       "text": "“陆沉渊成外门第一了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1415,8 +1415,8 @@
     {
       "id": "ch0027_b0167",
       "text": "陆沉渊道：“战契写着。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1425,7 +1425,7 @@
     {
       "id": "ch0027_b0168",
       "text": "叶寒忽然冷笑，“战契只管外门。真正决定名额的人，在内门。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -1487,8 +1487,8 @@
     {
       "id": "ch0027_b0175",
       "text": "陆沉渊淡淡道：“能不能清算，要等账到了我手里才知道。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1604,15 +1604,15 @@
       "id": "ch0027_b0189",
       "text": "“倒是比叶寒有趣。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0027_b0190",
       "text": "身旁弟子低声道：“秦师兄，要不要现在处理？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1628,7 +1628,7 @@
       "id": "ch0027_b0192",
       "text": "“不急。外门第一，正好能替我们进赤月秘境。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1636,15 +1636,15 @@
       "id": "ch0027_b0193",
       "text": "“可他未必听话。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
     {
       "id": "ch0027_b0194",
       "text": "秦无极淡淡道：“秘境会教他听话。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1686,7 +1686,7 @@
       "id": "ch0027_b0199",
       "text": "“等你。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },

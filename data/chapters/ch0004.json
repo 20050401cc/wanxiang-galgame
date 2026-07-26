@@ -52,7 +52,7 @@
       "id": "ch0004_b0006",
       "text": "“少主，祖祠夜间封闭，无族老令不得入内。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -61,8 +61,8 @@
     {
       "id": "ch0004_b0007",
       "text": "陆沉渊抬手亮出令牌：“少主令可入主脉祠堂。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -71,7 +71,7 @@
     {
       "id": "ch0004_b0008",
       "text": "老仆眼神躲闪：“大长老有令，今日族中不宁，任何人不得擅入。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": []
@@ -80,7 +80,7 @@
       "id": "ch0004_b0009",
       "text": "“任何人？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -115,7 +115,7 @@
     {
       "id": "ch0004_b0013",
       "text": "其中一人咬牙：“少主莫要为难小的。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": [
@@ -126,7 +126,7 @@
       "id": "ch0004_b0014",
       "text": "“让开。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -134,7 +134,7 @@
       "id": "ch0004_b0015",
       "text": "“少主……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -483,7 +483,7 @@
       "id": "ch0004_b0056",
       "text": "“我就知道，你会来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -517,7 +517,7 @@
       "id": "ch0004_b0060",
       "text": "“少主夜闯祖祠，私启骨镜，按族规，可拿下。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -526,8 +526,8 @@
     {
       "id": "ch0004_b0061",
       "text": "陆沉渊冷笑：“你们守在这里，不就是等我启镜？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -536,7 +536,7 @@
     {
       "id": "ch0004_b0062",
       "text": "陆明岳眼神一沉：“聪明，可惜聪明得太晚。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": []
@@ -624,8 +624,8 @@
     {
       "id": "ch0004_b0072",
       "text": "陆明岳眼中一喜：“收！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -836,8 +836,8 @@
     {
       "id": "ch0004_b0097",
       "text": "陆沉渊回头：“你早知道？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacrifice_hall",
       "characters": [
         "lu_chenyuan"
@@ -874,7 +874,7 @@
     {
       "id": "ch0004_b0101",
       "text": "陆明岳往后挪，嘴角挂血，仍狞笑道：“你以为知道又如何？陆镇南把你藏了这么多年，就是怕你死。现在封印被你自己触动，你活不过三日！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": []
@@ -883,7 +883,7 @@
       "id": "ch0004_b0102",
       "text": "“那就先送你上路？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -900,8 +900,8 @@
     {
       "id": "ch0004_b0104",
       "text": "陆明岳急忙大喊：“我是族老！你敢杀我，祖祠会记你的罪！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -909,7 +909,7 @@
       "id": "ch0004_b0105",
       "text": "“你带人伏杀少主，祖祠先记谁？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -962,8 +962,8 @@
     {
       "id": "ch0004_b0111",
       "text": "陆明岳更是惊得跪倒在地：“陆……陆镇南！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -987,7 +987,7 @@
       "id": "ch0004_b0114",
       "text": "“沉渊，若你看到此印，说明陆家已经护不住你了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -1012,8 +1012,8 @@
     {
       "id": "ch0004_b0117",
       "text": "虚影继续道：“你的玄骨并非凡骨，名为镇天玄骨。此骨一出，青岚不宁。为父当年以血脉封印遮你锋芒，不是要废你，是要等你自己醒来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1063,7 +1063,7 @@
       "id": "ch0004_b0123",
       "text": "“少主令可开暗格。取走她的玉簪，去找云纹半印。记住，别信陆家族库里的那份族谱。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1080,8 +1080,8 @@
     {
       "id": "ch0004_b0125",
       "text": "陆明岳突然扑起，满脸疯狂：“不能让他拿到！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1182,8 +1182,8 @@
     {
       "id": "ch0004_b0137",
       "text": "陆明岳嘴角淌血，却露出诡异笑容：“你娘不是陆家能提的人……陆沉渊，你以为你醒了玄骨就是好事？那是催命符！你父亲当年都保不住她，你更保不住自己！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacrifice_hall",
       "characters": [
         "lu_chenyuan"
@@ -1449,7 +1449,7 @@
       "id": "ch0004_b0168",
       "text": "“沈墓。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "burial_emperor_plain",
       "characters": []
     },
@@ -1475,7 +1475,7 @@
       "id": "ch0004_b0171",
       "text": "“陆沉渊，私杀族老，盗取祖祠秘物。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1485,7 +1485,7 @@
       "id": "ch0004_b0172",
       "text": "“开门，伏诛。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     }

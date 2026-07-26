@@ -243,8 +243,8 @@
     {
       "id": "ch0020_b0029",
       "text": "有人低声笑道：“还真把废剑当宝？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "rebirth_room",
       "characters": []
     },
@@ -252,7 +252,7 @@
       "id": "ch0020_b0030",
       "text": "“赵管事说了，明日给他派更狠的活。今日让他出风头，明日就让他趴下。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "rebirth_room",
       "characters": []
     },
@@ -260,7 +260,7 @@
       "id": "ch0020_b0031",
       "text": "“叶寒师兄的人在外门看着呢，他爬不上去。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "管事",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -477,8 +477,8 @@
     {
       "id": "ch0020_b0057",
       "text": "陆沉渊淡淡道：“你想试我？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -487,7 +487,7 @@
     {
       "id": "ch0020_b0058",
       "text": "剑魂声音干涩：“废物不配持剑。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -935,16 +935,16 @@
     {
       "id": "ch0020_b0111",
       "text": "剑魂低声道：“你借我的剑势？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacrifice_hall",
       "characters": []
     },
     {
       "id": "ch0020_b0112",
       "text": "陆沉渊道：“你的剑太直，直到可以被人看见骨头。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacrifice_hall",
       "characters": [
         "lu_chenyuan"
@@ -954,7 +954,7 @@
       "id": "ch0020_b0113",
       "text": "“狂。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1011,7 +1011,7 @@
     {
       "id": "ch0020_b0120",
       "text": "剑魂道：“接住，便认主。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
@@ -1363,8 +1363,8 @@
     {
       "id": "ch0020_b0162",
       "text": "胖管事的声音隔着院墙响起：“明日卯时，所有杂役去废矿搬石。陆沉渊，你也去。迟一息，扣十点贡献！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "管事",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1416,7 +1416,7 @@
       "id": "ch0020_b0168",
       "text": "“陆沉渊。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1426,7 +1426,7 @@
       "id": "ch0020_b0169",
       "text": "“何事？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1434,15 +1434,15 @@
       "id": "ch0020_b0170",
       "text": "“你方才说前世。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0020_b0171",
       "text": "陆沉渊眼神一冷：“你能听懂？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1494,7 +1494,7 @@
       "id": "ch0020_b0177",
       "text": "“我见过那种味道。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1502,7 +1502,7 @@
       "id": "ch0020_b0178",
       "text": "“也见过一个人，身上带着同样的因果痕。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1536,7 +1536,7 @@
       "id": "ch0020_b0182",
       "text": "“那个害过你前世的人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     }

@@ -2,12 +2,15 @@
   "meta": {
     "title": "万象清算：重生后我让天命退位",
     "author": "WOOKING + Codex",
-    "sourceFile": "F:\\克劳德\\flowcharts\\rebirth_system_xuanhuan_1m\\exports\\novel_full.txt",
+    "sourceFile": "novel_full.txt",
     "sourceSha256": "331ced4ea9a37eb5380497e1024de9e993f60c26b8978bfabcb29f22329c81ea",
     "sourceCharacters": 1130144,
     "chapterCount": 430,
     "beatCount": 25330,
-    "restorationPolicy": "Every displayed story beat stores an exact paragraph from novel_full.txt; scene, speaker, and asset cues are additive metadata only."
+    "dialogueCount": 6527,
+    "attributedDialogueCount": 5636,
+    "restorationPolicy": "Every displayed story beat stores an exact paragraph from novel_full.txt; scene, speaker, and asset cues are additive metadata only.",
+    "speakerInferencePolicy": "High-confidence attribution from inline tags and local action context; ambiguous dialogue remains anonymous instead of being forced onto a named character."
   },
   "assets": {
     "backgrounds": {

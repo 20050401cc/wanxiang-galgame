@@ -104,7 +104,7 @@
       "id": "ch0006_b0012",
       "text": "“吵什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "老者",
       "background": "rebirth_room",
       "characters": []
     },
@@ -153,8 +153,8 @@
     {
       "id": "ch0006_b0018",
       "text": "陆沉渊道：“查账，取药。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -163,7 +163,7 @@
     {
       "id": "ch0006_b0019",
       "text": "陆怀庸冷笑：“查账？药阁账册是族中重地，你凭什么查？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -171,8 +171,8 @@
     {
       "id": "ch0006_b0020",
       "text": "陆沉渊将黑钉编号亮出：“祖祠血案证物，指向药阁外账丙炉十七号。按族规，我查三日内相关账册。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -181,7 +181,7 @@
     {
       "id": "ch0006_b0021",
       "text": "陆怀庸看都没看：“黑钉是不是药阁之物，尚未定论。再说，药阁火炉记录繁杂，随便一个编号就想翻账？荒唐。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -189,8 +189,8 @@
     {
       "id": "ch0006_b0022",
       "text": "陆承远在旁淡淡道：“沉渊堂弟，昨夜你借祖祠残势逞了一时威风，今日可没人让你胡闹。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chuan",
@@ -210,16 +210,16 @@
     {
       "id": "ch0006_b0024",
       "text": "他看着陆怀庸：“那我先取药。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0025",
       "text": "陆怀庸眉头一挑：“你取什么药？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": []
     },
@@ -252,16 +252,16 @@
     {
       "id": "ch0006_b0029",
       "text": "陆怀庸嗤笑：“你脉象残败，拿药也是浪费。族中资源有限，岂能给无用之人？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0030",
       "text": "陆沉渊问：“谁定我无用？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -270,8 +270,8 @@
     {
       "id": "ch0006_b0031",
       "text": "陆怀庸拄杖一顿：“老夫掌药阁，老夫说你无用，你便无用！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": []
     },
@@ -310,8 +310,8 @@
     {
       "id": "ch0006_b0036",
       "text": "陆沉渊笑了笑：“好。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -377,7 +377,7 @@
       "id": "ch0006_b0044",
       "text": "“他不是废了吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -385,7 +385,7 @@
       "id": "ch0006_b0045",
       "text": "“开脉！他重新开脉了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -393,7 +393,7 @@
       "id": "ch0006_b0046",
       "text": "“那脉光好凝实，至少不是刚入门！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -434,8 +434,8 @@
     {
       "id": "ch0006_b0051",
       "text": "陆沉渊收掌：“现在，还无用吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "shock_value_surge",
       "characters": [
         "lu_chenyuan"
@@ -473,7 +473,7 @@
     {
       "id": "ch0006_b0055",
       "text": "陆怀庸很快冷哼：“开脉又如何？药阁发药按登记来。你的名册早已冻结，没有族长批令，不能恢复。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -481,8 +481,8 @@
     {
       "id": "ch0006_b0056",
       "text": "陆沉渊淡淡道：“那就查名册。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -491,7 +491,7 @@
     {
       "id": "ch0006_b0057",
       "text": "陆怀庸目光一冷：“你听不懂人话？老夫说了，账册不能随便查。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": []
@@ -500,15 +500,15 @@
       "id": "ch0006_b0058",
       "text": "“那你是承认，药阁账册里有不能见人的东西？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0059",
       "text": "陆怀庸怒道：“放肆！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "rebirth_room",
       "characters": []
     },
@@ -524,7 +524,7 @@
       "id": "ch0006_b0061",
       "text": "“既然你非要取药，老夫给你便是。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "rebirth_room",
       "characters": []
     },
@@ -540,7 +540,7 @@
       "id": "ch0006_b0063",
       "text": "“拿了就滚，别堵药阁。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -639,7 +639,7 @@
     {
       "id": "ch0006_b0075",
       "text": "陆怀庸见他不动，冷笑：“怎么？嫌少？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
@@ -665,8 +665,8 @@
     {
       "id": "ch0006_b0078",
       "text": "陆怀庸道：“自然。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -674,7 +674,7 @@
       "id": "ch0006_b0079",
       "text": "“你确定？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -682,15 +682,15 @@
       "id": "ch0006_b0080",
       "text": "“药阁出丹，岂容你质疑？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0081",
       "text": "陆沉渊将丹丸举到众人面前：“温养丹色泽淡赤，丹纹柔和，闻之有甘草清香。此丹色深如血，丹纹外翻，腥甜压药香。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -732,7 +732,7 @@
       "id": "ch0006_b0086",
       "text": "“这味道不对。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -740,7 +740,7 @@
       "id": "ch0006_b0087",
       "text": "“我上个月领的温养丹也是这种颜色……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -755,7 +755,7 @@
     {
       "id": "ch0006_b0089",
       "text": "陆怀庸脸色一沉：“一派胡言！丹药裂开，自然气味变化。你一个小辈懂什么？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -763,8 +763,8 @@
     {
       "id": "ch0006_b0090",
       "text": "陆沉渊淡淡道：“我懂它叫爆血丹。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -797,7 +797,7 @@
     {
       "id": "ch0006_b0094",
       "text": "陆怀庸怒喝：“污蔑药阁，罪加一等！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -893,7 +893,7 @@
     {
       "id": "ch0006_b0105",
       "text": "他脸色大变：“确有爆血丹药性。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -909,7 +909,7 @@
     {
       "id": "ch0006_b0107",
       "text": "陆怀庸眼皮狂跳：“这……这只是药性相近！温养丹若火候重，也会有赤血反应！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -1028,7 +1028,7 @@
       "id": "ch0006_b0121",
       "text": "“黑钉用药阁丙炉温养过，爆血丹也用丙炉火尾催过。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1036,7 +1036,7 @@
       "id": "ch0006_b0122",
       "text": "“陆长老，你要不要继续说，这是巧合？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1051,8 +1051,8 @@
     {
       "id": "ch0006_b0124",
       "text": "陆承远冷冷开口：“陆沉渊，你查药就查药，别把祖祠血案硬扯到药阁。药材劣质，最多是下面人失职。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan",
@@ -1063,15 +1063,15 @@
       "id": "ch0006_b0125",
       "text": "“失职？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0126",
       "text": "陆沉渊看向他：“三族老被黑钉灭口，是失职。主脉月例被停，是失职。温养丹换爆血丹，也是失职。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1089,7 +1089,7 @@
       "id": "ch0006_b0128",
       "text": "“陆家这些年，到底有多少失职？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -1129,7 +1129,7 @@
       "id": "ch0006_b0133",
       "text": "“我去年领的淬体药也少了主药！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1145,14 +1145,14 @@
       "id": "ch0006_b0135",
       "text": "“二房弟子的丹药从来足量，凭什么我们都是残药？”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0136",
       "text": "陆怀庸怒吼：“闭嘴！谁敢乱言，今后药阁不再供药！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -1255,7 +1255,7 @@
       "id": "ch0006_b0148",
       "text": "“爆血丹二十七枚，改记温养丹，去向：旁支月例、主脉冻结名册。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1263,7 +1263,7 @@
       "id": "ch0006_b0149",
       "text": "“青筋草十年份入账，三年份出库，差额折银，送二房库。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1286,8 +1286,8 @@
     {
       "id": "ch0006_b0152",
       "text": "陆承远终于绷不住：“闭嘴！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1340,16 +1340,16 @@
     {
       "id": "ch0006_b0158",
       "text": "白须执事上前一步，沉声道：“承远少爷，此账须封存。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0006_b0159",
       "text": "旁支老者也拦住去路：“祖祠血案未明，谁动账册，谁便是嫌疑。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1484,7 +1484,7 @@
     {
       "id": "ch0006_b0175",
       "text": "陆怀庸嘴唇发抖：“老夫……老夫只是按二房管事送来的条子记账，产业调拨不是药阁一处能定。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -1492,8 +1492,8 @@
     {
       "id": "ch0006_b0176",
       "text": "陆承远脸色阴沉如水：“陆怀庸！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1510,8 +1510,8 @@
     {
       "id": "ch0006_b0178",
       "text": "陆沉渊却笑道：“别急着互咬。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1529,7 +1529,7 @@
       "id": "ch0006_b0180",
       "text": "“封账。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1544,8 +1544,8 @@
     {
       "id": "ch0006_b0182",
       "text": "陆沉渊又指向木匣：“药，也要重发。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1554,16 +1554,16 @@
     {
       "id": "ch0006_b0183",
       "text": "陆怀庸咬牙：“药阁今日盘库，暂不能发。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0184",
       "text": "陆沉渊淡淡道：“那就开库。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1573,7 +1573,7 @@
       "id": "ch0006_b0185",
       "text": "“你敢！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1581,15 +1581,15 @@
       "id": "ch0006_b0186",
       "text": "“我为什么不敢？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0187",
       "text": "陆沉渊目光扫过药阁众弟子：“祖祠血案证物出自药阁，爆血丹伪装温养丹，主脉产业被吞，外账副册藏在门柱里。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1599,7 +1599,7 @@
       "id": "ch0006_b0188",
       "text": "“现在药阁库房不开，是想继续藏什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1615,7 +1615,7 @@
       "id": "ch0006_b0190",
       "text": "“开库！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1623,7 +1623,7 @@
       "id": "ch0006_b0191",
       "text": "“对，开库！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1631,7 +1631,7 @@
       "id": "ch0006_b0192",
       "text": "“我们也要查自己的月例！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1646,8 +1646,8 @@
     {
       "id": "ch0006_b0194",
       "text": "陆承远知道局面不能再扩大，沉声道：“开一格库，给他药。其余等族会再议。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": [
         "lu_chengyuan"
@@ -1764,16 +1764,16 @@
     {
       "id": "ch0006_b0208",
       "text": "陆怀庸几乎咬碎牙：“你还想怎样？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0209",
       "text": "陆沉渊指着门前众人：“认账。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1783,7 +1783,7 @@
       "id": "ch0006_b0210",
       "text": "“什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1791,14 +1791,14 @@
       "id": "ch0006_b0211",
       "text": "“当众承认，药阁给我的药有问题，外账副册为真，主脉月例今日恢复。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0006_b0212",
       "text": "陆怀庸脸色涨紫：“陆沉渊，你别太过分！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": [
@@ -1842,8 +1842,8 @@
     {
       "id": "ch0006_b0217",
       "text": "白须执事也沉声道：“怀庸，认。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1860,8 +1860,8 @@
     {
       "id": "ch0006_b0219",
       "text": "陆承远沉默片刻，冷冷道：“药阁自查，先认今日之误。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": [
         "lu_chengyuan"
@@ -1887,7 +1887,7 @@
       "id": "ch0006_b0222",
       "text": "“药阁今日发给陆沉渊的药……确有误。”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1897,7 +1897,7 @@
       "id": "ch0006_b0223",
       "text": "“外账副册……暂封待查。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1905,7 +1905,7 @@
       "id": "ch0006_b0224",
       "text": "“主脉月例……即日起恢复。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1994,8 +1994,8 @@
     {
       "id": "ch0006_b0235",
       "text": "陆承远却在此时开口：“沉渊堂弟，闹也闹够了。今晚家宴，族长会亲自问此事。到时你最好把话说清楚。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chuan",

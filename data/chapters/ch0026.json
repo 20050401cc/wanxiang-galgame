@@ -42,15 +42,15 @@
       "id": "ch0026_b0005",
       "text": "“后悔没有？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0026_b0006",
       "text": "陆沉渊道：“没有。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -60,7 +60,7 @@
       "id": "ch0026_b0007",
       "text": "“剑堂有剑池，戒律堂有权，韩长老那里有丹药和靠山。藏剑峰有什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -94,7 +94,7 @@
       "id": "ch0026_b0011",
       "text": "“你这小子，说话像个老账房。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -102,7 +102,7 @@
       "id": "ch0026_b0012",
       "text": "“前世欠账太多。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -149,8 +149,8 @@
     {
       "id": "ch0026_b0018",
       "text": "陆沉渊道：“两者有无交叉？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -168,7 +168,7 @@
       "id": "ch0026_b0020",
       "text": "“你倒是问到点上了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -184,7 +184,7 @@
       "id": "ch0026_b0022",
       "text": "“玄烬残剑曾是藏剑峰封存之物，二十年前被送去外库，理由是残损无用。可送走它的人，不是藏剑峰。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -252,7 +252,7 @@
       "id": "ch0026_b0030",
       "text": "“醒来？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -260,7 +260,7 @@
       "id": "ch0026_b0031",
       "text": "“藏剑峰出过一场火。”莫老摸了摸自己的白发，“我睡了几年，醒来后很多账都变了样。玄烬残剑被送走，一批旧档被封，几个当年经手的人要么升了，要么死了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -326,7 +326,7 @@
       "id": "ch0026_b0039",
       "text": "“他们说陆沉渊偷盗贡献殿封存的青岚旧脉钥印，要押他去审。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -362,7 +362,7 @@
       "id": "ch0026_b0043",
       "text": "“赵岳若等我查完再动手，就不是赵岳了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -395,8 +395,8 @@
     {
       "id": "ch0026_b0047",
       "text": "赵岳见陆沉渊出来，立刻喝道：“陆沉渊，你昨日在贡献殿鉴出青岚旧脉钥印，今日钥印失窃。有人亲眼见你夜入贡献殿后库。随我去戒律堂受审！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -413,24 +413,24 @@
     {
       "id": "ch0026_b0049",
       "text": "莫老冷声道：“证据呢？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0026_b0050",
       "text": "赵岳道：“后库封阵破损，守库弟子口供在此，封阵残息也指向玄烬残剑。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0026_b0051",
       "text": "赵平趁势道：“我昨日便觉得陆沉渊对钥印过于熟悉，恐怕早有图谋。王执役一时被他话术蒙蔽，才让他得了机会。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -455,8 +455,8 @@
     {
       "id": "ch0026_b0054",
       "text": "赵岳冷声道：“莫老，藏剑峰试剑令不是免罪令。陆沉渊若清白，自可去戒律堂解释。若抗令，便是心虚。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -500,7 +500,7 @@
       "id": "ch0026_b0059",
       "text": "“若我偷了钥印，罪关宗门旧脉，自然该公开。若你诬告，罪关执事滥权，也该公开。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -543,8 +543,8 @@
     {
       "id": "ch0026_b0064",
       "text": "莫老立刻道：“好，就三堂见证。老头子也想看看，是谁敢把偷钥印的脏水泼到藏剑峰头上。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacred_judgement_hall",
       "characters": []
     },
@@ -576,7 +576,7 @@
       "id": "ch0026_b0068",
       "text": "“陆沉渊昨日发现青岚旧脉钥印，今日钥印失窃。后库封阵留有玄烬残剑雷火残息。守库弟子刘显亲眼见其夜入后库。封阵盒空置，人证物证俱在。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -596,15 +596,15 @@
       "id": "ch0026_b0070",
       "text": "“你有何话说？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0026_b0071",
       "text": "陆沉渊道：“先验人证。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -621,7 +621,7 @@
     {
       "id": "ch0026_b0073",
       "text": "赵岳道：“你只管照实说。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -639,8 +639,8 @@
     {
       "id": "ch0026_b0075",
       "text": "戒律堂主问：“你确定是陆沉渊？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -707,8 +707,8 @@
     {
       "id": "ch0026_b0083",
       "text": "陆沉渊道：“错。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -725,8 +725,8 @@
     {
       "id": "ch0026_b0085",
       "text": "陆沉渊继续道：“贡献殿后库第一道门是铁纹阵，第二道是青木阵，第三道才是封阵盒所在。刘显，你若真在后库值守，不会连第一道门都记错。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -743,7 +743,7 @@
     {
       "id": "ch0026_b0087",
       "text": "赵岳喝道：“陆沉渊，你休要混淆！一个值守弟子紧张记错，有何稀奇？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
@@ -771,8 +771,8 @@
     {
       "id": "ch0026_b0090",
       "text": "王执役已经冷着脸开口，“我贡献殿后库昨夜值守者，不是刘显。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -827,8 +827,8 @@
     {
       "id": "ch0026_b0097",
       "text": "陆沉渊道：“那便验封阵。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -853,8 +853,8 @@
     {
       "id": "ch0026_b0100",
       "text": "堂外有人低声道：“这气息真像。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -889,7 +889,7 @@
     {
       "id": "ch0026_b0104",
       "text": "赵平冷笑，“你说拓印就是拓印？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -898,7 +898,7 @@
       "id": "ch0026_b0105",
       "text": "“可验。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -947,7 +947,7 @@
     {
       "id": "ch0026_b0111",
       "text": "莫老冷笑，“拓印的。拓得还不太熟。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -979,7 +979,7 @@
     {
       "id": "ch0026_b0115",
       "text": "赵平强撑道：“后库现场所取。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -987,8 +987,8 @@
     {
       "id": "ch0026_b0116",
       "text": "陆沉渊道：“那钥印呢？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1023,7 +1023,7 @@
     {
       "id": "ch0026_b0120",
       "text": "王执役道：“没有。钥印由我亲手入盒，送入后库。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -1032,7 +1032,7 @@
       "id": "ch0026_b0121",
       "text": "“后库谁有钥？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1040,7 +1040,7 @@
       "id": "ch0026_b0122",
       "text": "“贡献殿正执役、轮值管事、戒律堂备案执事。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1081,8 +1081,8 @@
     {
       "id": "ch0026_b0127",
       "text": "陆沉渊继续道：“请调后库出入阵印。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1091,16 +1091,16 @@
     {
       "id": "ch0026_b0128",
       "text": "赵岳怒道：“你把戒律堂当什么？什么都由你说调就调？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0026_b0129",
       "text": "陆沉渊淡淡道：“若不敢调，便说明出入阵印里有你。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1117,7 +1117,7 @@
     {
       "id": "ch0026_b0131",
       "text": "戒律堂主沉声道：“调。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -1173,8 +1173,8 @@
     {
       "id": "ch0026_b0138",
       "text": "陆沉渊道：“报备人是谁？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1334,14 +1334,14 @@
       "id": "ch0026_b0157",
       "text": "“封阵转移坠！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0026_b0158",
       "text": "莫老冷笑，“好东西啊，赵执事。藏得挺近。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -1384,7 +1384,7 @@
       "id": "ch0026_b0163",
       "text": "“赵岳偷了钥印，还反咬陆沉渊？”",
       "kind": "dialogue",
-      "speaker": "陆川",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1394,7 +1394,7 @@
       "id": "ch0026_b0164",
       "text": "“这也太狠了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1402,7 +1402,7 @@
       "id": "ch0026_b0165",
       "text": "“难怪贡献殿昨日想压价，原来早就盯上了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1427,8 +1427,8 @@
     {
       "id": "ch0026_b0168",
       "text": "陆沉渊道：“你担心，还是叶寒担心？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1461,8 +1461,8 @@
     {
       "id": "ch0026_b0172",
       "text": "陆沉渊继续道：“杂役院周魁盯我的剑，是你传话。剑台许青锋废我，是你安排。贡献殿赵平压价，是你授意。青岚旧脉钥印，你偷走再栽赃。赵岳，你一个外门执事，真有胆子同时动这么多线？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1479,8 +1479,8 @@
     {
       "id": "ch0026_b0174",
       "text": "戒律堂主沉声道：“赵岳，从实招来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1680,7 +1680,7 @@
       "id": "ch0026_b0198",
       "text": "“陆沉渊，你以为抓住我，就能碰到叶寒？我告诉你，叶寒只是传话的人。真正要压你的人，你连名字都不配听！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1715,8 +1715,8 @@
     {
       "id": "ch0026_b0202",
       "text": "赵岳咬牙冷笑，“你想知道？那就自己去问叶寒。他若敢说，你就能听。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1743,8 +1743,8 @@
     {
       "id": "ch0026_b0205",
       "text": "陆沉渊道：“陷阱也有账。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1796,7 +1796,7 @@
       "id": "ch0026_b0211",
       "text": "“叶寒师兄在外门榜前立战帖！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1804,7 +1804,7 @@
       "id": "ch0026_b0212",
       "text": "“他说陆沉渊若自认清白，就上台与他一战。胜者为外门第一，败者交出青岚旧脉钥印相关名额！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1856,7 +1856,7 @@
       "id": "ch0026_b0218",
       "text": "“账本翻到下一页。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     }

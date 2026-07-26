@@ -68,7 +68,7 @@
       "id": "ch0023_b0008",
       "text": "“听说他这两日一直在废矿区搬石。莫不是搬了几块烂矿来换贡献？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -135,8 +135,8 @@
     {
       "id": "ch0023_b0016",
       "text": "赵平慢条斯理地翻开任务册：“姓名。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -144,7 +144,7 @@
       "id": "ch0023_b0017",
       "text": "“陆沉渊。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -196,7 +196,7 @@
       "id": "ch0023_b0023",
       "text": "“材料？”赵平笑了，“废矿区早被掏空几十年，连碎灵砂都淘不出半两。陆师弟，挑战榜上赢了几场，莫不是以为自己眼力也能压过贡献殿？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -230,7 +230,7 @@
       "id": "ch0023_b0027",
       "text": "“这不就是烂玄铁渣？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -238,7 +238,7 @@
       "id": "ch0023_b0028",
       "text": "“废矿搬来的东西，也敢说高阶？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -254,7 +254,7 @@
       "id": "ch0023_b0030",
       "text": "“废矿残渣，杂质过重，可按玄铁下品碎料计。五块，共计三点贡献。加上清理任务二十点，总计二十三点。”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -339,8 +339,8 @@
     {
       "id": "ch0023_b0040",
       "text": "赵平冷笑，“好，那我便按规矩验给你看。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -355,7 +355,7 @@
     {
       "id": "ch0023_b0042",
       "text": "赵平立刻道：“灵性微弱，下品。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
@@ -364,7 +364,7 @@
       "id": "ch0023_b0043",
       "text": "“你验的是外层焦壳。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -372,7 +372,7 @@
       "id": "ch0023_b0044",
       "text": "“矿石外层也是矿石的一部分。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -389,8 +389,8 @@
     {
       "id": "ch0023_b0046",
       "text": "赵平喝道：“谁准你动贡献殿器具？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -398,7 +398,7 @@
       "id": "ch0023_b0047",
       "text": "“宗规第七卷第四条，上缴者若对核验结果有异，可请求公开复验，并可自行剖开样材，但不得损毁核心。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -452,7 +452,7 @@
       "id": "ch0023_b0053",
       "text": "“复验便复验。”赵平咬牙，“若验不出高阶材料，你今日扰乱贡献殿，当场扣一百贡献。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -460,7 +460,7 @@
       "id": "ch0023_b0054",
       "text": "“可以。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -518,7 +518,7 @@
       "id": "ch0023_b0061",
       "text": "“拿鉴灵盘来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -534,7 +534,7 @@
       "id": "ch0023_b0063",
       "text": "“拿来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -599,8 +599,8 @@
     {
       "id": "ch0023_b0071",
       "text": "陆沉渊淡淡道：“宗规第五卷，任务归属篇第十一条。宗门废弃区域内，弟子执行清理任务时发现可用材料，若非任务指定回收物，按发现上缴计贡献，宗门保留优先收购权。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -811,7 +811,7 @@
     {
       "id": "ch0023_b0096",
       "text": "赵平压着怒意道：“这东西一看就是废石，陆沉渊，你还想闹到什么时候？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
@@ -822,7 +822,7 @@
       "id": "ch0023_b0097",
       "text": "“按疑似古物核验。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -830,7 +830,7 @@
       "id": "ch0023_b0098",
       "text": "“古物？”赵平几乎笑出声，“废矿区挖出来的破石片，你说是古物？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -863,8 +863,8 @@
     {
       "id": "ch0023_b0102",
       "text": "赵平立刻道：“既看不出，便不能按古物计。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -881,8 +881,8 @@
     {
       "id": "ch0023_b0104",
       "text": "赵平冷声道：“若你毁了宗门旧物……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -939,7 +939,7 @@
     {
       "id": "ch0023_b0111",
       "text": "钥印中央刻着一个残缺的“岚”字，周围三道云纹环绕，最底部还有一线雷痕，与雷烬玄金的纹路遥相呼应。",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -1149,8 +1149,8 @@
     {
       "id": "ch0023_b0136",
       "text": "陆沉渊转身离开，经过赵平面前时，只淡淡道：“账不是你想压就能压。下一次伸手前，先看清楚那是不是账本。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1202,15 +1202,15 @@
       "id": "ch0023_b0142",
       "text": "“雷烬玄金，青岚旧脉钥印……他一个杂役出身，凭什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0023_b0143",
       "text": "旁边弟子低声道：“叶师兄那边也已知道。叶师兄说，不能再拖。剑台切磋，许青锋会出手。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1241,7 +1241,7 @@
     {
       "id": "ch0023_b0147",
       "text": "赵岳望向贡献殿方向，声音森冷：“秘境线索，他拿不稳。明日剑台，让他连拿剑的手都留下。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
@@ -1267,8 +1267,8 @@
     {
       "id": "ch0023_b0150",
       "text": "他没有回头，只低声道：“来得正好。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": []
     }

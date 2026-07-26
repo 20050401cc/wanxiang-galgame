@@ -349,8 +349,8 @@
     {
       "id": "ch0037_b0042",
       "text": "陆沉渊低声道：“外宗手笔。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -832,7 +832,7 @@
       "id": "ch0037_b0099",
       "text": "“系统，标记可净化资源。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -871,8 +871,8 @@
     {
       "id": "ch0037_b0104",
       "text": "陆沉渊一剑逼退最后几具傀儡，冷声道：“净化能带走的，剩下的留给布局之人自食其果。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "shock_value_surge",
       "characters": [
         "lu_chenyuan"
@@ -914,7 +914,7 @@
       "id": "ch0037_b0109",
       "text": "“能走到这里，倒是让我意外。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -966,7 +966,7 @@
       "id": "ch0037_b0115",
       "text": "“陆沉渊，你若见到这道影，说明你确实有几分本事。可惜，本事越大，死得越快。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -1027,8 +1027,8 @@
     {
       "id": "ch0037_b0122",
       "text": "秦无极的显影继续开口：“赤月核心认的是命格，不认人。你若碰它，你的脉、魂、因果都会成为我的垫脚石。你若不碰，外宗杀阵已经合围，所有人都会以为你夺了核心。你逃不出秘境，也洗不清罪名。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1036,7 +1036,7 @@
       "id": "ch0037_b0123",
       "text": "“这一局，从你踏入赤月深处开始，便已经定了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1086,7 +1086,7 @@
       "id": "ch0037_b0129",
       "text": "“定了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1101,8 +1101,8 @@
     {
       "id": "ch0037_b0131",
       "text": "秦无极显影眼神一冷：“你还敢取？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1280,7 +1280,7 @@
       "id": "ch0037_b0152",
       "text": "“系统。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -1337,7 +1337,7 @@
     {
       "id": "ch0037_b0159",
       "text": "赤月核心中积压无数年的血光冲天而起，整座倒悬宫殿剧烈翻转。秦无极显影终于失去从容，厉声喝道：“你疯了！凭你现在的境界，也敢撬动赤月核心？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_interface",
       "characters": []
@@ -1388,7 +1388,7 @@
       "id": "ch0037_b0165",
       "text": "“核心出世了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -1396,7 +1396,7 @@
       "id": "ch0037_b0166",
       "text": "“陆沉渊在里面！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -1406,7 +1406,7 @@
       "id": "ch0037_b0167",
       "text": "“秦师兄所料不错，他果然要独吞秘境造化！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1464,7 +1464,7 @@
       "id": "ch0037_b0174",
       "text": "“陆沉渊，你挡不住外面的杀局！核心一破，所有人都会杀你！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"

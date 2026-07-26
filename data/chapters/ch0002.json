@@ -54,7 +54,7 @@
       "id": "ch0002_b0006",
       "text": "“他还真敢来？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -62,7 +62,7 @@
       "id": "ch0002_b0007",
       "text": "“我以为他昨晚就该称病了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -70,7 +70,7 @@
       "id": "ch0002_b0008",
       "text": "“少主令挂在他腰上，真是浪费。父亲失踪，自己又是开脉三重，陆家脸都被他丢尽了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -80,7 +80,7 @@
       "id": "ch0002_b0009",
       "text": "“嘘，小声点，人家毕竟还是少主。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -176,7 +176,7 @@
       "id": "ch0002_b0019",
       "text": "“陆沉渊！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆川",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -205,15 +205,15 @@
       "id": "ch0002_b0022",
       "text": "“你昨夜没逃，倒还有几分胆子。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆川",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0002_b0023",
       "text": "陆沉渊淡淡看他：“你有事？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -222,8 +222,8 @@
     {
       "id": "ch0002_b0024",
       "text": "陆川冷笑：“没事，就是提醒你一句。待会儿上了台，我不会因为你是我堂兄就留手。大比凭本事，断胳膊断腿，族规也怪不得我。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -240,8 +240,8 @@
     {
       "id": "ch0002_b0026",
       "text": "一个少女掩唇道：“陆川哥，你别吓他。他这身板，估计一拳就散了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "少女",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -251,7 +251,7 @@
       "id": "ch0002_b0027",
       "text": "“散了也好，省得霸着少主位置。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "少女",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -261,7 +261,7 @@
       "id": "ch0002_b0028",
       "text": "“就是，陆家少主总不能让一个废物当。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "少女",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -314,16 +314,16 @@
     {
       "id": "ch0002_b0034",
       "text": "陆嫣被他看得心里一寒，随即恼羞成怒：“你笑什么？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacred_judgement_hall",
       "characters": []
     },
     {
       "id": "ch0002_b0035",
       "text": "陆沉渊道：“笑你声音挺大。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacred_judgement_hall",
       "characters": [
         "lu_chenyuan"
@@ -340,8 +340,8 @@
     {
       "id": "ch0002_b0037",
       "text": "陆沉渊又道：“希望待会儿还叫得出来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacred_judgement_hall",
       "characters": [
         "lu_chenyuan"
@@ -358,16 +358,16 @@
     {
       "id": "ch0002_b0039",
       "text": "陆嫣脸色涨红：“你！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacred_judgement_hall",
       "characters": []
     },
     {
       "id": "ch0002_b0040",
       "text": "陆川眼神沉下去：“陆沉渊，病了一场，嘴倒是硬了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -396,7 +396,7 @@
       "id": "ch0002_b0043",
       "text": "“大比开始。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "大族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -420,7 +420,7 @@
       "id": "ch0002_b0046",
       "text": "“陆铭，开脉五重。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -428,7 +428,7 @@
       "id": "ch0002_b0047",
       "text": "“陆嫣，开脉六重。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -446,7 +446,7 @@
       "id": "ch0002_b0049",
       "text": "“不错，嫣儿今年进步很大。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -454,7 +454,7 @@
       "id": "ch0002_b0050",
       "text": "“开脉六重，在青岚城年轻一辈也算中上了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -496,7 +496,7 @@
       "id": "ch0002_b0055",
       "text": "“陆川，开脉七重！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -514,7 +514,7 @@
       "id": "ch0002_b0057",
       "text": "“七重！陆川哥果然突破了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -524,7 +524,7 @@
       "id": "ch0002_b0058",
       "text": "“十七岁的开脉七重，已经能进青岚宗外门了吧？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -532,7 +532,7 @@
       "id": "ch0002_b0059",
       "text": "“陆家年轻一辈第一人！”",
       "kind": "dialogue",
-      "speaker": "陆川",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -557,8 +557,8 @@
     {
       "id": "ch0002_b0062",
       "text": "大族老道：“陆川天资不俗，若能保持，陆家未来可期。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "大族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chuan"
@@ -579,7 +579,7 @@
       "id": "ch0002_b0064",
       "text": "“堂兄，该你了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": []
     },
@@ -622,8 +622,8 @@
     {
       "id": "ch0002_b0069",
       "text": "陆嫣嗤笑：“装什么镇定。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": []
     },
@@ -680,8 +680,8 @@
     {
       "id": "ch0002_b0076",
       "text": "陆沉渊心中道：“隐藏。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -747,7 +747,7 @@
       "id": "ch0002_b0084",
       "text": "“陆沉渊，开脉三重！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -765,7 +765,7 @@
       "id": "ch0002_b0086",
       "text": "“果然还是三重！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -773,7 +773,7 @@
       "id": "ch0002_b0087",
       "text": "“我就说他不可能有长进。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -781,7 +781,7 @@
       "id": "ch0002_b0088",
       "text": "“同样是陆家子弟，陆川哥七重，他三重，这少主还坐得住？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -791,8 +791,8 @@
     {
       "id": "ch0002_b0089",
       "text": "陆嫣笑得眼角弯起：“陆沉渊，你昨晚嘴那么硬，我还以为你至少开脉四重了呢。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -812,7 +812,7 @@
       "id": "ch0002_b0091",
       "text": "“堂兄，你这天赋，确实不适合再占着少主之位。你若现在把少主令交出来，我可以在比试时下手轻些。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆川",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -839,8 +839,8 @@
     {
       "id": "ch0002_b0094",
       "text": "陆川盯着那枚令牌：“那本该属于真正能带领陆家的人。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -849,8 +849,8 @@
     {
       "id": "ch0002_b0095",
       "text": "陆沉渊点头：“那你来拿。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -869,8 +869,8 @@
     {
       "id": "ch0002_b0097",
       "text": "高台上，陆承远适时开口：“年轻人有争胜之心是好事。大比本就是检验实力，若陆沉渊能守住少主令，自然没人多说。若守不住，也该顺应族意。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -888,8 +888,8 @@
     {
       "id": "ch0002_b0099",
       "text": "大族老沉声道：“下一项，比武。抽签开始。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "大族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -924,7 +924,7 @@
       "id": "ch0002_b0103",
       "text": "“这也太巧了吧。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -932,7 +932,7 @@
       "id": "ch0002_b0104",
       "text": "“有什么巧不巧的，迟早要打。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -940,7 +940,7 @@
       "id": "ch0002_b0105",
       "text": "“开脉三重对七重，陆沉渊惨了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -999,7 +999,7 @@
       "id": "ch0002_b0111",
       "text": "“堂兄，我最后给你一次机会。跪下，认输，把少主令交出来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆川",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1008,8 +1008,8 @@
     {
       "id": "ch0002_b0112",
       "text": "陆沉渊看着他：“你废话一直这么多吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1029,7 +1029,7 @@
       "id": "ch0002_b0114",
       "text": "“找死！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "裁判",
       "background": "clan_stage",
       "characters": []
     },
@@ -1073,7 +1073,7 @@
       "id": "ch0002_b0119",
       "text": "“陆川哥动真格了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -1083,7 +1083,7 @@
       "id": "ch0002_b0120",
       "text": "“陆沉渊躲不开！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1339,7 +1339,7 @@
       "id": "ch0002_b0149",
       "text": "“怎么可能！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1459,8 +1459,8 @@
     {
       "id": "ch0002_b0163",
       "text": "陆川咬牙道：“你偷袭！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": [
         "lu_chuan"
@@ -1469,8 +1469,8 @@
     {
       "id": "ch0002_b0164",
       "text": "场下有人回过神，也跟着喊：“对！陆沉渊刚才肯定用了什么阴招！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1479,8 +1479,8 @@
     {
       "id": "ch0002_b0165",
       "text": "陆沉渊看向裁判：“开始了吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1489,16 +1489,16 @@
     {
       "id": "ch0002_b0166",
       "text": "裁判愣了一下：“开……开始了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "裁判",
       "background": "clan_stage",
       "characters": []
     },
     {
       "id": "ch0002_b0167",
       "text": "陆沉渊又问：“我动了吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1533,8 +1533,8 @@
     {
       "id": "ch0002_b0171",
       "text": "陆沉渊转向陆川：“我站着让你打，你还说我偷袭？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -1589,7 +1589,7 @@
       "id": "ch0002_b0177",
       "text": "“裂山三叠！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": []
     },
@@ -1826,8 +1826,8 @@
     {
       "id": "ch0002_b0204",
       "text": "他盯着陆沉渊，声音发沉：“陆沉渊，你隐藏了修为？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "大族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1878,8 +1878,8 @@
     {
       "id": "ch0002_b0210",
       "text": "陆承远眼神阴沉，强压怒火：“沉渊，族中大比，不是让你用邪门手段逞凶的地方。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1919,8 +1919,8 @@
     {
       "id": "ch0002_b0214",
       "text": "陆沉渊继续道：“还是说，今日这场大比，只能我输，不能我赢？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1963,8 +1963,8 @@
     {
       "id": "ch0002_b0219",
       "text": "大族老沉声道：“够了。比试还未结束。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "大族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -2035,7 +2035,7 @@
       "id": "ch0002_b0227",
       "text": "“川儿！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -2072,7 +2072,7 @@
       "id": "ch0002_b0231",
       "text": "“陆沉渊！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆川",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -2090,7 +2090,7 @@
       "id": "ch0002_b0233",
       "text": "“我要你死！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -2106,7 +2106,7 @@
       "id": "ch0002_b0235",
       "text": "“爆血丹！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "rebirth_room",
       "characters": []
     },
@@ -2114,7 +2114,7 @@
       "id": "ch0002_b0236",
       "text": "“陆川疯了？大比不能用禁药！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "rebirth_room",
       "characters": [
         "lu_chuan"
@@ -2124,7 +2124,7 @@
       "id": "ch0002_b0237",
       "text": "“这下陆沉渊危险了，爆血丹能让开脉境短时间提升两重！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -2144,8 +2144,8 @@
     {
       "id": "ch0002_b0239",
       "text": "小竹惊叫：“少主！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "小竹",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan",

@@ -137,8 +137,8 @@
     {
       "id": "ch0036_b0016",
       "text": "陆沉渊指尖拂过玉佩裂口，声音低沉：“开启。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -217,8 +217,8 @@
     {
       "id": "ch0036_b0025",
       "text": "前世的陆沉渊嘶声道：“胡说！我父亲绝不会签那种东西！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -252,7 +252,7 @@
       "id": "ch0036_b0029",
       "text": "“陆家主，你若早些认命，何至于此？”灰袍执事叹息一声，语气却没有半分怜悯，“把赤月秘境所得交出来，再把陆沉渊的命格转契画押，至少能给陆家留几条旁支血脉。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "ancient_world_gate",
       "characters": [
         "lu_chenyuan"
@@ -270,7 +270,7 @@
       "id": "ch0036_b0031",
       "text": "“我陆镇南一生行事，无愧天地。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -278,7 +278,7 @@
       "id": "ch0036_b0032",
       "text": "“你们要陆家的东西，可以抢。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -286,7 +286,7 @@
       "id": "ch0036_b0033",
       "text": "“要我儿的命，不行。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "clan_stage",
       "characters": []
     },
@@ -496,7 +496,7 @@
       "id": "ch0036_b0058",
       "text": "“用震惊值。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -575,8 +575,8 @@
     {
       "id": "ch0036_b0067",
       "text": "赤云门一名年轻弟子笑着说：“陆公子，你机缘到了。只要进入血池，便能洗去旧伤，重塑脉轮。林姑娘已经替你问过，这池中没有杀阵。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -604,8 +604,8 @@
     {
       "id": "ch0036_b0070",
       "text": "赤云门弟子催促：“怎么，连林姑娘都不信？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -665,15 +665,15 @@
       "id": "ch0036_b0077",
       "text": "“陆公子，别怪我们。有人出价太高。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0036_b0078",
       "text": "前世陆沉渊挣扎着看向林清雪：“你也知道？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -702,15 +702,15 @@
       "id": "ch0036_b0081",
       "text": "“这不是我说的池子……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0036_b0082",
       "text": "赤云门弟子嗤笑：“林姑娘，现在说这些有什么用？你那封信，不就是让他来这里吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -865,8 +865,8 @@
     {
       "id": "ch0036_b0100",
       "text": "他取出黑珠，低声道：“少主命格已剥，但还缺最后一道亲族血契。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -875,16 +875,16 @@
     {
       "id": "ch0036_b0101",
       "text": "赤云门弟子问：“陆镇南那边呢？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "causality_debt_ledger",
       "characters": []
     },
     {
       "id": "ch0036_b0102",
       "text": "暗卫淡淡道：“已经在办。只要他不肯签，就让他背上勾结秘境邪祟的罪名。死人不会辩解，活人只会相信胜者给出的文书。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -927,8 +927,8 @@
     {
       "id": "ch0036_b0107",
       "text": "赤云门弟子大怒：“林清雪，你疯了？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -937,8 +937,8 @@
     {
       "id": "ch0036_b0108",
       "text": "林清雪脸色苍白，却咬牙道：“我只是让他来问机缘，不是让你们害他！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -947,7 +947,7 @@
     {
       "id": "ch0036_b0109",
       "text": "暗卫冷冷看她一眼：“林姑娘，别忘了你的处境。你以为没有秦公子点头，你能在秘境里活到现在？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
@@ -1193,8 +1193,8 @@
     {
       "id": "ch0036_b0138",
       "text": "前世陆沉渊抬头，声音嘶哑：“为什么是我？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1203,7 +1203,7 @@
     {
       "id": "ch0036_b0139",
       "text": "秦无极淡淡道：“因为你合适。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
@@ -1212,15 +1212,15 @@
       "id": "ch0036_b0140",
       "text": "“陆家的旧脉，赤月的钥匙，陆镇南的骨气，还有你那点可笑的不甘，都正好能填进局里。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
     {
       "id": "ch0036_b0141",
       "text": "前世陆沉渊惨笑：“所以我这一生，从开局就是你们算好的？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1254,7 +1254,7 @@
       "id": "ch0036_b0145",
       "text": "“不是一生……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -1262,7 +1262,7 @@
       "id": "ch0036_b0146",
       "text": "“是许多次……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -1670,7 +1670,7 @@
       "id": "ch0036_b0194",
       "text": "“又是陆沉渊？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -1680,7 +1680,7 @@
       "id": "ch0036_b0195",
       "text": "“他在禁区里做了什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1688,7 +1688,7 @@
       "id": "ch0036_b0196",
       "text": "“刚才赤月显圣还不够，现在连禁区深处都被他撬动了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -1865,8 +1865,8 @@
     {
       "id": "ch0036_b0217",
       "text": "林清雪终于开口：“陆沉渊。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -1886,8 +1886,8 @@
     {
       "id": "ch0036_b0219",
       "text": "她握紧袖中旧信，声音有些发颤：“你在里面……看见了什么？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1923,7 +1923,7 @@
       "id": "ch0036_b0223",
       "text": "“看见了一封信。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1940,8 +1940,8 @@
     {
       "id": "ch0036_b0225",
       "text": "陆沉渊淡淡道：“也看见了一个迟疑的人。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1995,7 +1995,7 @@
       "id": "ch0036_b0231",
       "text": "“想活着离开秘境，就别再替任何人传话。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -2078,8 +2078,8 @@
     {
       "id": "ch0036_b0241",
       "text": "陆沉渊看着前方血雾中的山谷轮廓，低声道：“那就先从前两个开始。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"

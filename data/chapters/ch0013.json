@@ -77,7 +77,7 @@
     {
       "id": "ch0013_b0009",
       "text": "“少主，真不用我跟着？”车外，陆家一名老仆压低声音问。",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "clan_stage",
       "characters": [
@@ -87,8 +87,8 @@
     {
       "id": "ch0013_b0010",
       "text": "陆沉渊淡淡道：“回去守着我父亲。陆镇南现在不能再出任何差错。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -147,7 +147,7 @@
     {
       "id": "ch0013_b0017",
       "text": "门内传来沙哑声音：“白日不开夜门，客人走错了。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -181,8 +181,8 @@
     {
       "id": "ch0013_b0021",
       "text": "一个瘦削伙计探出头，扫过陆沉渊的黑铁面具，眼神微变：“贵客请。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -251,8 +251,8 @@
     {
       "id": "ch0013_b0029",
       "text": "陆沉渊声音压得低沉：“地契。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -261,7 +261,7 @@
     {
       "id": "ch0013_b0030",
       "text": "伙计一怔：“地契？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -278,7 +278,7 @@
       "id": "ch0013_b0032",
       "text": "“寒鸦岭一带，废矿、荒山、旧洞，凡是无人接手的，都拿来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -334,15 +334,15 @@
       "id": "ch0013_b0039",
       "text": "“听说客人想买寒鸦岭的废矿？”胖掌柜把“废”字咬得格外重，“那地方可不吉利，买回去修坟都嫌晦气。”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "掌柜",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0013_b0040",
       "text": "陆沉渊坐下：“开价。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -351,16 +351,16 @@
     {
       "id": "ch0013_b0041",
       "text": "胖掌柜翻开账册，故意慢吞吞地说：“寒鸦岭东坡三号矿，废弃二十年。北沟七号矿，塌过两次，死了四十七个矿奴。西岭鸦口矿，倒是占地大些，可里头毒瘴重，连野狗都不进去。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "掌柜",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0013_b0042",
       "text": "他说完，眯眼看陆沉渊：“贵客真要？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -369,8 +369,8 @@
     {
       "id": "ch0013_b0043",
       "text": "陆沉渊抬眸：“鸦口矿。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -406,7 +406,7 @@
       "id": "ch0013_b0047",
       "text": "“鸦口矿？那不是挂了五年都没人要的赔钱货？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -414,7 +414,7 @@
       "id": "ch0013_b0048",
       "text": "“去年有人想进去捡漏，才走到半洞就被毒瘴熏成了黑脸，抬出来没半个时辰就断气。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -422,15 +422,15 @@
       "id": "ch0013_b0049",
       "text": "“这年头还有人主动买棺材坑，稀奇。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "掌柜",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0013_b0050",
       "text": "胖掌柜笑意更深：“贵客眼光独到。鸦口矿地契完整，连着周围三十亩荒地，只是价钱嘛……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "掌柜",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -455,8 +455,8 @@
     {
       "id": "ch0013_b0053",
       "text": "胖掌柜眼睛一亮，又强压贪色：“这可不够。黑市规矩，来路干净的地契，比明面官契还稳。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -514,7 +514,7 @@
       "id": "ch0013_b0060",
       "text": "“败家子啊。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -522,7 +522,7 @@
       "id": "ch0013_b0061",
       "text": "“怕不是哪个家族里出来的傻少爷，被人骗了还替人数钱。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -636,7 +636,7 @@
     {
       "id": "ch0013_b0074",
       "text": "胖掌柜合上账册，故作为难：“贵客，这鸦口矿虽旧，但毕竟占着寒鸦岭外道口，万一哪天又有人发现矿脉……”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": []
@@ -694,8 +694,8 @@
     {
       "id": "ch0013_b0081",
       "text": "陆沉渊声音平静：“废矿就是废矿。你若真觉得能翻身，黑市不会挂五年。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -704,8 +704,8 @@
     {
       "id": "ch0013_b0082",
       "text": "胖掌柜干笑：“贵客说的是。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "掌柜",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -740,8 +740,8 @@
     {
       "id": "ch0013_b0086",
       "text": "“现在，够了吗？”陆沉渊问。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -750,8 +750,8 @@
     {
       "id": "ch0013_b0087",
       "text": "胖掌柜脸上的贪婪终于收敛，换成谨慎：“够。自然够。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -814,7 +814,7 @@
       "id": "ch0013_b0094",
       "text": "“鸦口矿底，埋着一口白骨泉。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -941,7 +941,7 @@
     {
       "id": "ch0013_b0109",
       "text": "胖掌柜将地契推来：“贵客按个手印，鸦口矿从今日起便归你所有。黑市只保契，不保命。寒鸦岭那地方出了事，别找我们。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
@@ -1043,16 +1043,16 @@
     {
       "id": "ch0013_b0121",
       "text": "胖掌柜忍不住问：“贵客买这废矿，莫非真知道什么门道？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "掌柜",
       "background": "causality_debt_ledger",
       "characters": []
     },
     {
       "id": "ch0013_b0122",
       "text": "陆沉渊看了他一眼：“知道。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1077,8 +1077,8 @@
     {
       "id": "ch0013_b0125",
       "text": "陆沉渊淡淡道：“知道它够便宜。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1095,8 +1095,8 @@
     {
       "id": "ch0013_b0127",
       "text": "胖掌柜脸色青一阵白一阵，最后也跟着笑：“贵客真会说笑。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "掌柜",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1133,8 +1133,8 @@
     {
       "id": "ch0013_b0131",
       "text": "出了黑市，当铺后门外已停着一辆租来的旧马车。陆沉渊上车后，车夫问：“客人去哪？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_city_night",
       "characters": [
         "lu_chenyuan"
@@ -1151,16 +1151,16 @@
     {
       "id": "ch0013_b0133",
       "text": "车夫手一抖：“那地方夜里不能去。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_city_night",
       "characters": []
     },
     {
       "id": "ch0013_b0134",
       "text": "陆沉渊道：“加钱。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_city_night",
       "characters": [
         "lu_chenyuan"
@@ -1169,7 +1169,7 @@
     {
       "id": "ch0013_b0135",
       "text": "车夫咬牙：“得先说好，我只送到岭外三里。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_city_night",
       "characters": []
@@ -1178,7 +1178,7 @@
       "id": "ch0013_b0136",
       "text": "“可以。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_city_night",
       "characters": []
     },
@@ -1212,22 +1212,22 @@
       "id": "ch0013_b0140",
       "text": "“他身边没人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0013_b0141",
       "text": "有人低声问：“杀？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0013_b0142",
       "text": "烧伤死士冷笑：“不急。等他入了废矿，叫天天不应，叫地地不灵。二房那边的人已经忍了太久，林家也不会让他活着去查寒鸦岭。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": []
@@ -1236,7 +1236,7 @@
       "id": "ch0013_b0143",
       "text": "“可他毕竟是陆家少主。”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1246,7 +1246,7 @@
       "id": "ch0013_b0144",
       "text": "“少主？”烧伤死士眼中恨意翻涌，“陆承远倒了，我们这些人还能回头吗？陆沉渊不死，二房永无翻身之日。”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -1464,8 +1464,8 @@
     {
       "id": "ch0013_b0170",
       "text": "陆沉渊低声道：“娘，当年欠你的账，我来收第一笔。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"

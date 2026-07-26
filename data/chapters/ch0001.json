@@ -26,7 +26,7 @@
       "id": "ch0001_b0003",
       "text": "“沉渊，忍一忍。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -52,7 +52,7 @@
       "id": "ch0001_b0006",
       "text": "“你身负玄骨，本就是为天命而生。今日以你为祭，助无缺登临帝路，你也算死得其所。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
       "characters": [
         "qin_wuque"
@@ -117,8 +117,8 @@
     {
       "id": "ch0001_b0013",
       "text": "陆沉渊嘶声道：“清雪……你也知情？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -147,7 +147,7 @@
       "id": "ch0001_b0016",
       "text": "“陆沉渊，你挡了无缺的路。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -187,7 +187,7 @@
       "id": "ch0001_b0020",
       "text": "“陆师兄，别这么看我。天命只需一个人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "秦无缺",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -205,7 +205,7 @@
       "id": "ch0001_b0022",
       "text": "“你护了她十年，可她终究会站在天命身边。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "秦无缺",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -230,8 +230,8 @@
     {
       "id": "ch0001_b0025",
       "text": "云衡真人淡淡开口：“时辰到了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
       "characters": [
         "yunheng_zhenren"
@@ -323,7 +323,7 @@
       "id": "ch0001_b0035",
       "text": "“还想来世？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "云衡真人",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -339,7 +339,7 @@
       "id": "ch0001_b0037",
       "text": "“祭品，就该魂飞魄散。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -720,7 +720,7 @@
       "id": "ch0001_b0081",
       "text": "“少主，你醒了吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "小竹",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -757,8 +757,8 @@
     {
       "id": "ch0001_b0085",
       "text": "小竹隔着门道：“二爷那边派人送话，说少主若是明日怕丢脸，可以称病不去。族中会替少主保留最后一点体面。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "小竹",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan",
@@ -809,8 +809,8 @@
     {
       "id": "ch0001_b0090",
       "text": "陆沉渊淡淡道：“告诉他们，明日我会去。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -827,8 +827,8 @@
     {
       "id": "ch0001_b0092",
       "text": "小竹小声道：“少主，你身子还没好，陆川少爷已经开脉七重了，他们都说……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "小竹",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan",
@@ -848,7 +848,7 @@
       "id": "ch0001_b0094",
       "text": "“说你只有开脉三重，上去也是挨打。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "小竹",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1091,8 +1091,8 @@
     {
       "id": "ch0001_b0123",
       "text": "“新手礼包呢？”陆沉渊问。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1427,7 +1427,7 @@
       "id": "ch0001_b0162",
       "text": "“少主？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "小竹",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1464,8 +1464,8 @@
     {
       "id": "ch0001_b0166",
       "text": "小竹犹豫道：“可陆川少爷真的很强……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "小竹",
       "background": "rebirth_room",
       "characters": [
         "xiaozhu",

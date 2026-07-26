@@ -32,7 +32,7 @@
       "id": "ch0022_b0004",
       "text": "“陆沉渊，你又闹什么？”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -52,7 +52,7 @@
       "id": "ch0022_b0006",
       "text": "“不是闹，是报案。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -68,7 +68,7 @@
       "id": "ch0022_b0008",
       "text": "“宗规第三卷第四十一款，私扣月供，按夺供论。第六十三款，擅改杂役分工，致弟子伤残者，按害同门论。第九十七款，贡献牌私收私换，按侵吞宗门公账论。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -104,7 +104,7 @@
       "id": "ch0022_b0012",
       "text": "“听说他一天完成三百六十贡献。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -112,7 +112,7 @@
       "id": "ch0022_b0013",
       "text": "“今日又把周魁押到执事堂？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -147,8 +147,8 @@
     {
       "id": "ch0022_b0017",
       "text": "执事沉默片刻，冷声道：“周魁，账册属实？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -232,7 +232,7 @@
       "id": "ch0022_b0027",
       "text": "“什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -240,7 +240,7 @@
       "id": "ch0022_b0028",
       "text": "“杂役申请外门挑战榜？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -248,7 +248,7 @@
       "id": "ch0022_b0029",
       "text": "“他疯了吧？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -313,8 +313,8 @@
     {
       "id": "ch0022_b0037",
       "text": "陆沉渊道：“宗规第二卷，外门条，第二十九款：被临时降役者，若三日内贡献满三百，且无宗门处分，可申请恢复外门考核。考核方式，可由执事堂安排，也可选择挑战榜公开试炼。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -339,8 +339,8 @@
     {
       "id": "ch0022_b0040",
       "text": "陆沉渊继续道：“我昨日完成三百六十贡献，执事堂已录入。今日周魁一案，我是报案者，不是受处分者。按规矩，我有资格申请公开试炼。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -349,8 +349,8 @@
     {
       "id": "ch0022_b0041",
       "text": "围观弟子中有人惊呼：“还真有这一条？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -368,7 +368,7 @@
       "id": "ch0022_b0043",
       "text": "“准。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -459,8 +459,8 @@
     {
       "id": "ch0022_b0054",
       "text": "赵岳冷笑，“马晋虽然是榜尾，但一手裂石掌专打骨节。让他废陆沉渊一条胳膊。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -580,7 +580,7 @@
       "id": "ch0022_b0068",
       "text": "“马晋败了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": []
     },
@@ -588,7 +588,7 @@
       "id": "ch0022_b0069",
       "text": "“他连剑都没拔！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "clan_stage",
       "characters": []
     },
@@ -945,8 +945,8 @@
     {
       "id": "ch0022_b0110",
       "text": "对方登台后第一句话便道：“陆沉渊，你今日走到这里够了。再往上，不是你能碰的。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -955,8 +955,8 @@
     {
       "id": "ch0022_b0111",
       "text": "陆沉渊道：“榜在这里，不是你嘴里。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -999,8 +999,8 @@
     {
       "id": "ch0022_b0116",
       "text": "剑魂低语：“这掌法，空有皮相。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1125,8 +1125,8 @@
     {
       "id": "ch0022_b0131",
       "text": "执事沉声道：“陆沉渊，连续挑战消耗极大，你可以明日再战。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1162,7 +1162,7 @@
       "id": "ch0022_b0135",
       "text": "“第五十名。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -1220,15 +1220,15 @@
       "id": "ch0022_b0142",
       "text": "“有人让我废你。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
     {
       "id": "ch0022_b0143",
       "text": "陆沉渊道：“你可以拒绝。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1246,7 +1246,7 @@
       "id": "ch0022_b0145",
       "text": "“那就还债。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1367,8 +1367,8 @@
     {
       "id": "ch0022_b0159",
       "text": "剑魂忽然发出低笑：“要不要借火？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1376,7 +1376,7 @@
       "id": "ch0022_b0160",
       "text": "“借一寸。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1480,7 +1480,7 @@
       "id": "ch0022_b0172",
       "text": "“按宗规，陆沉渊完成公开试炼，恢复外门身份。并以挑战榜第五十名身份，享外门前五十月供，获破脉泉候选资格。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -1614,7 +1614,7 @@
       "id": "ch0022_b0188",
       "text": "“叶师兄，是我办事不利。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1630,7 +1630,7 @@
       "id": "ch0022_b0190",
       "text": "“他进前五十了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },

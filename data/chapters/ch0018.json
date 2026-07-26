@@ -99,8 +99,8 @@
     {
       "id": "ch0018_b0011",
       "text": "在她身后，一名内门弟子低声道：“林师妹，叶寒师兄说了，今日考核若那人只是侥幸过阵，不必理会。若真有些能耐，便记录下来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -144,7 +144,7 @@
       "id": "ch0018_b0016",
       "text": "“入门考核，共三关。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -152,7 +152,7 @@
       "id": "ch0018_b0017",
       "text": "“第一关，灵根脉象。测根基，验潜力。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -160,7 +160,7 @@
       "id": "ch0018_b0018",
       "text": "“第二关，战力。以同境傀儡为试，按时限与击破程度排名。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "tianjiao_banquet",
       "characters": []
     },
@@ -168,7 +168,7 @@
       "id": "ch0018_b0019",
       "text": "“第三关，心魔。入幻阵，观心性。心志崩溃者，直接淘汰。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "tianjiao_banquet",
       "characters": []
     },
@@ -294,7 +294,7 @@
       "id": "ch0018_b0034",
       "text": "“六纹寒脉，凝脉初期，优上。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -310,7 +310,7 @@
       "id": "ch0018_b0036",
       "text": "“难怪能入内门视线。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -318,7 +318,7 @@
       "id": "ch0018_b0037",
       "text": "“林清雪果然天资不凡。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -356,8 +356,8 @@
     {
       "id": "ch0018_b0041",
       "text": "赵岳在一旁冷声道：“陆沉渊，上前测脉。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -393,7 +393,7 @@
       "id": "ch0018_b0045",
       "text": "“山门威压或许是体魄特殊，测脉石可做不了假。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -401,7 +401,7 @@
       "id": "ch0018_b0046",
       "text": "“若只是开脉初期，禁忌异常就是笑话了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -450,7 +450,7 @@
     {
       "id": "ch0018_b0052",
       "text": "赵岳眼中亮起恶意：“无纹？陆沉渊，你该不会连开脉都不稳吧？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
@@ -537,7 +537,7 @@
       "id": "ch0018_b0062",
       "text": "“七纹满显？不对，这是……”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -577,7 +577,7 @@
       "id": "ch0018_b0067",
       "text": "“超限？”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "众人",
       "background": "system_interface",
       "characters": []
     },
@@ -585,7 +585,7 @@
       "id": "ch0018_b0068",
       "text": "“测脉石坏了吧？”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "众人",
       "background": "system_interface",
       "characters": []
     },
@@ -593,7 +593,7 @@
       "id": "ch0018_b0069",
       "text": "“七纹之上还有超限？”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "众人",
       "background": "system_interface",
       "characters": []
     },
@@ -634,7 +634,7 @@
     {
       "id": "ch0018_b0074",
       "text": "赵岳脸色铁青，却不敢再当众质疑测脉石，只能咬牙道：“第一关，暂列第一。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "shock_value_surge",
       "characters": []
@@ -709,7 +709,7 @@
       "id": "ch0018_b0083",
       "text": "“战力前十无忧。”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -726,8 +726,8 @@
     {
       "id": "ch0018_b0085",
       "text": "赵岳立刻道：“陆沉渊，第二关。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -855,7 +855,7 @@
       "id": "ch0018_b0100",
       "text": "“这傀儡速度怎么这么快？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -1023,7 +1023,7 @@
       "id": "ch0018_b0120",
       "text": "“三息。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1062,24 +1062,24 @@
     {
       "id": "ch0018_b0125",
       "text": "高台一名长老看向赵岳，目光沉了沉：“这尊傀儡的阵纹，为何与其他不同？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "sacrifice_hall",
       "characters": []
     },
     {
       "id": "ch0018_b0126",
       "text": "赵岳脸色惨白：“弟子不知……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "sacrifice_hall",
       "characters": []
     },
     {
       "id": "ch0018_b0127",
       "text": "陆沉渊看都没看他，只淡淡道：“许是赵执事觉得我资质低，特意照顾。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacrifice_hall",
       "characters": [
         "lu_chenyuan"
@@ -1186,8 +1186,8 @@
     {
       "id": "ch0018_b0140",
       "text": "长老评判：“心性优，第三关前十。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1205,8 +1205,8 @@
     {
       "id": "ch0018_b0142",
       "text": "赵岳咬牙道：“陆沉渊，入阵。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1302,7 +1302,7 @@
       "id": "ch0018_b0153",
       "text": "“陆沉渊。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "sacrifice_hall",
       "characters": [
         "lu_chenyuan"
@@ -1320,7 +1320,7 @@
       "id": "ch0018_b0155",
       "text": "“你不过是再死一次。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1336,7 +1336,7 @@
       "id": "ch0018_b0157",
       "text": "“跪下。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1344,7 +1344,7 @@
       "id": "ch0018_b0158",
       "text": "“认命。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1352,7 +1352,7 @@
       "id": "ch0018_b0159",
       "text": "“天命不可逆。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1418,7 +1418,7 @@
       "id": "ch0018_b0167",
       "text": "“你不是我。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1443,8 +1443,8 @@
     {
       "id": "ch0018_b0170",
       "text": "血雾翻涌，祭坛上的叶寒虚影冷笑：“证据？你能拿什么逆天命？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1478,7 +1478,7 @@
       "id": "ch0018_b0174",
       "text": "“拿命。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1595,8 +1595,8 @@
     {
       "id": "ch0018_b0188",
       "text": "负责记录的弟子看着石碑，声音发干：“心魔关……三息破阵。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1604,7 +1604,7 @@
       "id": "ch0018_b0189",
       "text": "“判定……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1620,7 +1620,7 @@
       "id": "ch0018_b0191",
       "text": "“第一。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1772,7 +1772,7 @@
       "id": "ch0018_b0209",
       "text": "“陆沉渊，三关综合第一。按青岚宗规矩，可入外门甲等名册，另赐入门资源三倍。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -1831,8 +1831,8 @@
     {
       "id": "ch0018_b0216",
       "text": "陆沉渊淡淡道：“今日多谢。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1967,8 +1967,8 @@
     {
       "id": "ch0018_b0232",
       "text": "一名黑衣弟子跪在门外，低声汇报：“叶师兄，陆沉渊三关第一，赵岳没压住他。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1986,7 +1986,7 @@
       "id": "ch0018_b0234",
       "text": "“林清雪怎么说？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -1996,7 +1996,7 @@
       "id": "ch0018_b0235",
       "text": "“林师妹没有表态，只是看起来……受了些影响。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -2020,15 +2020,15 @@
       "id": "ch0018_b0238",
       "text": "“有意思。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0018_b0239",
       "text": "黑衣弟子低头道：“是否要让他入不了外门甲等名册？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -2036,14 +2036,14 @@
       "id": "ch0018_b0240",
       "text": "“不必。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0018_b0241",
       "text": "院内之人淡淡道：“刚入宗就动手，太明显。先盯着他，看他接触谁，修什么，怕什么。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -2052,7 +2052,7 @@
       "id": "ch0018_b0242",
       "text": "“若他只是昙花一现，就让他自己摔死。”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -2076,7 +2076,7 @@
       "id": "ch0018_b0245",
       "text": "“我会亲自清账。”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": []
     }

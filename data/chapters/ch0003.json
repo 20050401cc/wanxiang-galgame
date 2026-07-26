@@ -64,7 +64,7 @@
       "id": "ch0003_b0007",
       "text": "“此战，陆沉渊胜。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事长老",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -84,7 +84,7 @@
       "id": "ch0003_b0009",
       "text": "“慢着！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事长老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -151,7 +151,7 @@
       "id": "ch0003_b0016",
       "text": "“陆沉渊。”陆承远一字一顿，“你修为多年不进，昨夜还是开脉三重，今日却能一指破裂山拳，一掌压下爆血丹。你敢说，这里面没有鬼？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -178,7 +178,7 @@
       "id": "ch0003_b0019",
       "text": "“昨夜还是开脉三重？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -186,7 +186,7 @@
       "id": "ch0003_b0020",
       "text": "“陆沉渊这些年确实没动静。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -196,15 +196,15 @@
       "id": "ch0003_b0021",
       "text": "“这提升也太离谱了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0003_b0022",
       "text": "族老席上，三族老陆明岳拄杖起身，声音阴冷：“家族大比，最忌外道邪术。若有人以邪法乱我陆家根基，此战不但不能算，还要废其修为，押入地牢审问！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -264,7 +264,7 @@
       "id": "ch0003_b0029",
       "text": "“陆沉渊，你若清白，便跪下受查！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -317,8 +317,8 @@
     {
       "id": "ch0003_b0035",
       "text": "陆承远脸色一沉：“放肆！我是陆家大长老！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -364,7 +364,7 @@
       "id": "ch0003_b0040",
       "text": "“你礼呢？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": []
     },
@@ -415,8 +415,8 @@
     {
       "id": "ch0003_b0046",
       "text": "陆沉渊目光扫过族老席：“三族老说邪法乱族，要废修为入地牢。很好，我问你，陆家族规第七卷第三条，审少主，需几位族老联印？需不需要族中百人见证？需不需要先验灵根、验血脉、验功法痕迹？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_world_gate",
       "characters": [
         "lu_chenyuan"
@@ -433,8 +433,8 @@
     {
       "id": "ch0003_b0048",
       "text": "陆沉渊声音更冷：“答不上来？我替你答。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -471,8 +471,8 @@
     {
       "id": "ch0003_b0052",
       "text": "陆沉渊转头看向执事长老：“陆川大比服爆血丹，众目睽睽，按族规如何处置？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -490,7 +490,7 @@
     {
       "id": "ch0003_b0054",
       "text": "他看了一眼陆承远，又看了一眼陆沉渊手里的少主令，艰难开口：“大比服禁丹者，废当场名次，禁足三年，追查丹源。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": [
@@ -512,8 +512,8 @@
     {
       "id": "ch0003_b0056",
       "text": "陆承远冷声道：“现在说的是你！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -611,8 +611,8 @@
     {
       "id": "ch0003_b0067",
       "text": "陆承远压着怒意：“牙尖嘴利不能证明清白。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -622,7 +622,7 @@
       "id": "ch0003_b0068",
       "text": "“那就验。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -656,7 +656,7 @@
       "id": "ch0003_b0072",
       "text": "“请测灵碑。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -691,16 +691,16 @@
     {
       "id": "ch0003_b0076",
       "text": "三族老立刻道：“测灵碑只能测灵力，邪术未必显形。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0003_b0077",
       "text": "陆沉渊看都不看他：“那你刚才凭什么定我邪术？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -778,7 +778,7 @@
       "id": "ch0003_b0086",
       "text": "“好。”陆承远咬牙，“测。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -937,8 +937,8 @@
     {
       "id": "ch0003_b0105",
       "text": "执事长老愣了好几息，才颤声道：“测灵碑显示，陆沉渊，开脉五重巅峰，灵力纯净，无邪煞，无外道附骨，无血脉污染。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事长老",
       "background": "ancient_world_gate",
       "characters": [
         "lu_chenyuan"
@@ -948,7 +948,7 @@
       "id": "ch0003_b0106",
       "text": "“无邪煞！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事长老",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -956,7 +956,7 @@
       "id": "ch0003_b0107",
       "text": "“开脉五重巅峰？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -964,7 +964,7 @@
       "id": "ch0003_b0108",
       "text": "“昨夜到今日，连破两重？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -972,7 +972,7 @@
       "id": "ch0003_b0109",
       "text": "“这不是邪术，这是天赋回来了吧！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -997,16 +997,16 @@
     {
       "id": "ch0003_b0112",
       "text": "三族老猛地一拍扶手：“不可能！再测一次！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0003_b0113",
       "text": "陆沉渊回头看他：“族规里写了，不服测灵碑，可请祖祠骨镜复验。三族老，你要请吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1033,8 +1033,8 @@
     {
       "id": "ch0003_b0116",
       "text": "陆承远冷冷道：“测灵碑无邪，不代表没有其他手段。你提升诡异，仍需禁足三日，待族老会详查。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1044,7 +1044,7 @@
       "id": "ch0003_b0117",
       "text": "“禁足？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1080,7 +1080,7 @@
       "id": "ch0003_b0121",
       "text": "“陆家大比，陆川服爆血丹，违禁在先；败后大长老一脉不查丹源，反扣少主邪术；测灵碑已证清白，仍要禁足胜者。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -1091,7 +1091,7 @@
       "id": "ch0003_b0122",
       "text": "“诸位族人，外客，林家小姐，今日此事，你们都看见了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1118,8 +1118,8 @@
     {
       "id": "ch0003_b0125",
       "text": "陆承远怒喝：“你敢裹挟外客？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1129,15 +1129,15 @@
       "id": "ch0003_b0126",
       "text": "“我只是说事实。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0003_b0127",
       "text": "陆沉渊抬起少主令：“陆家族规第九卷，大比结果由执事堂当场宣布，三息内无人拿出实证，结果入册。现在，陆川败，我胜。谁反对，拿证据。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -1189,8 +1189,8 @@
     {
       "id": "ch0003_b0133",
       "text": "陆沉渊看向执事长老：“入册。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1207,8 +1207,8 @@
     {
       "id": "ch0003_b0135",
       "text": "陆沉渊淡淡道：“你不写，我请祖祠查你。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1234,7 +1234,7 @@
       "id": "ch0003_b0138",
       "text": "“陆家大比，陆沉渊胜陆川，名次晋首。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -1323,7 +1323,7 @@
       "id": "ch0003_b0148",
       "text": "“好，好一个少主。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1341,15 +1341,15 @@
       "id": "ch0003_b0150",
       "text": "“陆镇南失踪多年，你以为一块令牌还能护你多久？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0003_b0151",
       "text": "陆沉渊抬眸：“至少今日，它能压住你。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1394,8 +1394,8 @@
     {
       "id": "ch0003_b0156",
       "text": "陆川被抬下去时，忽然睁开血红的眼，喉咙里发出含糊的嘶吼：“陆沉渊……你活不过今晚……祠堂……他们在祠堂……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆川",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",

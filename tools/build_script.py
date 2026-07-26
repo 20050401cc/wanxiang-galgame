@@ -2,19 +2,39 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT.parent / "rebirth_system_xuanhuan_1m" / "exports" / "novel_full.txt"
+SOURCE = Path(os.environ.get("WANXIANG_NOVEL_SOURCE", ROOT.parent / "rebirth_system_xuanhuan_1m" / "exports" / "novel_full.txt"))
 OUT = ROOT / "data" / "script.json"
 MANIFEST_OUT = ROOT / "data" / "manifest.json"
 CHAPTER_DIR = ROOT / "data" / "chapters"
 
+
+def asset_relative(group: str, key: str) -> str:
+    for extension in (".webp", ".png"):
+        candidate = ROOT / "assets" / group / f"{key}{extension}"
+        if candidate.exists():
+            return f"assets/{group}/{key}{extension}"
+    return f"assets/{group}/{key}.webp"
+
 CHAPTER_RE = re.compile(r"^第[一二三四五六七八九十百千万零〇两\d]+章\s+(.+)$")
 QUOTE_RE = re.compile(r"^[“\"].+[”\"]$")
+OPEN_QUOTE_RE = re.compile(r"[“\"]")
+INLINE_SPEECH_RE = re.compile(
+    r"(?:"
+    r"[：:]\s*[“\"]"
+    r"|(?:道|说道|问道|问|答道|答|开口|喊道|喝道|吼道|笑道|冷笑|嗤笑|"
+    r"低声|轻声|沉声|淡淡道|怒道|厉声|嘶声|朗声|传音|喃喃)"
+    r"[^。！？；]{0,6}[：:]?\s*[“\"]"
+    r"|[”\"]\s*[^。！？；]{0,14}"
+    r"(?:道|说道|问道|问|答道|开口|喊道|喝道|吼道|笑道|低声|轻声|沉声)"
+    r")"
+)
 
 
 BACKGROUND_RULES = [
@@ -123,16 +143,68 @@ CHARACTER_RULES = {
     "lu_chengyuan": re.compile(r"陆承远|二叔|二爷"),
 }
 
-SPEAKER_HINTS = {
-    "陆沉渊": re.compile(r"陆沉渊|他笑|他声音|他嘶声|他低吼|主角"),
-    "林清雪": re.compile(r"林清雪|清雪|她抬起眼|她终究"),
-    "秦无缺": re.compile(r"秦无缺|无缺|金袍"),
-    "云衡真人": re.compile(r"云衡真人|师尊|真人"),
-    "小竹": re.compile(r"小竹|丫鬟"),
-    "沈清鸾": re.compile(r"沈清鸾|圣女"),
-    "陆川": re.compile(r"陆川|堂弟"),
-    "陆承远": re.compile(r"陆承远|二叔|二爷"),
+SPEAKER_ALIASES = {
+    "陆沉渊": re.compile(r"陆沉渊"),
+    "林清雪": re.compile(r"林清雪|清雪"),
+    "秦无缺": re.compile(r"秦无缺|无缺"),
+    "云衡真人": re.compile(r"云衡真人|云衡"),
+    "小竹": re.compile(r"小竹"),
+    "沈清鸾": re.compile(r"沈清鸾"),
+    "陆川": re.compile(r"陆川"),
+    "陆承远": re.compile(r"陆承远"),
 }
+
+ADDRESSEE_ALIASES = {
+    "陆沉渊": re.compile(r"^(?:陆沉渊|沉渊|陆师兄|堂兄|少主)[，,！!？?]"),
+    "林清雪": re.compile(r"^(?:林清雪|清雪)[，,！!？?]"),
+    "秦无缺": re.compile(r"^(?:秦无缺|无缺)[，,！!？?]"),
+    "云衡真人": re.compile(r"^(?:云衡真人|云衡|师尊|真人)[，,！!？?]"),
+    "小竹": re.compile(r"^(?:小竹)[，,！!？?]"),
+    "沈清鸾": re.compile(r"^(?:沈清鸾|圣女)[，,！!？?]"),
+    "陆川": re.compile(r"^(?:陆川|堂弟)[，,！!？?]"),
+    "陆承远": re.compile(r"^(?:陆承远|二叔|二爷)[，,！!？?]"),
+}
+
+SPEAKER_ACTION_RE = re.compile(
+    r"道|说|问|答|开口|喊|喝|吼|笑|冷哼|嗤笑|声音|语气|嘶声|低声|"
+    r"轻声|沉声|怒|抬|看|望|盯|皱|点头|摇头|转身|走|站|伸手|垂眸|"
+    r"挑眉|抬眼|闭眼|咬牙|沉默|咳|拍|起身|站起|坐"
+)
+
+PRONOUN_CONTINUITY_RE = re.compile(
+    r"^(?:他|她)(?:又|却|只|便|忽然|缓缓|淡淡|冷冷|微微)?"
+    r"(?:笑|开口|问|说|低声|沉声|冷声|喝|吼|抬|看|望|盯|皱|"
+    r"点头|摇头|转身|伸手|垂眸|挑眉|闭|咬牙|沉默|一掌|挥|拍|压下|退|回)"
+)
+
+IDENTITY_CUE_RE = re.compile(r"是|正是|原来是|声音|还在|门外")
+CONTINUATION_CUE_RE = re.compile(r"静了|安静|沉默|片刻|停顿|顿了顿|一瞬")
+CROWD_CUE_RE = re.compile(
+    r"(?:众人|人群|全场|满场|场下|弟子们|族人们|修士们|四周|周围|演武场)"
+    r"[^。！？]{0,24}(?:议论|喊|惊呼|低呼|哄笑|低笑|窃窃私语|哗然|"
+    r"沸腾|炸开|嘲笑|称赞|声音|响起|传来)"
+    r"|有人[^。！？]{0,12}(?:道|说|喊|惊呼|开口)"
+    r"|低笑声|议论声|哄笑|窃窃私语|一片哗然|一阵惊呼|一阵低呼|爆发出[^。！？]{0,8}笑"
+)
+SAME_SPEAKER_CUE_RE = re.compile(r"我替你答|继续道|又道|接着道|补充道|重复道|声音更|话音未落")
+
+GENERIC_SPEAKER_RULES = (
+    ("大族老", re.compile(r"大族老")),
+    ("执事长老", re.compile(r"执事长老")),
+    ("族老", re.compile(r"族老")),
+    ("长老", re.compile(r"长老")),
+    ("执事", re.compile(r"执事")),
+    ("裁判", re.compile(r"裁判")),
+    ("掌柜", re.compile(r"掌柜")),
+    ("管事", re.compile(r"管事")),
+    ("使者", re.compile(r"使者")),
+    ("守卫", re.compile(r"守卫|侍卫")),
+    ("少女", re.compile(r"少女")),
+    ("老者", re.compile(r"老者")),
+    ("男子", re.compile(r"男子")),
+    ("女子", re.compile(r"女子")),
+    ("弟子", re.compile(r"弟子")),
+)
 
 
 @dataclass
@@ -166,16 +238,242 @@ def detect_characters(text: str) -> list[str]:
     return chars
 
 
-def detect_speaker(text: str, previous: str) -> str:
+def detect_kind(text: str) -> str:
     if text.startswith("【"):
-        return "万象借势系统"
-    if not QUOTE_RE.match(text):
+        return "system"
+    if QUOTE_RE.match(text) or INLINE_SPEECH_RE.search(text):
+        return "dialogue"
+    return "narration"
+
+
+def known_speaker_scores(text: str) -> dict[str, float]:
+    scores: dict[str, float] = {}
+    for speaker, pattern in SPEAKER_ALIASES.items():
+        best = 0.0
+        matches = list(pattern.finditer(text))
+        for match in matches:
+            position = match.start()
+            score = 2.0
+            if position <= 4:
+                score += 8.0
+            elif position <= 16:
+                score += 5.0
+            following = text[match.end() : match.end() + 18]
+            if SPEAKER_ACTION_RE.search(following):
+                score += 5.0
+            preceding = text[max(0, position - 5) : position]
+            if re.search(r"看着|望向|盯着|对着|冲着|握住|抓住|扶住|抱住|拉住|向$", preceding):
+                score -= 20.0
+            best = max(best, score)
+        if len(matches) == 1:
+            best += 1.0
+        if best > 0:
+            scores[speaker] = best
+    return scores
+
+
+def strongest_known_speaker(text: str, threshold: float = 7.0) -> str:
+    scores = known_speaker_scores(text)
+    if not scores:
         return ""
-    context = previous[-160:]
-    for speaker, pattern in SPEAKER_HINTS.items():
-        if pattern.search(context):
+    ranked = sorted(scores.items(), key=lambda item: item[1], reverse=True)
+    if ranked[0][1] < threshold:
+        return ""
+    if len(ranked) > 1 and ranked[0][1] - ranked[1][1] < 2:
+        return ""
+    return ranked[0][0]
+
+
+def generic_speaker(text: str, require_action: bool = True) -> str:
+    if CROWD_CUE_RE.search(text):
+        return "众人"
+    if require_action and not SPEAKER_ACTION_RE.search(text):
+        return ""
+    for label, pattern in GENERIC_SPEAKER_RULES:
+        if pattern.search(text):
+            return label
+    return ""
+
+
+def detect_inline_speaker(text: str) -> str:
+    quote = OPEN_QUOTE_RE.search(text)
+    if quote is None:
+        return ""
+
+    attribution = re.sub(r"“[^”]*”|\"[^\"]*\"", " ", text)
+    speaker = strongest_known_speaker(attribution, threshold=5.0)
+    if speaker:
+        return speaker
+    speaker = generic_speaker(attribution)
+    if speaker:
+        return speaker
+
+    prefix = text[: quote.start()]
+    if prefix:
+        speaker = strongest_known_speaker(prefix, threshold=5.0)
+        if speaker:
+            return speaker
+        speaker = generic_speaker(prefix)
+        if speaker:
+            return speaker
+
+    closing = max(text.rfind("”"), text.rfind('"'))
+    if closing >= 0 and closing + 1 < len(text):
+        suffix = text[closing + 1 :]
+        speaker = strongest_known_speaker(suffix, threshold=5.0)
+        if speaker:
+            return speaker
+        speaker = generic_speaker(suffix)
+        if speaker:
             return speaker
     return ""
+
+
+def quote_addressees(text: str) -> set[str]:
+    quote_text = text.lstrip("“\"")
+    addressees = {
+        speaker
+        for speaker, pattern in ADDRESSEE_ALIASES.items()
+        if pattern.search(quote_text)
+    }
+    quote_content = text.strip().strip("“”\"").rstrip("。！？!?…")
+    for speaker, pattern in SPEAKER_ALIASES.items():
+        if pattern.fullmatch(quote_content):
+            addressees.add(speaker)
+    return addressees
+
+
+def contextual_generic_speaker(
+    paragraphs: list[str],
+    index: int,
+    inferred_speakers: list[str],
+) -> str:
+    previous = paragraphs[index - 1] if index > 0 else ""
+    previous_two = paragraphs[index - 2] if index > 1 else ""
+    following = paragraphs[index + 1] if index + 1 < len(paragraphs) else ""
+
+    for context in (previous, following):
+        speaker = generic_speaker(context)
+        if speaker and speaker != "众人":
+            return speaker
+
+    if CROWD_CUE_RE.search(previous) or CROWD_CUE_RE.search(previous_two):
+        return "众人"
+    if inferred_speakers and inferred_speakers[-1] == "众人":
+        return "众人"
+    return ""
+
+
+def infer_standalone_speaker(
+    paragraphs: list[str],
+    index: int,
+    previous_speaker: str,
+    last_focus: str,
+    inferred_speakers: list[str],
+) -> str:
+    generic = contextual_generic_speaker(paragraphs, index, inferred_speakers)
+    if generic:
+        return generic
+    scores: dict[str, float] = {}
+
+    def add_scores(source: dict[str, float], factor: float) -> None:
+        for speaker, score in source.items():
+            scores[speaker] = scores.get(speaker, 0.0) + score * factor
+
+    previous = paragraphs[index - 1] if index > 0 else ""
+    previous_two = paragraphs[index - 2] if index > 1 else ""
+    following = paragraphs[index + 1] if index + 1 < len(paragraphs) else ""
+    following_two = paragraphs[index + 2] if index + 2 < len(paragraphs) else ""
+
+    previous_kind = detect_kind(previous) if previous else "narration"
+    if previous_kind != "dialogue":
+        add_scores(known_speaker_scores(previous), 1.0)
+        if not previous_two or detect_kind(previous_two) != "dialogue":
+            add_scores(known_speaker_scores(previous_two), 0.58)
+
+    if previous_speaker in SPEAKER_ALIASES:
+        if PRONOUN_CONTINUITY_RE.search(previous):
+            scores[previous_speaker] = scores.get(previous_speaker, 0.0) + 7.0
+        elif previous and QUOTE_RE.match(previous):
+            scores[previous_speaker] = scores.get(previous_speaker, 0.0) + 3.0
+        elif CONTINUATION_CUE_RE.search(previous):
+            scores[previous_speaker] = scores.get(previous_speaker, 0.0) + 6.0
+        else:
+            scores[previous_speaker] = scores.get(previous_speaker, 0.0) + 1.5
+    if last_focus in SPEAKER_ALIASES:
+        scores[last_focus] = scores.get(last_focus, 0.0) + 2.0
+        if PRONOUN_CONTINUITY_RE.search(previous_two):
+            scores[last_focus] = scores.get(last_focus, 0.0) + 5.0
+
+    recent_other = next(
+        (
+            speaker
+            for speaker in reversed(inferred_speakers[-10:])
+            if speaker in SPEAKER_ALIASES and speaker != previous_speaker
+        ),
+        "",
+    )
+    previous_inline = detect_inline_speaker(previous) if previous else ""
+    if SAME_SPEAKER_CUE_RE.search(previous) and previous_speaker in SPEAKER_ALIASES:
+        scores[previous_speaker] = scores.get(previous_speaker, 0.0) + 8.0
+    elif previous_inline == previous_speaker and recent_other:
+        scores[recent_other] = scores.get(recent_other, 0.0) + 8.0
+        scores[previous_speaker] = scores.get(previous_speaker, 0.0) - 3.0
+    elif previous and QUOTE_RE.match(previous) and "？" in previous and recent_other:
+        scores[recent_other] = scores.get(recent_other, 0.0) + 8.0
+        scores[previous_speaker] = scores.get(previous_speaker, 0.0) - 2.0
+    elif (
+        previous
+        and QUOTE_RE.match(previous)
+        and len(previous) <= 14
+        and inferred_speakers
+        and inferred_speakers[-1] == previous_speaker
+    ):
+        scores[previous_speaker] = scores.get(previous_speaker, 0.0) + 3.0
+
+    future_scores = known_speaker_scores(following)
+    future_factor = 0.82 if IDENTITY_CUE_RE.search(following) and detect_kind(following) != "dialogue" else 0.12
+    add_scores(future_scores, future_factor)
+    if (
+        following_two
+        and not QUOTE_RE.match(following)
+        and (IDENTITY_CUE_RE.search(following) or not future_scores)
+    ):
+        add_scores(known_speaker_scores(following_two), 0.6)
+
+    for addressee in quote_addressees(paragraphs[index]):
+        scores[addressee] = scores.get(addressee, 0.0) - 20.0
+
+    ranked = sorted(scores.items(), key=lambda item: item[1], reverse=True)
+    if ranked and ranked[0][1] >= 7.0:
+        if len(ranked) == 1 or ranked[0][1] - ranked[1][1] >= 2.0:
+            return ranked[0][0]
+    return generic
+
+
+def detect_speaker(
+    text: str,
+    kind: str,
+    paragraphs: list[str],
+    index: int,
+    previous_speaker: str,
+    last_focus: str,
+    inferred_speakers: list[str],
+) -> str:
+    if kind == "system":
+        return "万象借势系统"
+    if kind != "dialogue":
+        return ""
+    inline = detect_inline_speaker(text)
+    if inline:
+        return inline
+    return infer_standalone_speaker(
+        paragraphs,
+        index,
+        previous_speaker,
+        last_focus,
+        inferred_speakers,
+    )
 
 
 def split_chapters(text: str) -> list[dict]:
@@ -234,17 +532,30 @@ def build() -> dict:
     split = split_chapters(normalized)
 
     total_beats = 0
+    dialogue_count = 0
+    attributed_dialogue_count = 0
     last_bg = "key_art"
     processed_chapters = []
 
     for chapter in split["chapters"]:
         beats: list[Beat] = []
-        previous = ""
-        for paragraph_index, text in enumerate(chapter["paragraphs"], start=1):
+        paragraphs = chapter["paragraphs"]
+        previous_speaker = ""
+        last_focus = ""
+        inferred_speakers: list[str] = []
+        for paragraph_index, text in enumerate(paragraphs, start=1):
             bg = detect_background(text, last_bg)
             chars = detect_characters(text)
-            speaker = detect_speaker(text, previous)
-            kind = "system" if text.startswith("【") else "dialogue" if QUOTE_RE.match(text) else "narration"
+            kind = detect_kind(text)
+            speaker = detect_speaker(
+                text,
+                kind,
+                paragraphs,
+                paragraph_index - 1,
+                previous_speaker,
+                last_focus,
+                inferred_speakers,
+            )
             beat = Beat(
                 id=f"{chapter['id']}_b{paragraph_index:04d}",
                 text=text,
@@ -255,8 +566,19 @@ def build() -> dict:
             )
             beats.append(beat)
             total_beats += 1
+            if kind == "dialogue":
+                dialogue_count += 1
+                if speaker:
+                    attributed_dialogue_count += 1
             last_bg = bg
-            previous += "\n" + text
+            inferred_speakers.append(speaker)
+            if speaker in SPEAKER_ALIASES:
+                previous_speaker = speaker
+                last_focus = speaker
+            elif kind == "narration":
+                focus = strongest_known_speaker(text)
+                if focus:
+                    last_focus = focus
 
         processed_chapters.append(
             {
@@ -271,50 +593,34 @@ def build() -> dict:
     payload = {
         "meta": {
             **split["meta"],
-            "sourceFile": str(SOURCE),
+            "sourceFile": SOURCE.name,
             "sourceSha256": source_hash,
             "sourceCharacters": len(normalized),
             "chapterCount": len(processed_chapters),
             "beatCount": total_beats,
+            "dialogueCount": dialogue_count,
+            "attributedDialogueCount": attributed_dialogue_count,
             "restorationPolicy": "Every displayed story beat stores an exact paragraph from novel_full.txt; scene, speaker, and asset cues are additive metadata only.",
+            "speakerInferencePolicy": "High-confidence attribution from inline tags and local action context; ambiguous dialogue remains anonymous instead of being forced onto a named character.",
         },
         "assets": {
             "backgrounds": {
-                "key_art": "assets/backgrounds/key_art.png",
-                "sacrifice_hall": "assets/backgrounds/sacrifice_hall.png",
-                "rebirth_room": "assets/backgrounds/rebirth_room.png",
-                "qinglan_city_night": "assets/backgrounds/qinglan_city_night.png",
-                "lu_family_hall": "assets/backgrounds/lu_family_hall.png",
-                "lin_family_hall": "assets/backgrounds/lin_family_hall.png",
-                "clan_stage": "assets/backgrounds/clan_stage.png",
-                "qinglan_zong_gate": "assets/backgrounds/qinglan_zong_gate.png",
-                "law_enforcement_hall": "assets/backgrounds/law_enforcement_hall.png",
-                "sect_trial_realm": "assets/backgrounds/sect_trial_realm.png",
-                "pill_pavilion": "assets/backgrounds/pill_pavilion.png",
-                "royal_court": "assets/backgrounds/royal_court.png",
-                "sacred_judgement_hall": "assets/backgrounds/sacred_judgement_hall.png",
-                "tianjiao_banquet": "assets/backgrounds/tianjiao_banquet.png",
-                "ancient_world_gate": "assets/backgrounds/ancient_world_gate.png",
-                "ancient_battlefield": "assets/backgrounds/ancient_battlefield.png",
-                "burial_emperor_plain": "assets/backgrounds/burial_emperor_plain.png",
-                "outer_heaven_battlefield": "assets/backgrounds/outer_heaven_battlefield.png",
-                "return_zero_gate": "assets/backgrounds/return_zero_gate.png",
-                "system_mission_panel": "assets/backgrounds/system_mission_panel.png",
-                "causality_debt_ledger": "assets/backgrounds/causality_debt_ledger.png",
-                "shock_value_surge": "assets/backgrounds/shock_value_surge.png",
-                "reverse_causality_space": "assets/backgrounds/reverse_causality_space.png",
-                "system_interface": "assets/backgrounds/system_interface.png",
-                "system_void": "assets/backgrounds/system_void.png",
+                key: asset_relative("backgrounds", key)
+                for key in (
+                    "key_art", "sacrifice_hall", "rebirth_room", "qinglan_city_night", "lu_family_hall",
+                    "lin_family_hall", "clan_stage", "qinglan_zong_gate", "law_enforcement_hall",
+                    "sect_trial_realm", "pill_pavilion", "royal_court", "sacred_judgement_hall",
+                    "tianjiao_banquet", "ancient_world_gate", "ancient_battlefield", "burial_emperor_plain",
+                    "outer_heaven_battlefield", "return_zero_gate", "system_mission_panel", "causality_debt_ledger",
+                    "shock_value_surge", "reverse_causality_space", "system_interface", "system_void",
+                )
             },
             "characters": {
-                "lu_chenyuan": "assets/characters/lu_chenyuan.png",
-                "lin_qingxue": "assets/characters/lin_qingxue.png",
-                "qin_wuque": "assets/characters/qin_wuque.png",
-                "yunheng_zhenren": "assets/characters/yunheng_zhenren.png",
-                "xiaozhu": "assets/characters/xiaozhu.png",
-                "shen_qingluan": "assets/characters/shen_qingluan.png",
-                "lu_chuan": "assets/characters/lu_chuan.png",
-                "lu_chengyuan": "assets/characters/lu_chengyuan.png",
+                key: asset_relative("characters", key)
+                for key in (
+                    "lu_chenyuan", "lin_qingxue", "qin_wuque", "yunheng_zhenren",
+                    "xiaozhu", "shen_qingluan", "lu_chuan", "lu_chengyuan",
+                )
             },
         },
         "chapters": processed_chapters,

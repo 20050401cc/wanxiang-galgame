@@ -201,7 +201,7 @@
     {
       "id": "ch0014_b0024",
       "text": "“确定他进了这里？”有人低声问。",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
@@ -210,7 +210,7 @@
       "id": "ch0014_b0025",
       "text": "“白日有人亲眼看见他买下鸦口矿，车夫也说他在岭外下车。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -218,7 +218,7 @@
       "id": "ch0014_b0026",
       "text": "“一个人？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -226,14 +226,14 @@
       "id": "ch0014_b0027",
       "text": "“一个人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
     {
       "id": "ch0014_b0028",
       "text": "黑衣首领冷笑：“陆家少主真是命大。白天刚在林家脸上写休书，晚上就敢独自跑到废矿来。陆镇南那老东西若知道儿子死在这里，不知还能不能撑住。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": [
@@ -243,7 +243,7 @@
     {
       "id": "ch0014_b0029",
       "text": "旁边一人道：“二房那边说了，最好别留全尸。矿洞塌方，妖物撕咬，都比刀伤干净。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
       "characters": []
@@ -251,7 +251,7 @@
     {
       "id": "ch0014_b0030",
       "text": "另一人压低声音：“林家也派了人？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": []
@@ -259,7 +259,7 @@
     {
       "id": "ch0014_b0031",
       "text": "黑衣首领瞥他一眼：“不该问的别问。今晚只办一件事，杀陆沉渊。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": [
@@ -329,7 +329,7 @@
     {
       "id": "ch0014_b0039",
       "text": "刚踏进矿道，最前面那名死士就皱眉：“有血味。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": []
@@ -394,7 +394,7 @@
       "id": "ch0014_b0047",
       "text": "“闭气！”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -505,16 +505,16 @@
     {
       "id": "ch0014_b0060",
       "text": "黑衣首领眼中杀意大盛：“你果然早有准备！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": []
     },
     {
       "id": "ch0014_b0061",
       "text": "陆沉渊淡淡道：“你们来得比我想得慢。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -547,7 +547,7 @@
     {
       "id": "ch0014_b0065",
       "text": "黑衣首领怒喝：“一起上！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
@@ -617,16 +617,16 @@
     {
       "id": "ch0014_b0073",
       "text": "那死士狞笑：“就这点力气？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": []
     },
     {
       "id": "ch0014_b0074",
       "text": "陆沉渊眼神平静：“够了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -662,7 +662,7 @@
       "id": "ch0014_b0078",
       "text": "“第二个。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -751,7 +751,7 @@
     {
       "id": "ch0014_b0089",
       "text": "剩下死士神色一紧，本能地转头去看。黑衣首领怒道：“别被声音骗了！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_interface",
       "characters": []
@@ -852,7 +852,7 @@
       "id": "ch0014_b0101",
       "text": "“陆沉渊，你以为靠这些小把戏就能活？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -887,8 +887,8 @@
     {
       "id": "ch0014_b0105",
       "text": "黑衣首领眼中露出喜色：“你终究只是开脉境！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": []
     },
@@ -905,8 +905,8 @@
     {
       "id": "ch0014_b0107",
       "text": "他抬起头：“你不也是？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": []
     },
@@ -1039,16 +1039,16 @@
     {
       "id": "ch0014_b0123",
       "text": "黑衣首领咳血冷笑：“你心里不是清楚？二房不会放过你，林家也不会放过你。你废了他们的棋，坏了他们的局，真以为一纸休书就能翻天？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0014_b0124",
       "text": "陆沉渊蹲下，目光冷漠：“林家为什么盯着鸦口矿？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1073,8 +1073,8 @@
     {
       "id": "ch0014_b0127",
       "text": "陆沉渊继续问：“青岚宗的名额，和寒鸦岭到底做了什么交易？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1117,8 +1117,8 @@
     {
       "id": "ch0014_b0132",
       "text": "黑血从黑衣首领唇角流出，他死死盯着陆沉渊，喉间发出破碎笑声：“你查下去，也会死……陆沉渊，你娘当年……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1362,7 +1362,7 @@
       "id": "ch0014_b0161",
       "text": "“原来你们也欠债。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     }

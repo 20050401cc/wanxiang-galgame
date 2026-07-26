@@ -8,7 +8,7 @@
       "id": "ch0012_b0001",
       "text": "“休书？”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -80,7 +80,7 @@
       "id": "ch0012_b0009",
       "text": "“此等心性，非良配。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -88,7 +88,7 @@
       "id": "ch0012_b0010",
       "text": "“今日陆沉渊以陆家少主之名，休弃林氏清雪。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan",
@@ -99,7 +99,7 @@
       "id": "ch0012_b0011",
       "text": "“自此婚契断绝，恩怨清算。林氏须当场归还婚契原件、云纹半印及陆家旧聘，不得以青岚宗、林家势名相胁。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -160,7 +160,7 @@
     {
       "id": "ch0012_b0018",
       "text": "林问鹤终于反应过来，勃然大怒：“放肆！你二人尚未成婚，何来休书？陆沉渊，你敢坏清雪名声！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": [
@@ -171,8 +171,8 @@
     {
       "id": "ch0012_b0019",
       "text": "陆沉渊把笔搁下，淡淡道：“你们登门退婚时，倒没想过坏我名声。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -182,7 +182,7 @@
       "id": "ch0012_b0020",
       "text": "“婚契未成亲，却有聘礼，有信物，有两家祖名见证。你林家能用它压我，我陆家为何不能用它休你？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -198,7 +198,7 @@
       "id": "ch0012_b0022",
       "text": "“若林长老觉得不妥，那便请林家承认今日登门不是退婚，而是无约生事。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -231,8 +231,8 @@
     {
       "id": "ch0012_b0026",
       "text": "林清雪声音微颤：“陆沉渊，你一定要做到这一步？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -353,7 +353,7 @@
       "id": "ch0012_b0039",
       "text": "“陆沉渊。”林清雪强迫自己冷静，“你这样做，只会让青岚宗厌恶陆家。你以为一纸休书能改变什么？我入宗之后，所见所遇，皆是你无法想象的天地。今日你逞一时口舌，日后只会后悔。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -443,7 +443,7 @@
     {
       "id": "ch0012_b0049",
       "text": "他阴沉道：“陆少主，好手段。但休书这种东西，林家不会认。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": [
@@ -454,7 +454,7 @@
       "id": "ch0012_b0050",
       "text": "“认不认不重要。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -519,8 +519,8 @@
     {
       "id": "ch0012_b0058",
       "text": "陆沉渊抬眼：“陆家认，就够了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -599,8 +599,8 @@
     {
       "id": "ch0012_b0067",
       "text": "陆沉渊将休书递给大长老：“誊抄三份。一份留陆家，一份送林家，一份挂在青岚城公证楼。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -609,7 +609,7 @@
     {
       "id": "ch0012_b0068",
       "text": "“不可！”林问鹤怒喝。",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": []
@@ -644,7 +644,7 @@
       "id": "ch0012_b0072",
       "text": "“陆沉渊，你找死！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -843,8 +843,8 @@
     {
       "id": "ch0012_b0095",
       "text": "他刚要再出手，陆家大长老已起身，沉声道：“林问鹤，你当我陆家无人？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "clan_stage",
       "characters": []
     },
@@ -1124,7 +1124,7 @@
     {
       "id": "ch0012_b0127",
       "text": "林问鹤怒极反笑：“好，好一个陆少主。今日之辱，林家记下了。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": [
@@ -1134,8 +1134,8 @@
     {
       "id": "ch0012_b0128",
       "text": "陆沉渊道：“记清楚些，是我休了林清雪，不是她退了我。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -1172,7 +1172,7 @@
       "id": "ch0012_b0132",
       "text": "“陆沉渊，你会后悔的。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1208,7 +1208,7 @@
       "id": "ch0012_b0136",
       "text": "“换一句吧。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1435,8 +1435,8 @@
     {
       "id": "ch0012_b0163",
       "text": "大长老失声道：“这是……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1588,14 +1588,14 @@
       "id": "ch0012_b0181",
       "text": "“三日后，我出城。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0012_b0182",
       "text": "大长老心头一震：“去寒鸦岭？”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
       "characters": []

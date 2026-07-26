@@ -67,8 +67,8 @@
     {
       "id": "ch0025_b0008",
       "text": "白眉长老道：“陆沉渊，你入我剑堂。老夫给你三次入剑池资格，玄烬残剑也可由剑堂替你修补。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -77,8 +77,8 @@
     {
       "id": "ch0025_b0009",
       "text": "黑袍长老冷笑：“修补？那是你的说法。剑修的剑，不是越完整越好。此子剑意初成，心中有账，手中有尺，入戒律堂更合适。我可给他戒律副令，让他查外门压事之案。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -94,7 +94,7 @@
       "id": "ch0025_b0011",
       "text": "“静修三年？”黑袍长老嗤笑，“他若真静修三年，外门这些账早被人抹干净了。”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -222,7 +222,7 @@
       "id": "ch0025_b0026",
       "text": "“你剑意初成，心性也不错。今日若愿拜入老夫门下，先前外门之事，到此为止。赵岳该罚，许青锋该养伤，叶寒那边老夫会让他亲自向你赔礼。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -292,7 +292,7 @@
       "id": "ch0025_b0034",
       "text": "“长老所说的外门之事，包括杂役院私扣月供，贡献殿压价，剑台废人令，还是青岚旧脉钥印被人提前盯上？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -308,7 +308,7 @@
       "id": "ch0025_b0036",
       "text": "“年轻人，宗门水深。很多事，追到尽头未必对你有利。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -316,7 +316,7 @@
       "id": "ch0025_b0037",
       "text": "“对我无利，还是对别人不利？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -339,8 +339,8 @@
     {
       "id": "ch0025_b0040",
       "text": "陆沉渊道：“若前面是账，剑就该向前。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -376,7 +376,7 @@
       "id": "ch0025_b0044",
       "text": "“意味着旧账继续算。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -392,7 +392,7 @@
       "id": "ch0025_b0046",
       "text": "“好，好一个旧账继续算！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -460,7 +460,7 @@
       "id": "ch0025_b0054",
       "text": "“藏剑峰？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -468,7 +468,7 @@
       "id": "ch0025_b0055",
       "text": "“那座峰不是二十年没有收人了吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -476,7 +476,7 @@
       "id": "ch0025_b0056",
       "text": "“谁敲的钟？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -575,8 +575,8 @@
     {
       "id": "ch0025_b0068",
       "text": "韩长老顺着他的目光看向远处孤峰，淡淡道：“藏剑峰早已衰落。峰主多年不问宗务，弟子不过三五人，连月供都常被内务堂拖欠。陆沉渊，你若入那里，今日这些长老给你的东西，全都没有。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -586,7 +586,7 @@
       "id": "ch0025_b0069",
       "text": "“有账可查吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "system_interface",
       "characters": []
     },
@@ -601,8 +601,8 @@
     {
       "id": "ch0025_b0071",
       "text": "陆沉渊重复道：“藏剑峰，有账可查吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -611,8 +611,8 @@
     {
       "id": "ch0025_b0072",
       "text": "黑袍长老沉默片刻，道：“藏剑峰不归外门内务直接管辖，按旧制，持试剑令者可调阅与剑器、旧案、宗门封存兵录有关的部分档案。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -646,7 +646,7 @@
       "id": "ch0025_b0076",
       "text": "“他疯了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -654,7 +654,7 @@
       "id": "ch0025_b0077",
       "text": "“剑堂不要，戒律堂不要，韩长老也拒了，去藏剑峰？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -662,7 +662,7 @@
       "id": "ch0025_b0078",
       "text": "“藏剑峰那地方，除了旧剑和灰，什么都没有！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -678,15 +678,15 @@
       "id": "ch0025_b0080",
       "text": "“你确定？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0025_b0081",
       "text": "陆沉渊道：“确定。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -769,8 +769,8 @@
     {
       "id": "ch0025_b0091",
       "text": "黑袍长老低声道：“你多年不收弟子，今日为何出面？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -785,16 +785,16 @@
     {
       "id": "ch0025_b0093",
       "text": "韩长老冷冷道：“藏剑峰若要收人，也要过内门名册。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0025_b0094",
       "text": "莫老笑道：“名册归你管，试剑令不归你管。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -883,8 +883,8 @@
     {
       "id": "ch0025_b0105",
       "text": "陆沉渊道：“正好。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -936,7 +936,7 @@
       "id": "ch0025_b0111",
       "text": "“陆沉渊，路是你自己选的。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -956,7 +956,7 @@
       "id": "ch0025_b0113",
       "text": "“账也是你们自己欠的。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1075,8 +1075,8 @@
     {
       "id": "ch0025_b0127",
       "text": "陆沉渊道：“意思是你今晚最好把能藏的账藏好。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1104,7 +1104,7 @@
       "id": "ch0025_b0130",
       "text": "“不是威胁。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "causality_debt_ledger",
       "characters": []
     },

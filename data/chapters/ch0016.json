@@ -82,7 +82,7 @@
       "id": "ch0016_b0010",
       "text": "“陆沉渊近来行事太过激烈。”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -91,8 +91,8 @@
     {
       "id": "ch0016_b0011",
       "text": "三族老放下茶盏，缓缓开口：“休妻、动刑、夺印，又私自外出。青岚宗招新讲究根骨，也讲究品行。若让他拿少主名额报名，万一惹怒宗门，岂不是连累陆家？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -101,8 +101,8 @@
     {
       "id": "ch0016_b0012",
       "text": "旁边一名管事立刻接话：“不错。况且少主虽有名分，但族中报名令只有三枚。陆成岳、陆婉、陆明川三人近年修为稳固，皆已开脉有成。陆沉渊此前根基受损，是否适合报名，还该重新议定。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -144,7 +144,7 @@
       "id": "ch0016_b0017",
       "text": "“重新议定？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -203,8 +203,8 @@
     {
       "id": "ch0016_b0024",
       "text": "三族老眼底闪过一丝阴沉，随即摆出长辈姿态：“沉渊，你来得正好。族中正议青岚宗招新名额。你虽是少主，但少主也该以家族大局为重。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -232,23 +232,23 @@
       "id": "ch0016_b0027",
       "text": "“自然。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0016_b0028",
       "text": "三族老道：“若你根基未复，却强占报名令，岂不是误了陆家机会？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0016_b0029",
       "text": "陆沉渊淡淡道：“所以你们想扣下我的报名资格。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -257,8 +257,8 @@
     {
       "id": "ch0016_b0030",
       "text": "一名族老皱眉：“话不要说得这么难听。只是暂缓。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -266,15 +266,15 @@
       "id": "ch0016_b0031",
       "text": "“暂缓到招新结束？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0016_b0032",
       "text": "陆沉渊目光扫过众人：“还是暂缓到陆承远的人重新握住名册？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -302,8 +302,8 @@
     {
       "id": "ch0016_b0035",
       "text": "三族老脸色微变：“你这是什么意思？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -387,7 +387,7 @@
       "id": "ch0016_b0045",
       "text": "“追兵身上，有青岚宗外门印记。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -412,8 +412,8 @@
     {
       "id": "ch0016_b0048",
       "text": "陆沉渊继续道：“他们身上还带着陆家内院出入暗号，以及这三日子弟名册调动记录。记录里，我的报名令被划到陆成岳名下，时间是昨夜子时。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -431,7 +431,7 @@
       "id": "ch0016_b0050",
       "text": "“我人在寒鸦岭，你在陆家替我改命。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "管事",
       "background": "clan_stage",
       "characters": []
     },
@@ -446,8 +446,8 @@
     {
       "id": "ch0016_b0052",
       "text": "三族老厉声道：“一派胡言！这些东西谁知道是不是你伪造的？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -530,8 +530,8 @@
     {
       "id": "ch0016_b0062",
       "text": "陆沉渊转向三族老：“还要继续验吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -540,8 +540,8 @@
     {
       "id": "ch0016_b0063",
       "text": "三族老额角微微跳动，却强撑道：“就算有人私下动手，也不能说明族老会有意扣你资格。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -549,15 +549,15 @@
       "id": "ch0016_b0064",
       "text": "“我没说族老会有意。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0016_b0065",
       "text": "陆沉渊声音更淡：“我只说，族老若老糊涂到被一个管事牵着走，那便不适合再管招新名册。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -598,8 +598,8 @@
     {
       "id": "ch0016_b0070",
       "text": "三族老猛地拍案：“陆沉渊！你眼里还有没有族规？！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -608,8 +608,8 @@
     {
       "id": "ch0016_b0071",
       "text": "陆沉渊平静道：“正因为有族规，我才站在这里，而不是先清人头。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -711,8 +711,8 @@
     {
       "id": "ch0016_b0082",
       "text": "陆沉渊不用翻，直接道：“族中重大名额，若涉少主本人，名册变更需家主、少主、三名族老共同签押。未签者无效。私改名册者，夺职，杖四十，交族法堂。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -721,16 +721,16 @@
     {
       "id": "ch0016_b0083",
       "text": "书记翻到对应位置，脸色一变：“确有此条。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0016_b0084",
       "text": "陆沉渊又道：“族规第五卷，招新名额条。嫡系少主若符合最低开脉要求，报名令优先保留，不得以旧伤、旧怨、房系利益废止。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -739,8 +739,8 @@
     {
       "id": "ch0016_b0085",
       "text": "书记继续翻，声音开始发颤：“也有。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -841,8 +841,8 @@
     {
       "id": "ch0016_b0097",
       "text": "他起身，声音沉稳：“私改名册者，拿下。涉事管事，夺职。陆承远残余暗线，一并交族法堂审。三族老监管不力，暂卸招新名册之权，由少主亲自核验。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -852,16 +852,16 @@
     {
       "id": "ch0016_b0098",
       "text": "三族老脸色铁青：“家主！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0016_b0099",
       "text": "陆镇南看向他：“你若觉得不服，可以把族规翻出来，当着全族讲。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -894,8 +894,8 @@
     {
       "id": "ch0016_b0103",
       "text": "他指尖摩挲令牌，淡淡道：“东西是我的，谁伸手，谁断手。这个道理，以后不用我再教。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -997,7 +997,7 @@
       "id": "ch0016_b0115",
       "text": "“家主，少主，城门传讯。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -1006,7 +1006,7 @@
     {
       "id": "ch0016_b0116",
       "text": "陆镇南皱眉：“说。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "clan_stage",
       "characters": []
@@ -1038,16 +1038,16 @@
     {
       "id": "ch0016_b0120",
       "text": "有人脱口而出：“不可能！招新使者不是三日后才到吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "使者",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0016_b0121",
       "text": "护卫咽了咽口水：“来人说，宗门临时改期，提前巡查各家报名名册。青岚宗使者已入城，正往陆家来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },

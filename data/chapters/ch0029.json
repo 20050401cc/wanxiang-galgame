@@ -124,7 +124,7 @@
       "id": "ch0029_b0014",
       "text": "“装得越干净，越说明账面不清。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -140,7 +140,7 @@
       "id": "ch0029_b0016",
       "text": "“赤月秘境十年一开，此次开启时间为七日。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -148,7 +148,7 @@
       "id": "ch0029_b0017",
       "text": "“秘境之内，灵药、矿晶、残阵、机缘，皆凭本事获取。但有一条，凡同宗弟子，不得明面残杀。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "rebirth_room",
       "characters": []
     },
@@ -164,7 +164,7 @@
       "id": "ch0029_b0019",
       "text": "“若有人胆敢坏宗门规矩，出来之后，严惩不贷。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -221,8 +221,8 @@
     {
       "id": "ch0029_b0026",
       "text": "灰袍长老继续道：“此次除我青岚宗外，赤云门、百川谷、金锋楼等势力也会进入秘境。你们记住，秘境之中没有绝对同盟。遇外宗弟子，能避则避，不能避，便不要心软。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -324,7 +324,7 @@
       "id": "ch0029_b0038",
       "text": "“陆沉渊。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -351,8 +351,8 @@
     {
       "id": "ch0029_b0041",
       "text": "赵砚脸上带着笑，拱手道：“秘境凶险，大家毕竟同宗。进去之后若能彼此照应，总比单打独斗强。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -385,8 +385,8 @@
     {
       "id": "ch0029_b0045",
       "text": "赵砚笑道：“陆师兄如今是外门第一，我等自然以陆师兄为首。只要陆师兄愿意带我们一程，我们所得灵药，可以先让陆师兄挑选。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": []
     },
@@ -477,8 +477,8 @@
     {
       "id": "ch0029_b0056",
       "text": "陆沉渊道：“秘境里见。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -610,7 +610,7 @@
       "id": "ch0029_b0072",
       "text": "“听说青岚宗外门第一换人了？”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -626,7 +626,7 @@
       "id": "ch0029_b0074",
       "text": "“以前那个叶寒不堪一击，如今这个陆沉渊，又能强到哪里去？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -695,8 +695,8 @@
     {
       "id": "ch0029_b0082",
       "text": "陆沉渊淡淡道：“叶寒至少敢站到台上。你若想知道我强到哪里，秘境里可以自己来问。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -729,8 +729,8 @@
     {
       "id": "ch0029_b0086",
       "text": "青岚宗弟子中有人忍不住低声道：“陆沉渊真敢啊。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -740,7 +740,7 @@
       "id": "ch0029_b0087",
       "text": "“他连叶寒都打败了，怕什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -748,7 +748,7 @@
       "id": "ch0029_b0088",
       "text": "“可赤云门那人是凝脉初期。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -896,7 +896,7 @@
       "id": "ch0029_b0105",
       "text": "“入境！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1097,8 +1097,8 @@
     {
       "id": "ch0029_b0129",
       "text": "赤月入口即将闭合，灰袍长老看向陆沉渊：“还不入境？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1133,8 +1133,8 @@
     {
       "id": "ch0029_b0133",
       "text": "秦无极身旁，一名随从低声道：“秦师兄放心，令牌已经交出去。只要陆沉渊落单，他必死无疑。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1143,7 +1143,7 @@
     {
       "id": "ch0029_b0134",
       "text": "秦无极淡淡道：“不要只杀他。让他死之前明白，外门第一也不过是一只被人捏死的虫。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -1186,7 +1186,7 @@
       "id": "ch0029_b0139",
       "text": "“等着收尸。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },

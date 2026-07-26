@@ -138,7 +138,7 @@
       "id": "ch0017_b0016",
       "text": "“陆沉渊？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -205,8 +205,8 @@
     {
       "id": "ch0017_b0024",
       "text": "陆沉渊淡淡道：“报名玉牌在此，按规矩核验便是。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -224,7 +224,7 @@
       "id": "ch0017_b0026",
       "text": "“规矩？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -248,7 +248,7 @@
       "id": "ch0017_b0029",
       "text": "“原来真是他！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -256,7 +256,7 @@
       "id": "ch0017_b0030",
       "text": "“林清雪如今可是内门备选，听说已经被叶寒师兄看重。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -266,7 +266,7 @@
       "id": "ch0017_b0031",
       "text": "“叶寒？那位凝脉境前十的内门天才？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -274,7 +274,7 @@
       "id": "ch0017_b0032",
       "text": "“难怪赵执事敢这么说，陆沉渊撞到铁板了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -291,8 +291,8 @@
     {
       "id": "ch0017_b0034",
       "text": "他靠近半步，用只有附近几人能听清的声音道：“陆沉渊，做人要识相。林清雪师妹已经不是你这种人能攀扯的了，叶寒师兄也不喜欢有人拿过去那点破事出来碍眼。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -312,24 +312,24 @@
     {
       "id": "ch0017_b0036",
       "text": "赵岳继续道：“你现在跪下，把报名玉牌交出来，再当众说一句自己不配入青岚宗，我可以当没看见你来过。否则，山门这一关，我让你连第一步都踏不上去。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0017_b0037",
       "text": "一名少年嗤笑道：“赵执事都给台阶了，还不下？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0017_b0038",
       "text": "另一人抱臂道：“他若真有骨气，当初就不会被退婚风波闹得满城皆知。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -386,8 +386,8 @@
     {
       "id": "ch0017_b0045",
       "text": "陆沉渊道：“当年你在陆家门前，拿着我父亲陆镇南给你的资源时，可不是这副嘴脸。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "clan_stage",
       "characters": [
         "lu_chenyuan"
@@ -420,8 +420,8 @@
     {
       "id": "ch0017_b0049",
       "text": "赵岳咬牙道：“少拿旧事压我！陆镇南再有恩，如今也不过是个守不住家业的老东西。这里是青岚宗，不是你陆家！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -454,8 +454,8 @@
     {
       "id": "ch0017_b0053",
       "text": "陆沉渊声音不大，却清晰传遍山门前：“受恩不还，可以。反过来踩恩人之子，也可以。只是你最好站稳，别一会儿被自己这张脸打肿。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -473,7 +473,7 @@
       "id": "ch0017_b0055",
       "text": "“他疯了吧？当众顶撞外门执事？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -481,7 +481,7 @@
       "id": "ch0017_b0056",
       "text": "“赵岳虽只是外门执事，可背后有叶寒的人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -489,7 +489,7 @@
       "id": "ch0017_b0057",
       "text": "“陆沉渊真以为拿回报名资格，就能翻身？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -507,7 +507,7 @@
       "id": "ch0017_b0059",
       "text": "“好，好得很！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -562,8 +562,8 @@
     {
       "id": "ch0017_b0066",
       "text": "“赵执事，这不合规矩吧？”有人低声道。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -578,8 +578,8 @@
     {
       "id": "ch0017_b0068",
       "text": "他看向陆沉渊，讥讽道：“你不是要规矩吗？青岚宗规矩，凡报名者可自证资质。你若能走完九十九阶，我亲自给你核验玉牌。若走不完，就滚下山去。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -673,7 +673,7 @@
       "id": "ch0017_b0079",
       "text": "“可以。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -688,8 +688,8 @@
     {
       "id": "ch0017_b0081",
       "text": "赵岳微微愣住，随即冷笑：“不知死活。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": []
     },
@@ -848,15 +848,15 @@
     {
       "id": "ch0017_b0100",
       "text": "“阵压再加一成。”他低声对身旁杂役道。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "system_interface",
       "characters": []
     },
     {
       "id": "ch0017_b0101",
       "text": "杂役迟疑道：“赵执事，这……”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_interface",
       "characters": []
@@ -864,8 +864,8 @@
     {
       "id": "ch0017_b0102",
       "text": "赵岳眼神一狠：“加！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "system_interface",
       "characters": []
     },
@@ -966,8 +966,8 @@
     {
       "id": "ch0017_b0114",
       "text": "赵岳胸口一堵，怒声道：“继续加！加到三成！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -975,7 +975,7 @@
       "id": "ch0017_b0115",
       "text": "“赵执事！”杂役脸色发白，“三成会出事的！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -983,7 +983,7 @@
       "id": "ch0017_b0116",
       "text": "“出了事我担着！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1026,8 +1026,8 @@
     {
       "id": "ch0017_b0121",
       "text": "人群中有人惊呼：“他撑不住了！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1391,7 +1391,7 @@
       "id": "ch0017_b0165",
       "text": "“不是上品，不是极品，是异常！”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1433,7 +1433,7 @@
       "id": "ch0017_b0170",
       "text": "“我来青岚宗，不是求谁收留。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1441,7 +1441,7 @@
       "id": "ch0017_b0171",
       "text": "“我是来把你们看不起的人，一个一个踩回去。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     }

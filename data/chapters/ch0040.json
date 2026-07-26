@@ -39,8 +39,8 @@
     {
       "id": "ch0040_b0005",
       "text": "青岚宗灰袍长老皱眉道：“秦无极，陆沉渊刚出秘境，身受重伤，何罪之有？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -58,7 +58,7 @@
       "id": "ch0040_b0007",
       "text": "“长老，弟子并非私怨问罪。赤月秘境内，核心区提前崩塌，外宗执阵者死绝，秦氏旧阵被人强行启用。陆沉渊身怀核心本源，脚下又有秦氏阵盘残片，秘境中诸多死伤，都与他有关。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -129,8 +129,8 @@
     {
       "id": "ch0040_b0015",
       "text": "各宗使者中，赤云门一名长老立刻站出，怒声道：“我赤云门弟子韩烈、赤衡及多名弟子皆死于秘境，陆沉渊必须给个交代！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -167,15 +167,15 @@
     {
       "id": "ch0040_b0019",
       "text": "他冷笑道：“好啊，刚把人救出来，就问救人的罪。青岚宗这些年，脸皮倒是练厚了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0040_b0020",
       "text": "秦无极淡淡道：“莫老，藏剑峰护短可以，但证据不会因你一句话消失。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -251,8 +251,8 @@
     {
       "id": "ch0040_b0029",
       "text": "赤云门长老怒道：“还说不是他？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -339,8 +339,8 @@
     {
       "id": "ch0040_b0039",
       "text": "陆沉渊缓缓开口，“你问罪前，为什么不问问这些活着出来的人，是谁开的出口？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -349,7 +349,7 @@
     {
       "id": "ch0040_b0040",
       "text": "秦无极道：“救人不能抵消罪责。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
@@ -358,7 +358,7 @@
       "id": "ch0040_b0041",
       "text": "“我没说抵消。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -433,8 +433,8 @@
     {
       "id": "ch0040_b0050",
       "text": "秦无极道：“你既能取核心，自然也能取这些残物。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -442,7 +442,7 @@
       "id": "ch0040_b0051",
       "text": "“所以还不够。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -460,7 +460,7 @@
       "id": "ch0040_b0053",
       "text": "“第一份证据，谁来？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -527,7 +527,7 @@
     {
       "id": "ch0040_b0061",
       "text": "她走到广场中央，拱手道：“百川谷弟子沈清鸾，愿作证。赤月核心区内，外宗执阵者提前刻名布阵，欲以赤月罪锁污染陆沉渊气息。我亲眼见到因果图显化，秦无极显影在场。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
@@ -557,7 +557,7 @@
       "id": "ch0040_b0064",
       "text": "“弟子以百川谷本命药印记录过赤月罪锁气息，请长老查验。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "沈清鸾",
       "background": "rebirth_room",
       "characters": []
     },
@@ -580,8 +580,8 @@
     {
       "id": "ch0040_b0067",
       "text": "百川谷使者沉默片刻，沉声道：“气息为真。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "使者",
       "background": "rebirth_room",
       "characters": []
     },
@@ -605,7 +605,7 @@
       "id": "ch0040_b0070",
       "text": "“金锋楼弟子顾锋愿作证。我曾在核心外被秦氏子令诱导，误信陆沉渊夺核心之说。后来亲眼见到赤月罪锁反噬执阵者。此为我楼中刃影留痕。”",
       "kind": "dialogue",
-      "speaker": "沈清鸾",
+      "speaker": "弟子",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -639,7 +639,7 @@
       "id": "ch0040_b0074",
       "text": "“我愿作证。陆师兄在灵泉处没有独吞，反而将灵泉细雨分给未参与围杀者。他提前让我们拓印证据气息，就是为了防止有人出秘境后颠倒黑白。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -720,8 +720,8 @@
     {
       "id": "ch0040_b0084",
       "text": "赤云门长老怒喝：“一派胡言！我门弟子都死了，当然任由你们编排！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -773,7 +773,7 @@
       "id": "ch0040_b0090",
       "text": "“可他的因果还在。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -820,8 +820,8 @@
     {
       "id": "ch0040_b0096",
       "text": "百川谷使者惊声道：“血池命契符？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "使者",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -836,16 +836,16 @@
     {
       "id": "ch0040_b0098",
       "text": "赤云门长老怒道：“这是栽赃！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "causality_debt_ledger",
       "characters": []
     },
     {
       "id": "ch0040_b0099",
       "text": "陆沉渊道：“你可以继续说。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -883,7 +883,7 @@
       "id": "ch0040_b0103",
       "text": "“此信为我入秘境前截获。秦无极暗线曾利用我的名义，引陆沉渊前往血池残阵。信中雷纹，与秦氏暗卫传讯纹一致。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -909,7 +909,7 @@
       "id": "ch0040_b0106",
       "text": "“林清雪，你可知自己在说什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -929,15 +929,15 @@
       "id": "ch0040_b0108",
       "text": "“我知道。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0040_b0109",
       "text": "秦无极淡淡道：“你曾与陆沉渊有婚约，如今为他作证，难免有私情之嫌。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -972,8 +972,8 @@
     {
       "id": "ch0040_b0113",
       "text": "陆沉渊道：“既然如此，直接验你的因果。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -991,7 +991,7 @@
       "id": "ch0040_b0115",
       "text": "“你想验我？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -999,7 +999,7 @@
       "id": "ch0040_b0116",
       "text": "“不是想。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1123,7 +1123,7 @@
       "id": "ch0040_b0131",
       "text": "“秦无极，你若与秘境杀局无关，眉心这道剑痕，从何而来？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1155,7 +1155,7 @@
       "id": "ch0040_b0135",
       "text": "“陆沉渊，你能以邪剑隔空伤我，正说明你与赤月禁区勾连极深。所谓因果标记，不过是你的一面之词。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1173,7 +1173,7 @@
       "id": "ch0040_b0137",
       "text": "“请诸位长老决断。此子即便有功，也已被禁区污染。若不立即镇压，后患无穷。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1189,7 +1189,7 @@
       "id": "ch0040_b0139",
       "text": "“陆沉渊，交出玄烬残剑、赤月核心本源、镇命钉，入戒律堂受查。若你清白，宗门自会还你公道。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1224,8 +1224,8 @@
     {
       "id": "ch0040_b0143",
       "text": "莫老破口大骂：“放屁！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1404,8 +1404,8 @@
     {
       "id": "ch0040_b0165",
       "text": "藏剑峰老祖继续道：“赤月核心本源已净，非污物。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1429,7 +1429,7 @@
       "id": "ch0040_b0168",
       "text": "“逆命剑痕，不会误标无因之人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1453,7 +1453,7 @@
       "id": "ch0040_b0171",
       "text": "“老祖，弟子……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -1536,8 +1536,8 @@
     {
       "id": "ch0040_b0181",
       "text": "灰袍长老沉声道：“此事牵连甚广。秦无极，暂交内门戒律院审查。陆沉渊，赤月核心本源与玄烬残剑暂由你自行保管，但不得离宗。所有证人登记在册，三日后复审。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1555,7 +1555,7 @@
       "id": "ch0040_b0183",
       "text": "“弟子遵命。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1772,8 +1772,8 @@
     {
       "id": "ch0040_b0209",
       "text": "莫老走到陆沉渊身边，压低声音道：“小子，你今日算是把青岚宗半边天都捅漏了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1809,7 +1809,7 @@
       "id": "ch0040_b0213",
       "text": "“行。回藏剑峰。接下来有得忙。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1905,7 +1905,7 @@
       "id": "ch0040_b0224",
       "text": "“陆沉渊，你以为这样就赢了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1914,8 +1914,8 @@
     {
       "id": "ch0040_b0225",
       "text": "陆沉渊道：“没有。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -1932,8 +1932,8 @@
     {
       "id": "ch0040_b0227",
       "text": "陆沉渊继续道：“所以你还活着。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"

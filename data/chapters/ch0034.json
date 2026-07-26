@@ -298,7 +298,7 @@
       "id": "ch0034_b0036",
       "text": "“在那里！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -395,16 +395,16 @@
     {
       "id": "ch0034_b0048",
       "text": "为首之人身材高瘦，背负双刀，修为已至凝脉初期。他舔了舔嘴唇，低笑道：“秦无极说那小子刚入凝脉，手里却有秘境传承。诸位，这买卖不亏。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "女子",
       "background": "ancient_world_gate",
       "characters": []
     },
     {
       "id": "ch0034_b0049",
       "text": "旁边女子皱眉：“秦无极的话能信几分？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "女子",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -412,7 +412,7 @@
       "id": "ch0034_b0050",
       "text": "“信几分不重要。”高瘦修士道，“传承是真的，剑光是真的。他若强，我们等秦无极先上；他若弱，我们先割肉。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "女子",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -435,8 +435,8 @@
     {
       "id": "ch0034_b0053",
       "text": "其中一人低声道：“真要对陆沉渊下手？他最近风头不小，若活着出去……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "ancient_world_gate",
       "characters": [
         "lu_chenyuan"
@@ -507,7 +507,7 @@
     {
       "id": "ch0034_b0061",
       "text": "那冷笑之人强撑镇定：“陆沉渊，你少虚张声势！交出古葬传承和秦氏令牌，我们还能给你留个全尸。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "ancient_world_gate",
       "characters": [
@@ -646,7 +646,7 @@
       "id": "ch0034_b0077",
       "text": "“把人赶进禁区？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -662,7 +662,7 @@
       "id": "ch0034_b0079",
       "text": "“秦无极没说这一段。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -738,7 +738,7 @@
       "id": "ch0034_b0088",
       "text": "“前世？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -854,7 +854,7 @@
       "id": "ch0034_b0102",
       "text": "“他能引动禁区石碑！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -862,7 +862,7 @@
       "id": "ch0034_b0103",
       "text": "“秦无极，你不是说他刚得传承，无法掌控吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -878,7 +878,7 @@
       "id": "ch0034_b0105",
       "text": "“动手。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -946,7 +946,7 @@
       "id": "ch0034_b0113",
       "text": "“玄烬葬月式。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1123,7 +1123,7 @@
     {
       "id": "ch0034_b0135",
       "text": "有人惊叫：“这是秦氏布的围阵！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
@@ -1131,8 +1131,8 @@
     {
       "id": "ch0034_b0136",
       "text": "陆沉渊淡淡道：“准确说，是秦氏借古葬布的驱赶阵。只不过他们以为令牌还在自己手里。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -1166,7 +1166,7 @@
       "id": "ch0034_b0140",
       "text": "“蠢货！这是陆沉渊夺阵，不先杀他，谁都出不去！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -1234,7 +1234,7 @@
       "id": "ch0034_b0148",
       "text": "“消耗。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1300,7 +1300,7 @@
       "id": "ch0034_b0156",
       "text": "“少主救我！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -1341,8 +1341,8 @@
     {
       "id": "ch0034_b0161",
       "text": "秦无极抬手一掌拍碎自己身上的赤线，冷喝：“所有人，毁掉身上符印！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1410,7 +1410,7 @@
       "id": "ch0034_b0169",
       "text": "“陆沉渊！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1488,14 +1488,14 @@
       "id": "ch0034_b0178",
       "text": "“秦无极，你连我们的人也杀？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
     {
       "id": "ch0034_b0179",
       "text": "秦无极声音森寒：“他自己挡路。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
@@ -1504,7 +1504,7 @@
       "id": "ch0034_b0180",
       "text": "“好一个挡路！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sacrifice_hall",
       "characters": []
     },
@@ -1580,7 +1580,7 @@
       "id": "ch0034_b0189",
       "text": "“拦住他！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1698,15 +1698,15 @@
       "id": "ch0034_b0203",
       "text": "“你以为借禁区之势，就能赢我？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
     {
       "id": "ch0034_b0204",
       "text": "陆沉渊平静道：“不是以为。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -1870,7 +1870,7 @@
       "id": "ch0034_b0224",
       "text": "“陆沉渊，今日之局，是我低估你了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": [
         "lu_chenyuan"
@@ -1879,8 +1879,8 @@
     {
       "id": "ch0034_b0225",
       "text": "陆沉渊道：“你不是低估我，你是高估了自己布的局。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "shock_value_surge",
       "characters": [
         "lu_chenyuan"
@@ -1898,7 +1898,7 @@
       "id": "ch0034_b0227",
       "text": "“禁区已开，你也被它盯上。你以为我输了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -2022,7 +2022,7 @@
       "id": "ch0034_b0242",
       "text": "“闭门。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },

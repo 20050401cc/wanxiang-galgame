@@ -182,7 +182,7 @@
       "id": "ch0038_b0022",
       "text": "“陆沉渊！”为首执阵者冷声开口，“交出核心，留你全尸。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -209,8 +209,8 @@
     {
       "id": "ch0038_b0025",
       "text": "那执阵者脸色微变，旋即冷笑：“对付你，还用不着秦公子亲至。你残害同道，盗取核心，已犯众怒。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": []
     },
@@ -226,7 +226,7 @@
       "id": "ch0038_b0027",
       "text": "“诸位亲眼所见，核心血光由他引动，傀儡皆因他而灭。此人身怀邪剑，欲以赤月秘境为祭，今日若让他出去，谁都逃不过清算！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -242,7 +242,7 @@
       "id": "ch0038_b0029",
       "text": "“邪剑？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -258,7 +258,7 @@
       "id": "ch0038_b0031",
       "text": "“杀了他，核心大家平分！”",
       "kind": "dialogue",
-      "speaker": "",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -349,7 +349,7 @@
     {
       "id": "ch0038_b0042",
       "text": "为首执阵者眼中贪色一闪，随即厉喝：“布阵！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
@@ -588,7 +588,7 @@
       "id": "ch0038_b0070",
       "text": "“陆沉渊，伏罪！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -648,15 +648,15 @@
       "id": "ch0038_b0077",
       "text": "“中了赤月罪锁，你还拿什么挣扎？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "causality_debt_ledger",
       "characters": []
     },
     {
       "id": "ch0038_b0078",
       "text": "陆沉渊看着手腕上的锁链，淡淡道：“拿你们的阵。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -784,7 +784,7 @@
       "id": "ch0038_b0093",
       "text": "“这不是他做的？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -792,7 +792,7 @@
       "id": "ch0038_b0094",
       "text": "“是外宗的人先布的阵！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -800,14 +800,14 @@
       "id": "ch0038_b0095",
       "text": "“秦无极早就知道核心位置？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
     {
       "id": "ch0038_b0096",
       "text": "为首执阵者脸色剧变，怒吼道：“幻术！这是邪剑幻术！不要看，杀了他！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_interface",
       "characters": []
@@ -903,15 +903,15 @@
     {
       "id": "ch0038_b0107",
       "text": "执阵者看见机会，狞笑道：“你撑不住了！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": []
     },
     {
       "id": "ch0038_b0108",
       "text": "他回头厉喝：“所有人，催阵！谁敢留手，出去后秦公子必会追究！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_mission_panel",
       "characters": []
@@ -987,8 +987,8 @@
     {
       "id": "ch0038_b0117",
       "text": "陆沉渊忽然问：“你们替秦无极做这种事，拿了多少好处？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -997,7 +997,7 @@
     {
       "id": "ch0038_b0118",
       "text": "执阵者冷笑：“死人不需要知道。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_mission_panel",
       "characters": []
@@ -1006,7 +1006,7 @@
       "id": "ch0038_b0119",
       "text": "“也是。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -1133,8 +1133,8 @@
     {
       "id": "ch0038_b0134",
       "text": "为首执阵者惊恐后退：“不可能！阵眼明明在你身上！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1244,7 +1244,7 @@
       "id": "ch0038_b0147",
       "text": "“陆沉渊！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": [
         "lu_chenyuan"
@@ -1270,7 +1270,7 @@
       "id": "ch0038_b0150",
       "text": "“怎么会？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1466,7 +1466,7 @@
       "id": "ch0038_b0173",
       "text": "“读。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1517,7 +1517,7 @@
     {
       "id": "ch0038_b0179",
       "text": "执阵者感受到那股杀意，慌忙喊道：“我说！是秦无极，是他让我们布阵，他说只要你死在秘境，所有罪证都会归到你身上，核心由他带走，外面自然有人替他作证！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
@@ -1725,8 +1725,8 @@
     {
       "id": "ch0038_b0204",
       "text": "陆沉渊淡淡道：“想要核心的，可以上前。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -1743,7 +1743,7 @@
     {
       "id": "ch0038_b0206",
       "text": "一个开脉后期修士喉结滚动，硬着头皮拱手：“陆兄，方才是我等受人蒙蔽……”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "system_interface",
       "characters": []
@@ -1945,8 +1945,8 @@
     {
       "id": "ch0038_b0230",
       "text": "陆沉渊按住胸口，压下脉络反噬带来的刺痛，低声道：“还撑得住吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": [
         "lu_chenyuan"
@@ -2006,7 +2006,7 @@
       "id": "ch0038_b0237",
       "text": "“秦无极，第一笔账，记下了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -2014,7 +2014,7 @@
       "id": "ch0038_b0238",
       "text": "“等我出秘境，再与你慢慢清算。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     }

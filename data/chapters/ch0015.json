@@ -35,7 +35,7 @@
     {
       "id": "ch0015_b0004",
       "text": "他低声道：“这笔账，记得够清楚了。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -363,8 +363,8 @@
     {
       "id": "ch0015_b0043",
       "text": "他低笑一声，声音沙哑：“我重活一次，不是为了退的。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -989,8 +989,8 @@
     {
       "id": "ch0015_b0116",
       "text": "暗青符痕盘成一个极小的“衡”字，旁边还有半枚云纹道印，和天命债印中的云纹半印隐隐同源，却又明显更高一层。",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "causality_debt_ledger",
       "characters": []
     },
@@ -1075,8 +1075,8 @@
     {
       "id": "ch0015_b0126",
       "text": "陆沉渊淡淡道：“我不追。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": [
         "lu_chenyuan"
@@ -1094,7 +1094,7 @@
       "id": "ch0015_b0128",
       "text": "“我让他们自己来还。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     }

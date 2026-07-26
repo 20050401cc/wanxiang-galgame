@@ -284,7 +284,7 @@
       "id": "ch0030_b0034",
       "text": "“陆师兄好眼力，一入境就找到灵药坡。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -351,8 +351,8 @@
     {
       "id": "ch0030_b0042",
       "text": "许放冷笑：“当然有事。陆沉渊，你不会真以为废了叶寒，就能在外门横着走吧？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -361,7 +361,7 @@
     {
       "id": "ch0030_b0043",
       "text": "周启握紧短刀，眼神阴狠：“叶师兄是败了，可他背后的人还在。你赢得越风光，今天死得就越难看。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -419,7 +419,7 @@
     {
       "id": "ch0030_b0050",
       "text": "周启直接骂道：“少废话！你得罪了不该得罪的人，今日这里就是你的葬身地！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
@@ -438,7 +438,7 @@
       "id": "ch0030_b0052",
       "text": "“陆师兄，其实事情可以简单一点。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -446,7 +446,7 @@
       "id": "ch0030_b0053",
       "text": "“把昨日得到的地图残页交出来，再自断双手，我们可以给你一个痛快。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -471,8 +471,8 @@
     {
       "id": "ch0030_b0056",
       "text": "赵砚笑道：“看来秦师兄猜得没错。秘境路线也好，系统异象也罢，你这种人拿不稳。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_interface",
       "characters": []
     },
@@ -513,8 +513,8 @@
     {
       "id": "ch0030_b0061",
       "text": "陆沉渊缓缓道：“你们三个，谁先来？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -759,8 +759,8 @@
     {
       "id": "ch0030_b0090",
       "text": "赵砚冷声道：“杀！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1015,7 +1015,7 @@
     {
       "id": "ch0030_b0120",
       "text": "赵砚急忙道：“陆师兄，误会！这都是秦无极逼我们的！我们也是没办法！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -1087,8 +1087,8 @@
     {
       "id": "ch0030_b0128",
       "text": "赵砚立刻道：“我不知道具体原因！只知道秦师兄说你身上一定有秘境路线。他让我们先试探，若能抢到就带回去；抢不到，就把消息传给赤云门的人。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1096,7 +1096,7 @@
       "id": "ch0030_b0129",
       "text": "“传给谁？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1104,7 +1104,7 @@
       "id": "ch0030_b0130",
       "text": "“赤云门韩烈！就是入境前挑衅你的那个凝脉初期弟子！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1184,14 +1184,14 @@
       "id": "ch0030_b0139",
       "text": "“还有吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0030_b0140",
       "text": "赵砚急声道：“有！秦师兄给了我们令牌，说若事成后，凭令牌可以去内门换一枚凝脉丹！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
@@ -1242,7 +1242,7 @@
       "id": "ch0030_b0146",
       "text": "“陆师兄，我已经都说了，你放我一次。我保证以后再也不与你为敌！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1277,8 +1277,8 @@
     {
       "id": "ch0030_b0150",
       "text": "陆沉渊淡淡道：“赤月秘境里，死于缚骨藤，很常见。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1690,7 +1690,7 @@
       "id": "ch0030_b0199",
       "text": "“那我就顺着路标，一个一个收。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "causality_debt_ledger",
       "characters": []
     }

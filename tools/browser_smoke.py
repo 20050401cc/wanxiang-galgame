@@ -1,0 +1,149 @@
+from __future__ import annotations
+
+import argparse
+import sys
+import functools
+import threading
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+
+ROOT = Path(__file__).resolve().parents[1]
+EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Run desktop and mobile browser acceptance checks.")
+    parser.add_argument("--headed", action="store_true", help="Show the browser window while testing.")
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=ROOT / "verification",
+        help="Directory for acceptance screenshots.",
+    )
+    return parser.parse_args()
+
+
+def wait_for_scene(page) -> None:
+    page.wait_for_function("document.querySelector('.background.is-ready.is-active') !== null")
+
+
+def main(args: argparse.Namespace) -> None:
+    screenshots = args.output_dir.resolve()
+    screenshots.mkdir(parents=True, exist_ok=True)
+    errors: list[str] = []
+
+    handler = functools.partial(SimpleHTTPRequestHandler, directory=str(ROOT))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    server_thread = threading.Thread(target=server.serve_forever, daemon=True)
+    server_thread.start()
+    url = f"http://127.0.0.1:{server.server_port}/"
+
+    try:
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(headless=not args.headed, executable_path=str(EDGE))
+            desktop = browser.new_page(viewport={"width": 1440, "height": 900})
+            desktop.on("pageerror", lambda error: errors.append(str(error)))
+            desktop.on("console", lambda message: errors.append(message.text) if message.type == "error" else None)
+            desktop.goto(url, wait_until="networkidle")
+            desktop.evaluate("localStorage.clear()")
+            desktop.reload(wait_until="networkidle")
+            desktop.wait_for_selector("#titleMeta")
+            assert "430 章" in desktop.locator("#titleMeta").inner_text()
+            desktop.screenshot(path=str(screenshots / "desktop-title-current.png"), full_page=True)
+
+            desktop.click("#startBtn")
+            desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
+            wait_for_scene(desktop)
+            assert desktop.locator("#storyText").inner_text() == "烈火从骨缝里钻出来。"
+            assert desktop.locator("#atmosphere i").count() > 0
+            assert desktop.locator(".character.is-visible").count() == 0
+
+            desktop.click("#nextBtn")
+            desktop.click("#nextBtn")
+            assert desktop.locator("#speaker").inner_text() == "云衡真人"
+            assert desktop.locator("#charYun.is-visible.is-speaking").count() == 1
+            assert desktop.locator("#charLu.is-visible").count() == 1
+            desktop.wait_for_timeout(300)
+            desktop.screenshot(path=str(screenshots / "desktop-cast-current.png"))
+            desktop.click("#nextBtn")
+            assert desktop.locator("#charYun.is-visible").count() == 1
+
+            desktop.click("#chapterBtn")
+            desktop.fill("#chapterSearch", "第四十章")
+            assert desktop.locator(".chapter-item").count() == 1
+            desktop.click(".chapter-item")
+            assert "第四十章" in desktop.locator("#chapterLabel").inner_text()
+
+            desktop.click("#settingsBtn")
+            desktop.locator("#fontSizeRange").evaluate("(el) => { el.value = '24'; el.dispatchEvent(new Event('input', { bubbles: true })); }")
+            assert desktop.locator("#fontSizeValue").inner_text() == "24px"
+            desktop.check("#reduceMotionToggle")
+            assert desktop.locator("html").get_attribute("data-reduce-motion") == "true"
+            desktop.click("#closeSettingsBtn")
+
+            desktop.click("#saveBtn")
+            assert desktop.locator("#savePanel.is-open").count() == 1
+            desktop.click(".save-slot:nth-child(1) .save-slot-actions button:first-child")
+            assert "第四十章" in desktop.locator(".save-slot:nth-child(1) h3").inner_text()
+            desktop.screenshot(path=str(screenshots / "desktop-save-current.png"))
+            desktop.click("#closeSaveBtn")
+
+            desktop.click("#nextBtn")
+            assert desktop.locator("#beatIndex").inner_text() == "002"
+            desktop.click("#logBtn")
+            assert desktop.locator(".log-item").count() >= 2
+            desktop.screenshot(path=str(screenshots / "desktop-log-current.png"))
+            desktop.click(".log-item:first-child")
+            assert desktop.locator("#beatIndex").inner_text() == "001"
+
+            desktop.click("#nextBtn")
+            desktop.click("#saveBtn")
+            desktop.click(".save-slot:nth-child(1) .save-slot-actions button:last-child")
+            assert desktop.locator("#beatIndex").inner_text() == "001"
+            desktop.reload(wait_until="networkidle")
+            assert desktop.locator("#continueBtn").inner_text() == "继续第 40 章"
+            desktop.click("#continueBtn")
+            desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
+            assert "第四十章" in desktop.locator("#chapterLabel").inner_text()
+            assert desktop.locator("#fontSizeValue").inner_text() == "24px"
+            desktop.screenshot(path=str(screenshots / "desktop-current.png"), full_page=True)
+
+            mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, device_scale_factor=2)
+            mobile.goto(url, wait_until="networkidle")
+            mobile.click("#startBtn")
+            mobile.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
+            assert mobile.locator("#titleScreen").evaluate("(el) => getComputedStyle(el).visibility") == "hidden"
+            wait_for_scene(mobile)
+            box = mobile.locator(".textbox").bounding_box()
+            assert box and box["width"] <= 390 and box["height"] > 180
+            assert mobile.locator(".hud-actions button:visible").count() == 2
+            assert mobile.locator(".character.is-visible").count() <= 2
+            mobile.click("#moreBtn")
+            assert mobile.locator(".hud-actions button:visible").count() == 6
+            assert mobile.locator("#moreBtn").get_attribute("aria-expanded") == "true"
+            mobile.click("#saveBtn")
+            assert mobile.locator("#savePanel.is-open").count() == 1
+            mobile.click("#closeSaveBtn")
+            mobile.wait_for_timeout(350)
+            save_box = mobile.locator("#savePanel").bounding_box()
+            assert save_box and save_box["x"] >= 390
+            assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth") is True
+            assert mobile.evaluate("document.body.scrollWidth <= window.innerWidth") is True
+            mobile.screenshot(path=str(screenshots / "mobile-current.png"))
+            mobile.close()
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()
+
+    if errors:
+        raise RuntimeError("browser errors: " + " | ".join(errors))
+    print(f"OK: browser smoke passed at {url}")
+    print(f"screenshots={screenshots / 'desktop-current.png'} | {screenshots / 'mobile-current.png'}")
+
+
+if __name__ == "__main__":
+    main(parse_args())

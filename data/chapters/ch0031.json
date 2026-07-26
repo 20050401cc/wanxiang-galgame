@@ -25,7 +25,7 @@
     {
       "id": "ch0031_b0003",
       "text": "令牌正面刻着古篆“秦”字，背面却不是族徽，而是一道被封住的赤色月纹。",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
       "characters": []
@@ -110,7 +110,7 @@
       "id": "ch0031_b0013",
       "text": "“秦无极，你这盘棋，倒是下得够早。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -257,8 +257,8 @@
     {
       "id": "ch0031_b0031",
       "text": "有人忍不住问：“陆师兄，你要去干涸河道？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -266,7 +266,7 @@
       "id": "ch0031_b0032",
       "text": "“嗯。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -274,15 +274,15 @@
       "id": "ch0031_b0033",
       "text": "“那里不能去。”那人脸色发白，“我们刚从北面退回来，河道里全是妖兽足迹，而且赤月雾气比别处浓十倍。听说已有好几队人折在那边。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "shock_value_surge",
       "characters": []
     },
     {
       "id": "ch0031_b0034",
       "text": "另一个弟子压低声音：“我还听见兽吼，像是妖潮。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -400,7 +400,7 @@
       "id": "ch0031_b0048",
       "text": "“推演。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -519,15 +519,15 @@
       "id": "ch0031_b0061",
       "text": "“别回头，往河道主脉跑！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
     {
       "id": "ch0031_b0062",
       "text": "那弟子慌声道：“林师姐，他们是赤云门的人！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -535,7 +535,7 @@
       "id": "ch0031_b0063",
       "text": "“我知道。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -685,7 +685,7 @@
       "id": "ch0031_b0081",
       "text": "“追查？等赤月禁区开了，谁还管几个外门弟子的死活？再说了，我赤云门既敢进来，自然有人擦干净痕迹。”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -747,7 +747,7 @@
       "id": "ch0031_b0088",
       "text": "“杀。”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -806,8 +806,8 @@
     {
       "id": "ch0031_b0095",
       "text": "韩烈冷笑：“凝脉未成，也敢挡我？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -857,7 +857,7 @@
       "id": "ch0031_b0101",
       "text": "“谁？”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -893,7 +893,7 @@
       "id": "ch0031_b0105",
       "text": "“陆沉渊？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -913,7 +913,7 @@
       "id": "ch0031_b0107",
       "text": "“外门第一？正好，省得我去找你。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1040,8 +1040,8 @@
     {
       "id": "ch0031_b0122",
       "text": "韩烈咬牙冷笑：“你算什么东西，也配问我？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -1161,7 +1161,7 @@
       "id": "ch0031_b0136",
       "text": "“下一次，是左臂。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -1195,7 +1195,7 @@
       "id": "ch0031_b0140",
       "text": "“秦氏令牌。”韩烈咬牙道，“有人给了我一枚子令，让我入境后按标记清人。目标名单里有林清雪，也有你。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -1248,8 +1248,8 @@
     {
       "id": "ch0031_b0146",
       "text": "赤云门弟子见韩烈受制，互相对视一眼，忽然有人暴喝：“一起上！他再强也只是一个人！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -1288,8 +1288,8 @@
     {
       "id": "ch0031_b0151",
       "text": "林清雪脸色骤变：“引妖珠！他要引妖潮！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "lin_family_hall",
       "characters": [
         "lin_qingxue"
@@ -1307,7 +1307,7 @@
       "id": "ch0031_b0153",
       "text": "“陆沉渊，你不是能借势吗？我倒要看看，赤月妖潮来了，你借不借得动！”",
       "kind": "dialogue",
-      "speaker": "林清雪",
+      "speaker": "",
       "background": "lin_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1349,7 +1349,7 @@
       "id": "ch0031_b0158",
       "text": "“完了……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1434,7 +1434,7 @@
       "id": "ch0031_b0168",
       "text": "“开启。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -1526,7 +1526,7 @@
       "id": "ch0031_b0179",
       "text": "“他拦住妖潮了？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -1636,7 +1636,7 @@
       "id": "ch0031_b0192",
       "text": "“不！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_mission_panel",
       "characters": []
     },
@@ -1685,8 +1685,8 @@
     {
       "id": "ch0031_b0198",
       "text": "陆沉渊淡淡道：“你越界入境，身上带秦氏子令，引妖珠残息还在。你死在妖潮里，很合理。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
@@ -1801,8 +1801,8 @@
     {
       "id": "ch0031_b0211",
       "text": "韩烈见他沉默，急忙道：“我知道的都说了，放我一条路，我可以告诉你赤云门……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1903,7 +1903,7 @@
       "id": "ch0031_b0223",
       "text": "“你早知道这里有问题？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "shock_value_surge",
       "characters": []
     },
@@ -1939,7 +1939,7 @@
       "id": "ch0031_b0227",
       "text": "“秦无极在秘境里布了阵。不是临时布置，是很多年前就开始了。赤月禁区下方，有一口灵泉，泉眼能洗脉拓窍，但开启代价极大。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "林清雪",
       "background": "ancient_battlefield",
       "characters": []
     },
@@ -1988,8 +1988,8 @@
     {
       "id": "ch0031_b0233",
       "text": "林清雪看着那光线，低声道：“禁区快开了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "林清雪",
       "background": "ancient_battlefield",
       "characters": [
         "lin_qingxue"
@@ -2099,7 +2099,7 @@
       "id": "ch0031_b0246",
       "text": "“走。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "system_interface",
       "characters": []
     },
@@ -2126,8 +2126,8 @@
     {
       "id": "ch0031_b0249",
       "text": "身后幸存弟子看着两人背影，终于有人低声道：“陆师兄这是要去争灵泉？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -2143,7 +2143,7 @@
       "id": "ch0031_b0251",
       "text": "“不。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": []
     },
@@ -2151,7 +2151,7 @@
       "id": "ch0031_b0252",
       "text": "“他是去收账。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "lin_family_hall",
       "characters": []
     }

@@ -26,7 +26,7 @@
       "id": "ch0028_b0003",
       "text": "“外门第一，陆沉渊。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -110,7 +110,7 @@
       "id": "ch0028_b0013",
       "text": "“慢着。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -144,7 +144,7 @@
       "id": "ch0028_b0017",
       "text": "“赤月秘境名额，事关宗门利益，不可交给来历不稳、屡犯宗规之人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -210,7 +210,7 @@
       "id": "ch0028_b0025",
       "text": "“秦无极的人？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -218,7 +218,7 @@
       "id": "ch0028_b0026",
       "text": "“你可以这么理解。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -235,8 +235,8 @@
     {
       "id": "ch0028_b0028",
       "text": "陆沉渊道：“外门第一，不配？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": [
         "lu_chenyuan"
@@ -246,7 +246,7 @@
       "id": "ch0028_b0029",
       "text": "“外门第一，也要经宗门复核。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -316,7 +316,7 @@
       "id": "ch0028_b0037",
       "text": "“再议到什么时候？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -324,7 +324,7 @@
       "id": "ch0028_b0038",
       "text": "“秘境开启之后。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -408,7 +408,7 @@
       "id": "ch0028_b0048",
       "text": "“我连他的账都要清，名字为何不能叫？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -493,8 +493,8 @@
     {
       "id": "ch0028_b0058",
       "text": "陆沉渊道：“藏剑峰试剑令在此。按宗门附令，持令者可调阅与自身试炼、奖惩、名额相关的宗规原卷，并申请三堂复核。韩照，你说我不配，可以。拿宗规来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -519,8 +519,8 @@
     {
       "id": "ch0028_b0061",
       "text": "韩照冷声道：“秘境名额事关重大，内门有权复核。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "弟子",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -528,7 +528,7 @@
       "id": "ch0028_b0062",
       "text": "“复核可以，剥夺不行。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -553,16 +553,16 @@
     {
       "id": "ch0028_b0065",
       "text": "韩照立刻道：“长老，此事秦师兄已有交代。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": []
     },
     {
       "id": "ch0028_b0066",
       "text": "陆沉渊淡淡道：“秦无极的交代，比宗规高？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -588,7 +588,7 @@
       "id": "ch0028_b0069",
       "text": "“取宗规原卷。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -654,7 +654,7 @@
       "id": "ch0028_b0077",
       "text": "“我失踪了吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -670,15 +670,15 @@
       "id": "ch0028_b0079",
       "text": "“戒律堂定罪了吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
     {
       "id": "ch0028_b0080",
       "text": "执事堂长老沉声道：“并无。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -686,7 +686,7 @@
       "id": "ch0028_b0081",
       "text": "“我自愿放弃了吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -730,23 +730,23 @@
       "id": "ch0028_b0086",
       "text": "“外门榜首，是不是当场挑战、当场验定？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "弟子",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0028_b0087",
       "text": "众人一阵沉默，随即有人低声道：“是。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0028_b0088",
       "text": "又有人道：“叶寒败了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -754,7 +754,7 @@
       "id": "ch0028_b0089",
       "text": "“执事堂刻名了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "众人",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -838,15 +838,15 @@
       "id": "ch0028_b0099",
       "text": "“那你就按规矩来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "qinglan_zong_gate",
       "characters": []
     },
     {
       "id": "ch0028_b0100",
       "text": "陆沉渊道，“叶寒不服，已经败了。你不服，拿条文。秦无极不服，让他来执事堂，当着宗规原卷说外门第一不算数。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -864,7 +864,7 @@
       "id": "ch0028_b0102",
       "text": "“韩照，宗规已明。陆沉渊暂列外门第一，且无戒律定罪，赤月秘境名额应归他所有。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": [
         "lu_chenyuan"
@@ -882,7 +882,7 @@
       "id": "ch0028_b0104",
       "text": "“够了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -936,7 +936,7 @@
       "id": "ch0028_b0110",
       "text": "“陆沉渊，赤月秘境资格令。三日后辰时，宗门东麓集合，过时不候。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1106,7 +1106,7 @@
       "id": "ch0028_b0130",
       "text": "“陆沉渊，你赢了一次口舌，不代表赢了全局。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1125,8 +1125,8 @@
     {
       "id": "ch0028_b0132",
       "text": "韩照压低声音，“外门这些人把你当榜首，执事堂把令牌给你，可秘境之中没有执事堂，也没有演武台。那里不讲宗规，只讲谁能活着出来。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -1151,8 +1151,8 @@
     {
       "id": "ch0028_b0135",
       "text": "韩照冷笑，“有些话，不必说得太明白。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "law_enforcement_hall",
       "characters": []
     },
@@ -1201,8 +1201,8 @@
     {
       "id": "ch0028_b0141",
       "text": "陆沉渊继续道：“告诉秦无极，名额我拿到了。至于谁活不出秘境，让他准备好亲自看。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"
@@ -1403,7 +1403,7 @@
     {
       "id": "ch0028_b0165",
       "text": "韩照低头道：“秦师兄，是我办事不力。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
@@ -1412,14 +1412,14 @@
       "id": "ch0028_b0166",
       "text": "“不是你不力。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
     },
     {
       "id": "ch0028_b0167",
       "text": "秦无极淡淡道，“是他知道，在哪里不能打，在哪里该打。他今日若动手，名额就没了。他忍住了，所以名额留下了。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "law_enforcement_hall",
       "characters": []
@@ -1444,7 +1444,7 @@
       "id": "ch0028_b0170",
       "text": "“既然他这么想进去，就让他进去。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1460,7 +1460,7 @@
       "id": "ch0028_b0172",
       "text": "“赤月秘境里，有些路，不是拿着资格令就能走完的。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": []
     },
@@ -1493,8 +1493,8 @@
     {
       "id": "ch0028_b0176",
       "text": "韩照接过玉符，恭声道：“明白。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
       "characters": []
     },
@@ -1510,7 +1510,7 @@
       "id": "ch0028_b0178",
       "text": "“秘境会有人替陆沉渊收尸。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
       "characters": [
         "lu_chenyuan"

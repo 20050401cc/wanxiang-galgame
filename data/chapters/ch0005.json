@@ -36,7 +36,7 @@
       "id": "ch0005_b0004",
       "text": "“私杀三族老，盗取祖祠秘物，按族规，当废脉逐族！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -171,8 +171,8 @@
     {
       "id": "ch0005_b0020",
       "text": "陆承远眼皮一跳，随即冷笑：“还敢出来？来人，拿下！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -255,8 +255,8 @@
     {
       "id": "ch0005_b0030",
       "text": "陆承远脸色微变：“你做了什么？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -265,8 +265,8 @@
     {
       "id": "ch0005_b0031",
       "text": "陆沉渊淡淡道：“祖祠主脉残势。族规第三卷，第七条，祖祠内有主脉血案，未审先拿人者，视同压案。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -309,8 +309,8 @@
     {
       "id": "ch0005_b0036",
       "text": "陆承远咬牙：“少拿族规吓人！三族老死在祠堂，你在里面，秘物也在你手上，不是你杀的还能是谁？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -320,7 +320,7 @@
       "id": "ch0005_b0037",
       "text": "“是啊，三族老刚才还好好的。”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -328,7 +328,7 @@
       "id": "ch0005_b0038",
       "text": "“陆沉渊以前被废，如今忽然有了手段，谁知道是不是用了邪法？”",
       "kind": "dialogue",
-      "speaker": "陆承远",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -373,15 +373,15 @@
       "id": "ch0005_b0043",
       "text": "“证据呢？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0005_b0044",
       "text": "陆承远冷哼：“尸体就是证据！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -408,8 +408,8 @@
     {
       "id": "ch0005_b0047",
       "text": "陆承远大笑：“荒唐！三族老德高望重，会杀你一个废脉？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -418,8 +418,8 @@
     {
       "id": "ch0005_b0048",
       "text": "陆沉渊抬眸：“你这么急着替死人说话，是因为你知道死人不会反驳？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -473,7 +473,7 @@
       "id": "ch0005_b0054",
       "text": "“陆镇南……血脉印……遮蔽镇天玄骨……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "ancient_world_gate",
       "characters": []
     },
@@ -546,8 +546,8 @@
     {
       "id": "ch0005_b0063",
       "text": "陆承远瞳孔骤缩，随即怒喝：“假的！这骨镜本就是祖祠秘物，你偷拿秘物，自然能动手脚！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -556,8 +556,8 @@
     {
       "id": "ch0005_b0064",
       "text": "陆沉渊冷声道：“族规第一卷，第十九条，祖祠秘物可由主脉血亲临危请用，用于验血、照骨、存影，不算盗取。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -591,7 +591,7 @@
       "id": "ch0005_b0068",
       "text": "“我陆沉渊，陆镇南之子，主脉嫡血。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -601,7 +601,7 @@
       "id": "ch0005_b0069",
       "text": "“我用骨镜验祠堂血案，合不合规？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -653,7 +653,7 @@
       "id": "ch0005_b0075",
       "text": "“就算三族老不是你杀的，也不能证明你无罪！”陆承远强行稳住声音，“三族老为何会来找你？你又为何深夜入祖祠？还有，那些东西是什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -735,7 +735,7 @@
       "id": "ch0005_b0084",
       "text": "“而三族老死前，留下了一个名字。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -760,8 +760,8 @@
     {
       "id": "ch0005_b0087",
       "text": "陆沉渊却没有说出任何名字，而是忽然问道：“陆承远，你怎么知道祖祠里有秘物？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -800,7 +800,7 @@
       "id": "ch0005_b0091",
       "text": "“三族老来找我，也没有带族卫。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -808,7 +808,7 @@
       "id": "ch0005_b0092",
       "text": "“祠堂门关闭，你人在外面，却一开口便说我盗取祖祠秘物。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -824,7 +824,7 @@
       "id": "ch0005_b0094",
       "text": "“谁告诉你的？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -857,8 +857,8 @@
     {
       "id": "ch0005_b0098",
       "text": "陆承远脸色阴沉：“我自然是收到消息。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -876,7 +876,7 @@
       "id": "ch0005_b0100",
       "text": "“族中耳目众多，何须向你交代？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -948,7 +948,7 @@
       "id": "ch0005_b0108",
       "text": "“现在，现场残影证明三族老死于黑烟灭口。证物骨镜由主脉嫡血临危启用。至于动机……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -966,15 +966,15 @@
       "id": "ch0005_b0110",
       "text": "“最急着定我罪的人，最怕三族老开口。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0005_b0111",
       "text": "陆承远大怒：“陆沉渊！你敢污蔑我？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -994,8 +994,8 @@
     {
       "id": "ch0005_b0113",
       "text": "陆承远冷笑：“验就验！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1012,8 +1012,8 @@
     {
       "id": "ch0005_b0115",
       "text": "陆沉渊立刻接上：“好。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1022,8 +1022,8 @@
     {
       "id": "ch0005_b0116",
       "text": "他看向族卫后方几个年长执事：“请执事验尸。按族规，族老死于祖祠，验尸须由三方见证。主脉、二房、旁支各一人。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1058,15 +1058,15 @@
       "id": "ch0005_b0120",
       "text": "“你嫌疑未清，站外面。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0005_b0121",
       "text": "陆承远气笑：“你说我有嫌疑我就有？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1109,16 +1109,16 @@
     {
       "id": "ch0005_b0126",
       "text": "白须执事脸色难看：“三族老颈骨下有此物，入骨三分，心脉被毒息封断。不是掌力，也不是剑伤。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0005_b0127",
       "text": "旁支老者补充道：“黑钉藏得极深，若非骨镜残影指向喉下，寻常验尸很难发现。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "老者",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1133,8 +1133,8 @@
     {
       "id": "ch0005_b0129",
       "text": "陆沉渊问：“能否证明三族老死于外物灭口？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1143,8 +1143,8 @@
     {
       "id": "ch0005_b0130",
       "text": "白须执事点头：“能。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1159,8 +1159,8 @@
     {
       "id": "ch0005_b0132",
       "text": "陆承远脸色铁青，却仍硬撑：“就算如此，也可能是你提前布下黑钉！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1169,8 +1169,8 @@
     {
       "id": "ch0005_b0133",
       "text": "陆沉渊看他一眼：“你知道这钉叫什么？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan"
@@ -1179,8 +1179,8 @@
     {
       "id": "ch0005_b0134",
       "text": "陆承远冷笑：“邪门毒钉罢了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": [
         "lu_chengyuan"
@@ -1199,16 +1199,16 @@
     {
       "id": "ch0005_b0136",
       "text": "白须执事惊讶：“你识得？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0005_b0137",
       "text": "陆沉渊淡淡道：“略懂。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1283,24 +1283,24 @@
     {
       "id": "ch0005_b0146",
       "text": "他先问：“药阁近日可有寒铁药蚀炉启用记录？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0005_b0147",
       "text": "白须执事皱眉：“药阁火炉启用，按例需入账。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "rebirth_room",
       "characters": []
     },
     {
       "id": "ch0005_b0148",
       "text": "陆沉渊转向陆承远：“听见了？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
       "characters": [
         "lu_chenyuan",
@@ -1310,8 +1310,8 @@
     {
       "id": "ch0005_b0149",
       "text": "陆承远眼中闪过一抹慌乱，但很快压下：“药阁账册岂是你想查就查？你一个被废之人，有什么资格？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆承远",
       "background": "rebirth_room",
       "characters": [
         "lu_chengyuan"
@@ -1339,7 +1339,7 @@
       "id": "ch0005_b0152",
       "text": "“族规第三卷，第十一条。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1373,7 +1373,7 @@
       "id": "ch0005_b0156",
       "text": "“够了！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1576,7 +1576,7 @@
       "id": "ch0005_b0179",
       "text": "“但从现在起，谁再阻我查药阁账册，便是阻查族老血案。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1628,16 +1628,16 @@
     {
       "id": "ch0005_b0185",
       "text": "白须执事沉声道：“此案牵涉祖祠，确该查账。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "lu_family_hall",
       "characters": []
     },
     {
       "id": "ch0005_b0186",
       "text": "旁支老者也道：“三族老死得蹊跷，总要给族里一个交代。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "老者",
       "background": "lu_family_hall",
       "characters": []
     },
@@ -1680,8 +1680,8 @@
     {
       "id": "ch0005_b0191",
       "text": "陆沉渊眯眼：“这不是一次性毒器。药阁出入库会记编号，对吗？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "rebirth_room",
       "characters": [
         "lu_chenyuan"
@@ -1690,8 +1690,8 @@
     {
       "id": "ch0005_b0192",
       "text": "白须执事道：“高危药器必须记。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "执事",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1699,7 +1699,7 @@
       "id": "ch0005_b0193",
       "text": "“那就更简单了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "执事",
       "background": "rebirth_room",
       "characters": []
     },
@@ -1733,7 +1733,7 @@
       "id": "ch0005_b0197",
       "text": "“药阁外账，丙炉，十七号。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "rebirth_room",
       "characters": []
     },

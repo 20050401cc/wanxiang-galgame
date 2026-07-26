@@ -5,36 +5,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>万象清算 Galgame</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=20260610-sharefix" />
+    <link rel="stylesheet" href="styles.css?v=20260726-story-direction" />
   </head>
   <body>
     <div id="app" class="app is-loading">
       <main class="stage" aria-live="polite">
         <img id="background" class="background" alt="" />
+        <img id="backgroundNext" class="background background-next" alt="" />
         <div class="backdrop-vignette"></div>
+        <div id="atmosphere" class="atmosphere" aria-hidden="true"></div>
+        <div id="sceneFlash" class="scene-flash" aria-hidden="true"></div>
 
         <section id="titleScreen" class="title-screen">
-          <div class="title-lockup">
-            <p class="kicker">Visual Novel Edition</p>
-            <h1>万象清算：重生后我让天命退位</h1>
-            <p id="titleMeta" class="title-meta">读取原文中</p>
-            <div class="title-actions">
-              <button id="startBtn" class="primary-btn" type="button">开始</button>
-              <button id="continueBtn" class="ghost-btn" type="button">继续</button>
-            </div>
+          <div class="title-seal" aria-hidden="true">
+            <span>天命</span>
+            <small>REWRITE THE FATE</small>
           </div>
+          <div class="title-lockup">
+            <p class="kicker"><span class="kicker-line"></span>Visual Novel Edition / 01</p>
+            <h1>万象清算：重生后我让天命退位</h1>
+            <p class="title-hook">他重生的第一件事，不是复仇。<br /><strong>是让天命先学会后悔。</strong></p>
+            <p id="titleMeta" class="title-meta">读取原文中</p>
+            <div class="title-stats" aria-label="作品信息">
+              <span><strong id="titleChapterCount">—</strong><small>章</small></span>
+              <span><strong id="titleBeatCount">—</strong><small>段原文</small></span>
+              <span><strong>WEB</strong><small>长篇视觉小说</small></span>
+            </div>
+            <div class="title-actions">
+              <button id="startBtn" class="primary-btn" type="button">进入第一章 <span>→</span></button>
+              <button id="continueBtn" class="ghost-btn" type="button">读取存档</button>
+            </div>
+            <p class="title-hint">← → 翻页 · Space 下一句 · L 回看 · C 目录 · S 设置 · V 存档</p>
+          </div>
+          <div class="title-corner-label" aria-hidden="true">FATE / 0001—0430</div>
         </section>
 
         <section class="hud" aria-label="进度">
-          <div>
+          <div class="hud-heading">
+            <p class="hud-eyebrow">万象清算 · 行旅记录</p>
             <p id="chapterLabel" class="chapter-label">载入中</p>
+            <div class="hud-progress">
+              <span id="progressFill"></span>
+            </div>
             <p id="progressLabel" class="progress-label">0 / 0</p>
           </div>
-          <div class="hud-actions">
+          <div id="hudActions" class="hud-actions">
             <button id="chapterBtn" type="button" title="目录">目录</button>
-            <button id="logBtn" type="button" title="日志">日志</button>
-            <button id="saveBtn" type="button" title="保存">保存</button>
-            <button id="fullBtn" type="button" title="全屏">全屏</button>
+            <button id="logBtn" class="hud-secondary" type="button" title="回看">回看</button>
+            <button id="settingsBtn" class="hud-secondary" type="button" title="阅读设置">设置</button>
+            <button id="saveBtn" class="hud-secondary" type="button" title="存档">存档</button>
+            <button id="fullBtn" class="hud-secondary" type="button" title="全屏">全屏</button>
+            <button id="moreBtn" class="mobile-more" type="button" aria-expanded="false" title="更多操作">菜单</button>
           </div>
         </section>
 
@@ -50,17 +71,26 @@
         </section>
 
         <section class="textbox" aria-label="原文播放">
+          <div class="dialogue-rail" aria-hidden="true"></div>
           <div class="speaker-row">
             <span id="speaker" class="speaker">旁白</span>
-            <span id="kindLabel" class="kind-label">原文</span>
+            <span class="dialogue-context">
+              <span id="sceneContext" class="scene-context">天命未明</span>
+              <span id="kindLabel" class="kind-label">原文</span>
+            </span>
           </div>
-          <p id="storyText" class="story-text">正在读取脚本。</p>
+          <div class="story-body">
+            <span id="beatIndex" class="beat-index" aria-hidden="true">000</span>
+            <p id="storyText" class="story-text">正在读取脚本。</p>
+          </div>
           <div class="controls">
             <button id="prevBtn" type="button" title="上一句">‹</button>
             <button id="autoBtn" type="button" title="自动播放">自动</button>
-            <button id="nextBtn" class="next-btn" type="button" title="下一句">›</button>
+            <button id="nextBtn" class="next-btn" type="button" title="下一句">下一句 <span>›</span></button>
           </div>
+          <div class="dialogue-mark" aria-hidden="true">◇</div>
         </section>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
       </main>
 
       <aside id="chapterPanel" class="side-panel" aria-label="章节目录">
@@ -68,19 +98,63 @@
           <h2>目录</h2>
           <button id="closeChapterBtn" type="button">关闭</button>
         </div>
+        <label class="chapter-search">
+          <span>查找章节</span>
+          <input id="chapterSearch" type="search" placeholder="输入章节号或关键词" autocomplete="off" />
+        </label>
+        <p id="chapterStats" class="chapter-stats"></p>
         <div id="chapterList" class="chapter-list"></div>
       </aside>
 
-      <aside id="logPanel" class="side-panel side-panel-right" aria-label="文本日志">
+      <aside id="logPanel" class="side-panel side-panel-right" aria-label="剧情回看">
         <div class="panel-head">
-          <h2>日志</h2>
+          <div>
+            <h2>剧情回看</h2>
+            <p id="logStats" class="panel-subtitle">当前章节</p>
+          </div>
           <button id="closeLogBtn" type="button">关闭</button>
         </div>
-        <div id="sourceInfo" class="source-info"></div>
+        <details class="source-details">
+          <summary>原文校验信息</summary>
+          <div id="sourceInfo" class="source-info"></div>
+        </details>
         <div id="textLog" class="text-log"></div>
+      </aside>
+
+      <aside id="savePanel" class="side-panel side-panel-right side-panel-save" aria-label="存档管理">
+        <div class="panel-head">
+          <div>
+            <h2>存档管理</h2>
+            <p class="panel-subtitle">阅读进度会自动保存，手动槽可保留三个关键节点</p>
+          </div>
+          <button id="closeSaveBtn" type="button">关闭</button>
+        </div>
+        <div id="saveSlots" class="save-slots"></div>
+      </aside>
+
+      <aside id="settingsPanel" class="side-panel side-panel-settings" aria-label="阅读设置">
+        <div class="panel-head">
+          <h2>阅读设置</h2>
+          <button id="closeSettingsBtn" type="button">关闭</button>
+        </div>
+        <div class="settings-form">
+          <label class="setting-row" for="fontSizeRange">
+            <span>文字大小 <output id="fontSizeValue">20px</output></span>
+            <input id="fontSizeRange" type="range" min="16" max="28" step="1" value="20" />
+          </label>
+          <label class="setting-row" for="autoScaleRange">
+            <span>自动速度 <output id="autoScaleValue">标准</output></span>
+            <input id="autoScaleRange" type="range" min="0.7" max="1.5" step="0.1" value="1" />
+          </label>
+          <label class="setting-check" for="reduceMotionToggle">
+            <input id="reduceMotionToggle" type="checkbox" />
+            <span>减弱转场与粒子动效</span>
+          </label>
+          <p class="settings-note">自动播放会根据段落长度计算停留时间，长段落不会被固定 3.2 秒强行切走。</p>
+        </div>
       </aside>
     </div>
 
-    <script src="app.js?v=20260610-sharefix"></script>
+    <script src="app.js?v=20260726-story-direction"></script>
   </body>
 </html>

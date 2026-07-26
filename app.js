@@ -1,14 +1,23 @@
-const SAVE_KEY = "wanxiang-galgame-save-v2";
-const BUILD_ID = "20260610-sharefix";
+const SAVE_KEY = "wanxiang-galgame-save-v4";
+const SAVE_SLOTS_KEY = "wanxiang-galgame-save-slots-v1";
+const BUILD_ID = "20260726-story-direction";
 
 const app = document.querySelector("#app");
 const background = document.querySelector("#background");
+const backgroundNext = document.querySelector("#backgroundNext");
+const atmosphere = document.querySelector("#atmosphere");
+const sceneFlash = document.querySelector("#sceneFlash");
 const titleScreen = document.querySelector("#titleScreen");
 const titleMeta = document.querySelector("#titleMeta");
+const titleChapterCount = document.querySelector("#titleChapterCount");
+const titleBeatCount = document.querySelector("#titleBeatCount");
 const chapterLabel = document.querySelector("#chapterLabel");
 const progressLabel = document.querySelector("#progressLabel");
+const progressFill = document.querySelector("#progressFill");
 const speaker = document.querySelector("#speaker");
 const kindLabel = document.querySelector("#kindLabel");
+const sceneContext = document.querySelector("#sceneContext");
+const beatIndex = document.querySelector("#beatIndex");
 const storyText = document.querySelector("#storyText");
 const charLu = document.querySelector("#charLu");
 const charLin = document.querySelector("#charLin");
@@ -20,9 +29,23 @@ const charLuChuan = document.querySelector("#charLuChuan");
 const charLuChengyuan = document.querySelector("#charLuChengyuan");
 const chapterPanel = document.querySelector("#chapterPanel");
 const logPanel = document.querySelector("#logPanel");
+const savePanel = document.querySelector("#savePanel");
 const chapterList = document.querySelector("#chapterList");
 const textLog = document.querySelector("#textLog");
+const logStats = document.querySelector("#logStats");
 const sourceInfo = document.querySelector("#sourceInfo");
+const saveSlots = document.querySelector("#saveSlots");
+const chapterSearch = document.querySelector("#chapterSearch");
+const chapterStats = document.querySelector("#chapterStats");
+const settingsPanel = document.querySelector("#settingsPanel");
+const hudActions = document.querySelector("#hudActions");
+const moreBtn = document.querySelector("#moreBtn");
+const toast = document.querySelector("#toast");
+const fontSizeRange = document.querySelector("#fontSizeRange");
+const fontSizeValue = document.querySelector("#fontSizeValue");
+const autoScaleRange = document.querySelector("#autoScaleRange");
+const autoScaleValue = document.querySelector("#autoScaleValue");
+const reduceMotionToggle = document.querySelector("#reduceMotionToggle");
 
 const state = {
   data: null,
@@ -32,13 +55,48 @@ const state = {
   auto: false,
   autoTimer: null,
   currentBackground: "",
+  activeBackground: background,
   chapter: null,
   chapterCache: new Map(),
   loadingChapter: false,
+  toastTimer: null,
+  settings: {
+    fontSize: 20,
+    autoScale: 1,
+    reduceMotion: false,
+  },
 };
 
 const fallbackBackgrounds = {
   system_void: "key_art",
+};
+
+const sceneNames = {
+  key_art: "命运裂隙",
+  sacrifice_hall: "祭火台",
+  rebirth_room: "重生雨夜",
+  qinglan_city_night: "青岚城",
+  lu_family_hall: "陆家族堂",
+  lin_family_hall: "林家退婚厅",
+  clan_stage: "家族演武场",
+  qinglan_zong_gate: "青岚宗山门",
+  law_enforcement_hall: "执法殿",
+  sect_trial_realm: "赤月秘境",
+  pill_pavilion: "丹阁",
+  royal_court: "大乾朝堂",
+  sacred_judgement_hall: "圣地审判厅",
+  tianjiao_banquet: "九州天骄宴",
+  ancient_world_gate: "古界之门",
+  ancient_battlefield: "古战场",
+  burial_emperor_plain: "葬帝原",
+  outer_heaven_battlefield: "天外战场",
+  return_zero_gate: "归零之门",
+  system_mission_panel: "系统任务界面",
+  causality_debt_ledger: "因果债册",
+  shock_value_surge: "显圣值涌动",
+  reverse_causality_space: "逆转因果空间",
+  system_interface: "系统界面",
+  system_void: "系统虚空",
 };
 
 const characterElements = {
@@ -50,6 +108,28 @@ const characterElements = {
   shen_qingluan: charShen,
   lu_chuan: charLuChuan,
   lu_chengyuan: charLuChengyuan,
+};
+
+const speakerCharacterKeys = {
+  陆沉渊: "lu_chenyuan",
+  林清雪: "lin_qingxue",
+  秦无缺: "qin_wuque",
+  云衡真人: "yunheng_zhenren",
+  小竹: "xiaozhu",
+  沈清鸾: "shen_qingluan",
+  陆川: "lu_chuan",
+  陆承远: "lu_chengyuan",
+};
+
+const characterFocusPatterns = {
+  lu_chenyuan: /陆沉渊|少主/,
+  lin_qingxue: /林清雪|清雪/,
+  qin_wuque: /秦无缺|无缺|天命圣子/,
+  yunheng_zhenren: /云衡真人|云衡|师尊/,
+  xiaozhu: /小竹/,
+  shen_qingluan: /沈清鸾/,
+  lu_chuan: /陆川/,
+  lu_chengyuan: /陆承远|二叔|二爷/,
 };
 
 function q(id) {
@@ -80,33 +160,108 @@ function setBackground(key) {
   const bgKey = key === "system_void" ? "key_art" : key;
   const src = assetPath("backgrounds", bgKey);
   if (!src || state.currentBackground === src) {
-    if (background.complete && background.naturalWidth > 0) background.classList.add("is-ready");
+    if (state.activeBackground.complete && state.activeBackground.naturalWidth > 0) {
+      state.activeBackground.classList.add("is-ready", "is-active");
+    }
     return;
   }
   state.currentBackground = src;
-  background.classList.remove("is-ready");
-  background.onload = () => background.classList.add("is-ready");
-  background.src = src;
+  const current = state.activeBackground;
+  const target = current === background ? backgroundNext : background;
+  target.classList.remove("is-ready", "is-active");
+  target.onload = () => {
+    target.classList.add("is-ready", "is-active");
+    current.classList.remove("is-active", "is-ready");
+    state.activeBackground = target;
+    stageScene();
+  };
+  target.src = src;
+  setAtmosphere(bgKey);
+}
+
+function stageScene() {
+  if (state.settings.reduceMotion) return;
+  sceneFlash.classList.remove("is-playing");
+  void sceneFlash.offsetWidth;
+  sceneFlash.classList.add("is-playing");
+}
+
+function setAtmosphere(backgroundKey) {
+  const effect = backgroundKey.includes("rebirth_room") || backgroundKey.includes("city_night")
+    ? "rain"
+    : backgroundKey.includes("battlefield") || backgroundKey.includes("burial")
+      ? "ash"
+      : backgroundKey.includes("system") || backgroundKey.includes("reverse_causality") || backgroundKey.includes("return_zero")
+        ? "cosmic"
+        : "dust";
+  atmosphere.dataset.effect = effect;
+  atmosphere.innerHTML = "";
+  const count = state.settings.reduceMotion ? 0 : effect === "rain" ? 18 : effect === "cosmic" ? 12 : 10;
+  for (let index = 0; index < count; index += 1) {
+    const particle = document.createElement("i");
+    particle.style.setProperty("--particle-x", `${(index * 37) % 100}%`);
+    particle.style.setProperty("--particle-delay", `${(index % 7) * -0.7}s`);
+    particle.style.setProperty("--particle-duration", `${4 + (index % 5)}s`);
+    atmosphere.appendChild(particle);
+  }
+}
+
+function addCharacterScore(scores, key, score) {
+  if (!key || !characterElements[key] || score <= 0) return;
+  scores.set(key, (scores.get(key) || 0) + score);
+}
+
+function focusedCharacters(beat) {
+  const firstClause = beat.text.split(/[，。！？；：]/, 1)[0].replace(/^[“"【]/, "");
+  const focused = [];
+  for (const [key, pattern] of Object.entries(characterFocusPatterns)) {
+    if (pattern.test(firstClause)) focused.push(key);
+  }
+  return focused;
+}
+
+function stagedCharacters() {
+  const chapter = currentChapter();
+  if (!chapter) return [];
+  const scores = new Map();
+  const start = Math.max(0, state.beatIndex - 4);
+  const end = state.beatIndex;
+
+  for (let index = start; index <= end; index += 1) {
+    const beat = chapter.beats[index];
+    const distance = Math.abs(index - state.beatIndex);
+    const speakerKey = speakerCharacterKeys[beat.speaker];
+    addCharacterScore(scores, speakerKey, distance === 0 ? 100 : 26 - distance * 4);
+    for (const key of focusedCharacters(beat)) {
+      addCharacterScore(scores, key, distance === 0 ? 18 : 13 - distance * 2);
+    }
+    if (distance === 0) {
+      for (const key of beat.characters || []) {
+        addCharacterScore(scores, key, 3);
+      }
+    }
+  }
+
+  const limit = window.matchMedia("(max-width: 760px)").matches ? 2 : 3;
+  return [...scores.entries()]
+    .filter(([, score]) => score >= 8)
+    .sort((left, right) => right[1] - left[1])
+    .slice(0, limit)
+    .map(([key]) => key);
 }
 
 function setCharacters(beat) {
-  const names = new Set(beat.characters || []);
-  if (beat.speaker === "陆沉渊") names.add("lu_chenyuan");
-  if (beat.speaker === "林清雪") names.add("lin_qingxue");
-  if (beat.speaker === "秦无缺") names.add("qin_wuque");
-  if (beat.speaker === "云衡真人") names.add("yunheng_zhenren");
-  if (beat.speaker === "小竹") names.add("xiaozhu");
-  if (beat.speaker === "沈清鸾") names.add("shen_qingluan");
-  if (beat.speaker === "陆川") names.add("lu_chuan");
-  if (beat.speaker === "陆承远") names.add("lu_chengyuan");
-
+  const visibleCharacters = new Set(stagedCharacters());
+  const activeCharacter = speakerCharacterKeys[beat.speaker] || "";
   for (const [key, element] of Object.entries(characterElements)) {
-    const visible = names.has(key);
+    const visible = visibleCharacters.has(key);
     if (visible && !element.src) {
       const src = assetPath("characters", key);
       if (src) element.src = src;
     }
     element.classList.toggle("is-visible", visible);
+    element.classList.toggle("is-speaking", visible && key === activeCharacter);
+    element.classList.toggle("is-supporting", visible && Boolean(activeCharacter) && key !== activeCharacter);
   }
 }
 
@@ -116,10 +271,17 @@ function kindName(kind) {
   return "原文";
 }
 
+function sceneName(backgroundKey) {
+  return sceneNames[backgroundKey] || "天命未明";
+}
+
 function setControlsDisabled(disabled) {
-  for (const selector of ["#startBtn", "#continueBtn", "#nextBtn", "#prevBtn", "#autoBtn", "#chapterBtn", "#logBtn", "#saveBtn"]) {
+  for (const selector of ["#startBtn", "#continueBtn", "#nextBtn", "#prevBtn", "#autoBtn", "#chapterBtn", "#logBtn", "#settingsBtn", "#saveBtn", "#moreBtn"]) {
     const button = q(selector);
     if (button) button.disabled = disabled;
+  }
+  for (const button of saveSlots.querySelectorAll("button")) {
+    button.disabled = disabled;
   }
 }
 
@@ -135,16 +297,19 @@ async function loadChapter(index) {
   progressLabel.textContent = `读取第 ${summary.index} 章中...`;
   storyText.textContent = "正在读取本章原文。";
 
-  const response = await fetch(`${summary.path}?v=${BUILD_ID}`);
-  if (!response.ok) throw new Error(`章节加载失败 ${summary.title}: HTTP ${response.status}`);
-  const chapter = await response.json();
-  if (chapter.id !== summary.id || chapter.beatCount !== summary.beatCount || !Array.isArray(chapter.beats)) {
-    throw new Error(`章节数据校验失败：${summary.title}`);
+  try {
+    const response = await fetch(`${summary.path}?v=${BUILD_ID}`);
+    if (!response.ok) throw new Error(`章节加载失败 ${summary.title}: HTTP ${response.status}`);
+    const chapter = await response.json();
+    if (chapter.id !== summary.id || chapter.beatCount !== summary.beatCount || !Array.isArray(chapter.beats)) {
+      throw new Error(`章节数据校验失败：${summary.title}`);
+    }
+    state.chapterCache.set(summary.id, chapter);
+    return chapter;
+  } finally {
+    state.loadingChapter = false;
+    setControlsDisabled(false);
   }
-  state.chapterCache.set(summary.id, chapter);
-  state.loadingChapter = false;
-  setControlsDisabled(false);
-  return chapter;
 }
 
 async function goToChapter(index, beatIndex = 0) {
@@ -178,9 +343,14 @@ function renderBeat() {
 
   setBackground(beat.background);
   setCharacters(beat);
+  app.dataset.beatKind = beat.kind;
+  app.dataset.background = beat.background || "key_art";
   chapterLabel.textContent = chapter.title;
+  progressFill.style.width = String(chapter.beatCount > 1 ? (state.beatIndex / (chapter.beatCount - 1)) * 100 : 100) + "%";
+  beatIndex.textContent = String(state.beatIndex + 1).padStart(3, "0");
   progressLabel.textContent = `${chapter.index}章 · ${state.beatIndex + 1} / ${chapter.beatCount}`;
-  speaker.textContent = beat.speaker || "旁白";
+  speaker.textContent = beat.speaker || (beat.kind === "dialogue" ? "？？？" : "旁白");
+  sceneContext.textContent = sceneName(beat.background);
   kindLabel.textContent = kindName(beat.kind);
   storyText.textContent = beat.text;
   storyText.scrollTop = 0;
@@ -188,6 +358,7 @@ function renderBeat() {
   markActiveChapter();
   save(false);
   renderLog();
+  if (state.auto) scheduleAuto();
 }
 
 async function nextBeat() {
@@ -198,6 +369,11 @@ async function nextBeat() {
     renderBeat();
   } else if (state.chapterIndex < state.data.chapters.length - 1) {
     await goToChapter(state.chapterIndex + 1, 0);
+  } else if (state.auto) {
+    state.auto = false;
+    q("#autoBtn").classList.remove("is-active");
+    q("#autoBtn").textContent = "自动";
+    window.clearTimeout(state.autoTimer);
   }
 }
 
@@ -218,23 +394,40 @@ function showTitle(show) {
   titleScreen.classList.toggle("is-hidden", !show);
 }
 
+function showToast(message) {
+  window.clearTimeout(state.toastTimer);
+  toast.textContent = message;
+  toast.classList.add("is-visible");
+  state.toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 2200);
+}
+
+function saveSnapshot() {
+  const chapter = currentChapter();
+  const beat = currentBeat();
+  return {
+    version: 4,
+    chapterIndex: state.chapterIndex,
+    beatIndex: state.beatIndex,
+    chapterTitle: chapter?.title || chapterSummary()?.title || "",
+    excerpt: beat?.text || "",
+    settings: { ...state.settings },
+    time: new Date().toISOString(),
+  };
+}
+
 function save(forceToast = true) {
-  localStorage.setItem(
-    SAVE_KEY,
-    JSON.stringify({
-      chapterIndex: state.chapterIndex,
-      beatIndex: state.beatIndex,
-      time: new Date().toISOString(),
-    }),
-  );
+  localStorage.setItem(SAVE_KEY, JSON.stringify(saveSnapshot()));
   if (forceToast && state.chapter) {
-    progressLabel.textContent = `已保存 · ${state.chapter.index}章 · ${state.beatIndex + 1}`;
+    showToast(`进度已保存 · 第 ${state.chapter.index} 章 · 第 ${state.beatIndex + 1} 段`);
   }
 }
 
 function loadSave() {
   try {
-    const raw = localStorage.getItem(SAVE_KEY) || localStorage.getItem("wanxiang-galgame-save-v1");
+    const raw = localStorage.getItem(SAVE_KEY)
+      || localStorage.getItem("wanxiang-galgame-save-v3")
+      || localStorage.getItem("wanxiang-galgame-save-v2")
+      || localStorage.getItem("wanxiang-galgame-save-v1");
     if (!raw) return null;
     const parsed = JSON.parse(raw);
     if (!Number.isInteger(parsed.chapterIndex) || !Number.isInteger(parsed.beatIndex)) return null;
@@ -244,8 +437,132 @@ function loadSave() {
   }
 }
 
+function loadSaveSlots() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(SAVE_SLOTS_KEY) || "[]");
+    if (!Array.isArray(parsed)) return [null, null, null];
+    return [0, 1, 2].map((index) => {
+      const slot = parsed[index];
+      return slot && Number.isInteger(slot.chapterIndex) && Number.isInteger(slot.beatIndex)
+        ? slot
+        : null;
+    });
+  } catch {
+    return [null, null, null];
+  }
+}
+
+function writeSaveSlots(slots) {
+  localStorage.setItem(SAVE_SLOTS_KEY, JSON.stringify(slots));
+}
+
+function formatSaveTime(value) {
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "时间未知";
+  return new Intl.DateTimeFormat("zh-CN", {
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).format(date);
+}
+
+function saveToSlot(index) {
+  if (!state.chapter) return;
+  const slots = loadSaveSlots();
+  slots[index] = saveSnapshot();
+  writeSaveSlots(slots);
+  renderSaveSlots();
+  showToast(`存档 ${index + 1} 已记录`);
+}
+
+async function loadFromSlot(index) {
+  const slot = loadSaveSlots()[index];
+  if (!slot) return;
+  restoreSavedSettings(slot);
+  await goToChapter(slot.chapterIndex, slot.beatIndex);
+  savePanel.classList.remove("is-open");
+  showToast(`已读取存档 ${index + 1}`);
+}
+
+function renderSaveSlots() {
+  saveSlots.innerHTML = "";
+  const slots = loadSaveSlots();
+  slots.forEach((slot, index) => {
+    const item = document.createElement("article");
+    item.className = `save-slot${slot ? "" : " is-empty"}`;
+
+    const heading = document.createElement("div");
+    heading.className = "save-slot-heading";
+    const label = document.createElement("strong");
+    label.textContent = `存档 ${String(index + 1).padStart(2, "0")}`;
+    const time = document.createElement("time");
+    time.textContent = slot ? formatSaveTime(slot.time) : "空槽位";
+    heading.append(label, time);
+
+    const title = document.createElement("h3");
+    title.textContent = slot?.chapterTitle || "尚未记录剧情节点";
+    const excerpt = document.createElement("p");
+    excerpt.textContent = slot?.excerpt || "在想保留的位置打开存档面板，点击“记录当前”。";
+
+    const actions = document.createElement("div");
+    actions.className = "save-slot-actions";
+    const writeButton = document.createElement("button");
+    writeButton.type = "button";
+    writeButton.textContent = slot ? "覆盖当前" : "记录当前";
+    writeButton.addEventListener("click", () => saveToSlot(index));
+    const loadButton = document.createElement("button");
+    loadButton.type = "button";
+    loadButton.textContent = "读取";
+    loadButton.disabled = !slot;
+    loadButton.addEventListener("click", () => void loadFromSlot(index));
+    actions.append(writeButton, loadButton);
+
+    item.append(heading, title, excerpt, actions);
+    saveSlots.appendChild(item);
+  });
+}
+
+function applySettings(nextSettings = {}) {
+  state.settings = {
+    ...state.settings,
+    ...nextSettings,
+    fontSize: Math.max(16, Math.min(28, Number(nextSettings.fontSize ?? state.settings.fontSize))),
+    autoScale: Math.max(0.7, Math.min(1.5, Number(nextSettings.autoScale ?? state.settings.autoScale))),
+    reduceMotion: Boolean(nextSettings.reduceMotion ?? state.settings.reduceMotion),
+  };
+  document.documentElement.style.setProperty("--story-size", `${state.settings.fontSize}px`);
+  document.documentElement.dataset.reduceMotion = state.settings.reduceMotion ? "true" : "false";
+  fontSizeRange.value = String(state.settings.fontSize);
+  fontSizeValue.textContent = `${state.settings.fontSize}px`;
+  autoScaleRange.value = String(state.settings.autoScale);
+  autoScaleValue.textContent = state.settings.autoScale < 0.9 ? "快" : state.settings.autoScale > 1.1 ? "慢" : "标准";
+  reduceMotionToggle.checked = state.settings.reduceMotion;
+  if (state.currentBackground) setAtmosphere(app.dataset.background || "key_art");
+}
+
+function restoreSavedSettings(saved) {
+  if (saved?.settings) applySettings(saved.settings);
+}
+
+function autoDelayMs() {
+  const textLength = currentBeat()?.text?.length || 0;
+  const readingTime = 1500 + Math.min(9000, textLength * 75);
+  return Math.round(readingTime * state.settings.autoScale);
+}
+
+function scheduleAuto() {
+  window.clearTimeout(state.autoTimer);
+  if (!state.auto || !state.chapter) return;
+  state.autoTimer = window.setTimeout(() => {
+    void nextBeat();
+  }, autoDelayMs());
+}
+
 async function continueFromSave() {
   const saved = loadSave();
+  restoreSavedSettings(saved);
   if (saved) {
     const index = Math.min(saved.chapterIndex, state.data.chapters.length - 1);
     await goToChapter(index, saved.beatIndex);
@@ -256,7 +573,15 @@ async function continueFromSave() {
 
 function renderChapterList() {
   chapterList.innerHTML = "";
-  for (const chapter of state.data.chapters) {
+  const query = chapterSearch.value.trim().toLocaleLowerCase();
+  const visibleChapters = state.data.chapters.filter((chapter) => {
+    if (!query) return true;
+    return `${chapter.index} ${chapter.title}`.toLocaleLowerCase().includes(query);
+  });
+  chapterStats.textContent = query
+    ? `匹配 ${visibleChapters.length} / ${state.data.chapters.length} 章`
+    : `共 ${state.data.chapters.length} 章 · 当前第 ${state.chapterIndex + 1} 章`;
+  for (const chapter of visibleChapters) {
     const item = document.createElement("button");
     item.type = "button";
     item.className = "chapter-item";
@@ -275,22 +600,51 @@ function markActiveChapter() {
   for (const item of chapterList.querySelectorAll(".chapter-item")) {
     item.classList.toggle("is-active", Number(item.dataset.index) === state.chapterIndex);
   }
+  if (!chapterSearch.value.trim()) {
+    chapterStats.textContent = `共 ${state.data.chapters.length} 章 · 当前第 ${state.chapterIndex + 1} 章`;
+  }
 }
 
 function renderLog() {
   const chapter = currentChapter();
   if (!chapter) {
     textLog.innerHTML = "";
+    logStats.textContent = "尚未进入正文";
     return;
   }
-  const start = Math.max(0, state.beatIndex - 10);
+  const start = Math.max(0, state.beatIndex - 79);
   const beats = chapter.beats.slice(start, state.beatIndex + 1);
-  textLog.innerHTML = beats
-    .map((beat) => {
-      const who = beat.speaker || kindName(beat.kind);
-      return `<p class="log-item"><strong>${escapeHtml(who)}</strong>${escapeHtml(beat.text)}</p>`;
-    })
-    .join("");
+  logStats.textContent = `第 ${chapter.index} 章 · 最近 ${beats.length} 段 · 点击可回到对应位置`;
+  textLog.innerHTML = "";
+
+  beats.forEach((beat, offset) => {
+    const index = start + offset;
+    const item = document.createElement("button");
+    item.type = "button";
+    item.className = `log-item${index === state.beatIndex ? " is-current" : ""}`;
+    const meta = document.createElement("span");
+    meta.className = "log-meta";
+    const who = document.createElement("strong");
+    who.textContent = beat.speaker || (beat.kind === "dialogue" ? "？？？" : kindName(beat.kind));
+    const position = document.createElement("small");
+    position.textContent = String(index + 1).padStart(3, "0");
+    meta.append(who, position);
+    const text = document.createElement("span");
+    text.className = "log-text";
+    text.textContent = beat.text;
+    item.append(meta, text);
+    item.addEventListener("click", async () => {
+      logPanel.classList.remove("is-open");
+      await goToChapter(state.chapterIndex, index);
+    });
+    textLog.appendChild(item);
+  });
+
+  if (logPanel.classList.contains("is-open")) {
+    window.requestAnimationFrame(() => {
+      textLog.scrollTop = textLog.scrollHeight;
+    });
+  }
 }
 
 function renderSourceInfo() {
@@ -299,6 +653,7 @@ function renderSourceInfo() {
     `原文：${escapeHtml(meta.sourceFile)}`,
     `SHA-256：${escapeHtml(meta.sourceSha256)}`,
     `章节：${meta.chapterCount} · 段落：${meta.beatCount} · 字符：${meta.sourceCharacters}`,
+    `对白：${meta.dialogueCount ?? "—"} · 已识别说话人：${meta.attributedDialogueCount ?? "—"}`,
     `加载方式：轻量目录 + 单章懒加载`,
   ].join("<br />");
 }
@@ -317,12 +672,35 @@ function toggleAuto() {
   q("#autoBtn").classList.toggle("is-active", state.auto);
   q("#autoBtn").textContent = state.auto ? "暂停" : "自动";
   if (state.auto) {
-    state.autoTimer = window.setInterval(() => {
-      void nextBeat();
-    }, 3200);
+    scheduleAuto();
   } else {
-    window.clearInterval(state.autoTimer);
+    window.clearTimeout(state.autoTimer);
   }
+}
+
+function closeMobileActions() {
+  hudActions.classList.remove("is-expanded");
+  moreBtn.setAttribute("aria-expanded", "false");
+  moreBtn.textContent = "菜单";
+}
+
+function closePanels(except = null) {
+  for (const panel of [chapterPanel, logPanel, savePanel, settingsPanel]) {
+    if (panel !== except) panel.classList.remove("is-open");
+  }
+}
+
+function openPanel(panel) {
+  closePanels(panel);
+  panel.classList.add("is-open");
+  closeMobileActions();
+}
+
+function togglePanel(panel) {
+  const willOpen = !panel.classList.contains("is-open");
+  closePanels(willOpen ? panel : null);
+  panel.classList.toggle("is-open", willOpen);
+  closeMobileActions();
 }
 
 function wireControls() {
@@ -339,21 +717,71 @@ function wireControls() {
     void prevBeat();
   });
   q("#autoBtn").addEventListener("click", toggleAuto);
-  q("#saveBtn").addEventListener("click", () => save(true));
-  q("#chapterBtn").addEventListener("click", () => chapterPanel.classList.add("is-open"));
-  q("#logBtn").addEventListener("click", () => logPanel.classList.add("is-open"));
+  q("#chapterBtn").addEventListener("click", () => openPanel(chapterPanel));
+  q("#logBtn").addEventListener("click", () => {
+    renderLog();
+    openPanel(logPanel);
+    window.requestAnimationFrame(() => {
+      textLog.scrollTop = textLog.scrollHeight;
+    });
+  });
+  q("#settingsBtn").addEventListener("click", () => openPanel(settingsPanel));
+  q("#saveBtn").addEventListener("click", () => {
+    renderSaveSlots();
+    openPanel(savePanel);
+  });
+  moreBtn.addEventListener("click", () => {
+    const expanded = !hudActions.classList.contains("is-expanded");
+    hudActions.classList.toggle("is-expanded", expanded);
+    moreBtn.setAttribute("aria-expanded", String(expanded));
+    moreBtn.textContent = expanded ? "收起" : "菜单";
+  });
   q("#closeChapterBtn").addEventListener("click", () => chapterPanel.classList.remove("is-open"));
   q("#closeLogBtn").addEventListener("click", () => logPanel.classList.remove("is-open"));
+  q("#closeSaveBtn").addEventListener("click", () => savePanel.classList.remove("is-open"));
+  q("#closeSettingsBtn").addEventListener("click", () => settingsPanel.classList.remove("is-open"));
+  chapterSearch.addEventListener("input", renderChapterList);
+  fontSizeRange.addEventListener("input", () => {
+    applySettings({ fontSize: Number(fontSizeRange.value) });
+    save(false);
+  });
+  autoScaleRange.addEventListener("input", () => {
+    applySettings({ autoScale: Number(autoScaleRange.value) });
+    if (state.auto) scheduleAuto();
+    save(false);
+  });
+  reduceMotionToggle.addEventListener("change", () => {
+    applySettings({ reduceMotion: reduceMotionToggle.checked });
+    save(false);
+  });
   q("#fullBtn").addEventListener("click", () => {
+    closeMobileActions();
     if (document.fullscreenElement) {
-      document.exitFullscreen();
+      void document.exitFullscreen();
     } else {
-      document.documentElement.requestFullscreen();
+      void document.documentElement.requestFullscreen().catch(() => {
+        showToast("当前浏览器不支持网页全屏");
+      });
     }
+  });
+  q(".stage").addEventListener("click", (event) => {
+    if (state.titleVisible || event.target.closest("button, input, label, .side-panel")) return;
+    if (hudActions.classList.contains("is-expanded")) {
+      closeMobileActions();
+      return;
+    }
+    void nextBeat();
   });
 
   window.addEventListener("keydown", (event) => {
-    if (state.titleVisible && event.key !== "Enter") return;
+    if (event.target instanceof HTMLInputElement) return;
+    if (state.titleVisible) {
+      if (event.key === "Enter") {
+        const continueButton = q("#continueBtn");
+        (continueButton.disabled ? q("#startBtn") : continueButton).click();
+      }
+      return;
+    }
     if (event.key === "ArrowRight" || event.key === " ") {
       event.preventDefault();
       void nextBeat();
@@ -363,10 +791,22 @@ function wireControls() {
       void prevBeat();
     }
     if (event.key.toLowerCase() === "l") {
-      logPanel.classList.toggle("is-open");
+      renderLog();
+      togglePanel(logPanel);
     }
     if (event.key.toLowerCase() === "c") {
-      chapterPanel.classList.toggle("is-open");
+      togglePanel(chapterPanel);
+    }
+    if (event.key.toLowerCase() === "s") {
+      togglePanel(settingsPanel);
+    }
+    if (event.key.toLowerCase() === "v") {
+      renderSaveSlots();
+      togglePanel(savePanel);
+    }
+    if (event.key === "Escape") {
+      closePanels();
+      closeMobileActions();
     }
   });
 }
@@ -376,16 +816,20 @@ async function boot() {
     const response = await fetch(`data/manifest.json?v=${BUILD_ID}`);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     state.data = await response.json();
-    titleMeta.textContent = `${state.data.meta.chapterCount} 章 · ${state.data.meta.beatCount} 段原文 · 分章加载 · 音频未接入`;
+    applySettings();
+    titleChapterCount.textContent = state.data.meta.chapterCount.toLocaleString("zh-CN");
+    titleBeatCount.textContent = state.data.meta.beatCount.toLocaleString("zh-CN");
+    titleMeta.textContent = `${state.data.meta.chapterCount} 章 · ${state.data.meta.beatCount} 段原文 · ${state.data.meta.dialogueCount ?? "—"} 条对白 · 分章懒加载`;
     setBackground("key_art");
     renderChapterList();
     renderSourceInfo();
+    renderSaveSlots();
     wireControls();
     app.classList.remove("is-loading");
     const saved = loadSave();
     if (saved) {
       q("#continueBtn").disabled = false;
-      q("#continueBtn").textContent = `继续 ${saved.chapterIndex + 1}章`;
+      q("#continueBtn").textContent = `继续第 ${saved.chapterIndex + 1} 章`;
     } else {
       q("#continueBtn").disabled = true;
     }

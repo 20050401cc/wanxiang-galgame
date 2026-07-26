@@ -1,2 +1,6 @@
 tools/bin
 logs/
+.last_server.json
+tools/__pycache__/
+verification/*-current.png
+verification/*-debug.png
