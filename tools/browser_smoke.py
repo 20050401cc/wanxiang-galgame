@@ -135,11 +135,17 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator(".log-item").count() >= 2
             desktop.screenshot(path=str(screenshots / "desktop-log-current.png"))
             desktop.click(".log-item:first-child")
+            desktop.wait_for_function(
+                "document.querySelector('#beatIndex').textContent === '001'"
+            )
             assert desktop.locator("#beatIndex").inner_text() == "001"
 
             desktop.click("#nextBtn")
             desktop.click("#saveBtn")
             desktop.click(".save-slot:nth-child(1) .save-slot-actions button:last-child")
+            desktop.wait_for_function(
+                "document.querySelector('#beatIndex').textContent === '001'"
+            )
             assert desktop.locator("#beatIndex").inner_text() == "001"
             desktop.reload(wait_until="networkidle")
             assert desktop.locator("#continueBtn").inner_text() == "继续第 40 章"
@@ -148,6 +154,80 @@ def main(args: argparse.Namespace) -> None:
             assert "第四十章" in desktop.locator("#chapterLabel").inner_text()
             assert desktop.locator("#fontSizeValue").inner_text() == "24px"
             desktop.screenshot(path=str(screenshots / "desktop-current.png"), full_page=True)
+
+            desktop.evaluate("() => goToChapter(6, 35, 0)")
+            desktop.wait_for_function(
+                "document.querySelector('#chapterLabel').textContent.includes('第七章') "
+                "&& document.querySelector('#beatIndex').textContent === '036'"
+            )
+            assert int(desktop.locator("#app").get_attribute("data-text-pages")) > 1
+            assert desktop.locator("#app").get_attribute("data-text-page") == "1"
+            full_paragraph = desktop.evaluate("currentBeat().text")
+
+            desktop.click("#settingsBtn")
+            desktop.uncheck("#paginateTextToggle")
+            assert desktop.locator("#app").get_attribute("data-text-pages") == "1"
+            assert desktop.locator("#storyText").inner_text() == full_paragraph
+            desktop.check("#paginateTextToggle")
+            desktop.click("#closeSettingsBtn")
+
+            page_count = int(desktop.locator("#app").get_attribute("data-text-pages"))
+            assert page_count > 1
+            page_fragments = [desktop.locator("#storyText").inner_text()]
+            assert desktop.locator("#storyText").evaluate(
+                "(el) => el.scrollHeight <= el.clientHeight + 1"
+            )
+            assert desktop.locator("#nextBtnLabel").inner_text() == "下一页"
+            for page_number in range(2, page_count + 1):
+                desktop.click("#nextBtn")
+                assert desktop.locator("#beatIndex").inner_text() == "036"
+                assert desktop.locator("#app").get_attribute("data-text-page") == str(page_number)
+                page_fragments.append(desktop.locator("#storyText").inner_text())
+                assert desktop.locator("#storyText").evaluate(
+                    "(el) => el.scrollHeight <= el.clientHeight + 1"
+                )
+            assert "".join(page_fragments) == full_paragraph
+            assert desktop.locator("#nextBtnLabel").inner_text() == "下一句"
+
+            desktop.click("#prevBtn")
+            saved_page = desktop.locator("#app").get_attribute("data-text-page")
+            saved_page_text = desktop.locator("#storyText").inner_text()
+            saved_before_reload = desktop.evaluate(
+                "JSON.parse(localStorage.getItem('wanxiang-galgame-save-v5'))"
+            )
+            assert saved_before_reload["textPageIndex"] == int(saved_page) - 1
+            assert saved_before_reload["textPageOffset"] > 0
+            desktop.reload(wait_until="networkidle")
+            saved_after_reload = desktop.evaluate(
+                "JSON.parse(localStorage.getItem('wanxiang-galgame-save-v5'))"
+            )
+            assert saved_after_reload == saved_before_reload
+            assert desktop.locator("#continueBtn").inner_text() == "继续第 7 章"
+            desktop.click("#continueBtn")
+            desktop.wait_for_function(
+                "document.querySelector('#chapterLabel').textContent.includes('第七章') "
+                "&& document.querySelector('#beatIndex').textContent === '036'"
+            )
+            restored_page = desktop.locator("#app").get_attribute("data-text-page")
+            if restored_page != saved_page:
+                saved_payload = desktop.evaluate(
+                    "localStorage.getItem('wanxiang-galgame-save-v5')"
+                )
+                restore_state = desktop.evaluate(
+                    """() => ({
+                        page: state.textPageIndex,
+                        pages: state.textPages.map((text) => Array.from(text).length),
+                        clientWidth: storyText.clientWidth,
+                        clientHeight: storyText.clientHeight,
+                        scrollHeight: storyText.scrollHeight
+                    })"""
+                )
+                raise AssertionError(
+                    f"page restore mismatch: saved={saved_page} restored={restored_page} "
+                    f"before={saved_before_reload} payload={saved_payload} state={restore_state}"
+                )
+            assert desktop.locator("#storyText").inner_text() == saved_page_text
+            desktop.screenshot(path=str(screenshots / "desktop-pagination-current.png"))
 
             mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, device_scale_factor=2)
             mobile.goto(url, wait_until="networkidle")
@@ -173,6 +253,24 @@ def main(args: argparse.Namespace) -> None:
             assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth") is True
             assert mobile.evaluate("document.body.scrollWidth <= window.innerWidth") is True
             mobile.screenshot(path=str(screenshots / "mobile-current.png"))
+
+            mobile.evaluate("() => goToChapter(6, 35, 0)")
+            mobile.wait_for_function(
+                "document.querySelector('#chapterLabel').textContent.includes('第七章') "
+                "&& document.querySelector('#beatIndex').textContent === '036'"
+            )
+            assert int(mobile.locator("#app").get_attribute("data-text-pages")) > 1
+            assert mobile.locator("#storyText").evaluate(
+                "(el) => el.scrollHeight <= el.clientHeight + 1"
+            )
+            mobile.click("#nextBtn")
+            assert mobile.locator("#beatIndex").inner_text() == "036"
+            assert mobile.locator("#app").get_attribute("data-text-page") == "2"
+            assert mobile.locator("#storyText").evaluate(
+                "(el) => el.scrollHeight <= el.clientHeight + 1"
+            )
+            assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth") is True
+            mobile.screenshot(path=str(screenshots / "mobile-pagination-current.png"))
             mobile.close()
             browser.close()
     finally:

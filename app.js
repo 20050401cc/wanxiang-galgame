@@ -1,6 +1,6 @@
-const SAVE_KEY = "wanxiang-galgame-save-v4";
+const SAVE_KEY = "wanxiang-galgame-save-v5";
 const SAVE_SLOTS_KEY = "wanxiang-galgame-save-slots-v1";
-const BUILD_ID = "20260727-scene-continuity";
+const BUILD_ID = "20260727-pagination";
 
 const app = document.querySelector("#app");
 const background = document.querySelector("#background");
@@ -18,8 +18,10 @@ const progressFill = document.querySelector("#progressFill");
 const speaker = document.querySelector("#speaker");
 const kindLabel = document.querySelector("#kindLabel");
 const sceneContext = document.querySelector("#sceneContext");
+const textPageLabel = document.querySelector("#textPageLabel");
 const beatIndex = document.querySelector("#beatIndex");
 const storyText = document.querySelector("#storyText");
+const nextBtnLabel = document.querySelector("#nextBtnLabel");
 const charLu = document.querySelector("#charLu");
 const charLin = document.querySelector("#charLin");
 const charQin = document.querySelector("#charQin");
@@ -47,11 +49,14 @@ const fontSizeValue = document.querySelector("#fontSizeValue");
 const autoScaleRange = document.querySelector("#autoScaleRange");
 const autoScaleValue = document.querySelector("#autoScaleValue");
 const reduceMotionToggle = document.querySelector("#reduceMotionToggle");
+const paginateTextToggle = document.querySelector("#paginateTextToggle");
 
 const state = {
   data: null,
   chapterIndex: 0,
   beatIndex: 0,
+  textPages: [],
+  textPageIndex: 0,
   titleVisible: true,
   auto: false,
   autoTimer: null,
@@ -66,6 +71,7 @@ const state = {
     fontSize: 20,
     autoScale: 1,
     reduceMotion: false,
+    paginateText: true,
   },
 };
 
@@ -312,6 +318,142 @@ function sceneName(backgroundKey) {
   return sceneNames[backgroundKey] || "天命未明";
 }
 
+function currentTextPage() {
+  return state.textPages[state.textPageIndex] || currentBeat()?.text || "";
+}
+
+function naturalPageEnd(characters, start, fit) {
+  if (fit >= characters.length) return characters.length;
+  const minimum = start + Math.max(1, Math.floor((fit - start) * 0.58));
+  const strongBreak = /[。！？；…】]/;
+  const closingQuote = /[”’」』]/;
+  const weakBreak = /[，、：]/;
+
+  for (let index = fit - 1; index >= minimum; index -= 1) {
+    if (strongBreak.test(characters[index])) return index + 1;
+    if (
+      closingQuote.test(characters[index])
+      && index > start
+      && strongBreak.test(characters[index - 1])
+    ) {
+      return index + 1;
+    }
+  }
+  for (let index = fit - 1; index >= minimum; index -= 1) {
+    if (weakBreak.test(characters[index])) return index + 1;
+  }
+  return fit;
+}
+
+function paginateStoryText(text) {
+  const fullText = String(text || "");
+  storyText.classList.toggle("is-paged", state.settings.paginateText);
+  if (!state.settings.paginateText || !fullText) return [fullText];
+
+  const characters = Array.from(fullText);
+  const pages = [];
+  storyText.classList.add("is-measuring");
+
+  try {
+    if (storyText.clientWidth <= 0 || storyText.clientHeight <= 0) {
+      return [fullText];
+    }
+
+    let start = 0;
+    while (start < characters.length) {
+      let low = start + 1;
+      let high = characters.length;
+      let fit = start;
+
+      while (low <= high) {
+        const middle = Math.floor((low + high) / 2);
+        storyText.textContent = characters.slice(start, middle).join("");
+        const fits = (
+          storyText.scrollHeight <= storyText.clientHeight + 1
+          && storyText.scrollWidth <= storyText.clientWidth + 1
+        );
+        if (fits) {
+          fit = middle;
+          low = middle + 1;
+        } else {
+          high = middle - 1;
+        }
+      }
+
+      if (fit <= start) fit = start + 1;
+      const end = naturalPageEnd(characters, start, fit);
+      pages.push(characters.slice(start, end).join(""));
+      start = end;
+    }
+  } finally {
+    storyText.classList.remove("is-measuring");
+  }
+
+  return pages.length > 0 && pages.join("") === fullText ? pages : [fullText];
+}
+
+function currentPageStartOffset() {
+  return state.textPages
+    .slice(0, state.textPageIndex)
+    .reduce((total, page) => total + Array.from(page).length, 0);
+}
+
+function pageIndexForOffset(pages, offset) {
+  let consumed = 0;
+  for (let index = 0; index < pages.length; index += 1) {
+    const pageLength = Array.from(pages[index]).length;
+    if (offset < consumed + pageLength) return index;
+    consumed += pageLength;
+  }
+  return Math.max(0, pages.length - 1);
+}
+
+async function waitForStoryLayout() {
+  if (document.fonts?.ready) {
+    await document.fonts.ready.catch(() => {});
+  }
+  await new Promise((resolve) => {
+    window.requestAnimationFrame(() => window.requestAnimationFrame(resolve));
+  });
+}
+
+function renderTextPage({ persist = true, schedule = true } = {}) {
+  const chapter = currentChapter();
+  if (!chapter) return;
+
+  const pageCount = Math.max(1, state.textPages.length);
+  state.textPageIndex = Math.max(0, Math.min(state.textPageIndex, pageCount - 1));
+  storyText.textContent = currentTextPage();
+  storyText.scrollTop = 0;
+  textPageLabel.textContent = pageCount > 1
+    ? `${state.textPageIndex + 1}/${pageCount}`
+    : "";
+  nextBtnLabel.textContent = state.textPageIndex < pageCount - 1 ? "下一页" : "下一句";
+  app.dataset.textPage = String(state.textPageIndex + 1);
+  app.dataset.textPages = String(pageCount);
+
+  const chapterProgress = (
+    state.beatIndex + (state.textPageIndex + 1) / pageCount
+  ) / Math.max(1, chapter.beatCount);
+  progressFill.style.width = `${Math.min(100, chapterProgress * 100)}%`;
+  progressLabel.textContent = (
+    `${chapter.index}章 · ${state.beatIndex + 1} / ${chapter.beatCount}`
+    + (pageCount > 1 ? ` · ${state.textPageIndex + 1} / ${pageCount}页` : "")
+  );
+
+  if (persist) save(false);
+  if (schedule && state.auto) scheduleAuto();
+}
+
+function repaginateCurrentBeat() {
+  const beat = currentBeat();
+  if (!beat) return;
+  const offset = currentPageStartOffset();
+  state.textPages = paginateStoryText(beat.text);
+  state.textPageIndex = pageIndexForOffset(state.textPages, offset);
+  renderTextPage();
+}
+
 function setControlsDisabled(disabled) {
   for (const selector of ["#startBtn", "#continueBtn", "#nextBtn", "#prevBtn", "#autoBtn", "#chapterBtn", "#logBtn", "#settingsBtn", "#saveBtn", "#moreBtn"]) {
     const button = q(selector);
@@ -349,14 +491,22 @@ async function loadChapter(index) {
   }
 }
 
-async function goToChapter(index, beatIndex = 0) {
+async function goToChapter(index, beatIndex = 0, textPageIndex = 0, textPageOffset = null) {
   const chapter = await loadChapter(index);
-  state.chapterIndex = Math.max(0, Math.min(index, state.data.chapters.length - 1));
-  state.chapter = chapter;
-  state.beatIndex = Math.max(0, Math.min(beatIndex, chapter.beats.length - 1));
-  showTitle(false);
-  renderBeat();
-  preloadAround(state.chapterIndex);
+  state.loadingChapter = true;
+  setControlsDisabled(true);
+  try {
+    state.chapterIndex = Math.max(0, Math.min(index, state.data.chapters.length - 1));
+    state.chapter = chapter;
+    state.beatIndex = Math.max(0, Math.min(beatIndex, chapter.beats.length - 1));
+    showTitle(false);
+    await waitForStoryLayout();
+    renderBeat(textPageIndex, textPageOffset);
+    preloadAround(state.chapterIndex);
+  } finally {
+    state.loadingChapter = false;
+    setControlsDisabled(false);
+  }
 }
 
 function preloadAround(index) {
@@ -373,10 +523,11 @@ function preloadAround(index) {
   }
 }
 
-function renderBeat() {
+function renderBeat(requestedTextPage = 0, requestedTextOffset = null) {
   const chapter = currentChapter();
   const beat = currentBeat();
   if (!chapter || !beat) return;
+  window.clearTimeout(state.autoTimer);
 
   setBackground(beat.background);
   setSystemOverlay(beat.overlay);
@@ -384,29 +535,39 @@ function renderBeat() {
   app.dataset.beatKind = beat.kind;
   app.dataset.background = beat.background || "key_art";
   chapterLabel.textContent = chapter.title;
-  progressFill.style.width = String(chapter.beatCount > 1 ? (state.beatIndex / (chapter.beatCount - 1)) * 100 : 100) + "%";
   beatIndex.textContent = String(state.beatIndex + 1).padStart(3, "0");
-  progressLabel.textContent = `${chapter.index}章 · ${state.beatIndex + 1} / ${chapter.beatCount}`;
   speaker.textContent = beat.speaker || (beat.kind === "dialogue" ? "？？？" : "旁白");
   sceneContext.textContent = sceneName(beat.background);
   kindLabel.textContent = beat.overlay ? "系统显影" : kindName(beat.kind);
-  storyText.textContent = beat.text;
-  storyText.scrollTop = 0;
   storyText.classList.toggle("system", beat.kind === "system");
+  state.textPages = paginateStoryText(beat.text);
+  state.textPageIndex = Number.isInteger(requestedTextOffset)
+    ? pageIndexForOffset(state.textPages, requestedTextOffset)
+    : Math.max(
+      0,
+      Math.min(Number(requestedTextPage) || 0, state.textPages.length - 1),
+    );
+  renderTextPage({ persist: false, schedule: false });
   markActiveChapter();
   save(false);
-  renderLog();
+  if (logPanel.classList.contains("is-open")) renderLog();
   if (state.auto) scheduleAuto();
 }
 
 async function nextBeat() {
   if (state.loadingChapter || !state.chapter) return;
+  window.clearTimeout(state.autoTimer);
+  if (state.textPageIndex < state.textPages.length - 1) {
+    state.textPageIndex += 1;
+    renderTextPage();
+    return;
+  }
   const chapter = currentChapter();
   if (state.beatIndex < chapter.beats.length - 1) {
     state.beatIndex += 1;
-    renderBeat();
+    renderBeat(0);
   } else if (state.chapterIndex < state.data.chapters.length - 1) {
-    await goToChapter(state.chapterIndex + 1, 0);
+    await goToChapter(state.chapterIndex + 1, 0, 0);
   } else if (state.auto) {
     state.auto = false;
     q("#autoBtn").classList.remove("is-active");
@@ -417,13 +578,19 @@ async function nextBeat() {
 
 async function prevBeat() {
   if (state.loadingChapter || !state.chapter) return;
+  window.clearTimeout(state.autoTimer);
+  if (state.textPageIndex > 0) {
+    state.textPageIndex -= 1;
+    renderTextPage();
+    return;
+  }
   if (state.beatIndex > 0) {
     state.beatIndex -= 1;
-    renderBeat();
+    renderBeat(Number.MAX_SAFE_INTEGER);
   } else if (state.chapterIndex > 0) {
     const previousIndex = state.chapterIndex - 1;
     const previous = await loadChapter(previousIndex);
-    await goToChapter(previousIndex, previous.beats.length - 1);
+    await goToChapter(previousIndex, previous.beats.length - 1, Number.MAX_SAFE_INTEGER);
   }
 }
 
@@ -443,9 +610,11 @@ function saveSnapshot() {
   const chapter = currentChapter();
   const beat = currentBeat();
   return {
-    version: 4,
+    version: 5,
     chapterIndex: state.chapterIndex,
     beatIndex: state.beatIndex,
+    textPageIndex: state.textPageIndex,
+    textPageOffset: currentPageStartOffset(),
     chapterTitle: chapter?.title || chapterSummary()?.title || "",
     excerpt: beat?.text || "",
     settings: { ...state.settings },
@@ -463,6 +632,7 @@ function save(forceToast = true) {
 function loadSave() {
   try {
     const raw = localStorage.getItem(SAVE_KEY)
+      || localStorage.getItem("wanxiang-galgame-save-v4")
       || localStorage.getItem("wanxiang-galgame-save-v3")
       || localStorage.getItem("wanxiang-galgame-save-v2")
       || localStorage.getItem("wanxiang-galgame-save-v1");
@@ -519,7 +689,12 @@ async function loadFromSlot(index) {
   const slot = loadSaveSlots()[index];
   if (!slot) return;
   restoreSavedSettings(slot);
-  await goToChapter(slot.chapterIndex, slot.beatIndex);
+  await goToChapter(
+    slot.chapterIndex,
+    slot.beatIndex,
+    slot.textPageIndex || 0,
+    Number.isInteger(slot.textPageOffset) ? slot.textPageOffset : null,
+  );
   savePanel.classList.remove("is-open");
   showToast(`已读取存档 ${index + 1}`);
 }
@@ -569,6 +744,7 @@ function applySettings(nextSettings = {}) {
     fontSize: Math.max(16, Math.min(28, Number(nextSettings.fontSize ?? state.settings.fontSize))),
     autoScale: Math.max(0.7, Math.min(1.5, Number(nextSettings.autoScale ?? state.settings.autoScale))),
     reduceMotion: Boolean(nextSettings.reduceMotion ?? state.settings.reduceMotion),
+    paginateText: Boolean(nextSettings.paginateText ?? state.settings.paginateText),
   };
   document.documentElement.style.setProperty("--story-size", `${state.settings.fontSize}px`);
   document.documentElement.dataset.reduceMotion = state.settings.reduceMotion ? "true" : "false";
@@ -577,6 +753,7 @@ function applySettings(nextSettings = {}) {
   autoScaleRange.value = String(state.settings.autoScale);
   autoScaleValue.textContent = state.settings.autoScale < 0.9 ? "快" : state.settings.autoScale > 1.1 ? "慢" : "标准";
   reduceMotionToggle.checked = state.settings.reduceMotion;
+  paginateTextToggle.checked = state.settings.paginateText;
   if (state.currentBackground) setAtmosphere(app.dataset.background || "key_art");
 }
 
@@ -585,7 +762,7 @@ function restoreSavedSettings(saved) {
 }
 
 function autoDelayMs() {
-  const textLength = currentBeat()?.text?.length || 0;
+  const textLength = currentTextPage().length;
   const readingTime = 1500 + Math.min(9000, textLength * 75);
   return Math.round(readingTime * state.settings.autoScale);
 }
@@ -603,9 +780,14 @@ async function continueFromSave() {
   restoreSavedSettings(saved);
   if (saved) {
     const index = Math.min(saved.chapterIndex, state.data.chapters.length - 1);
-    await goToChapter(index, saved.beatIndex);
+    await goToChapter(
+      index,
+      saved.beatIndex,
+      saved.textPageIndex || 0,
+      Number.isInteger(saved.textPageOffset) ? saved.textPageOffset : null,
+    );
   } else {
-    await goToChapter(0, 0);
+    await goToChapter(0, 0, 0);
   }
 }
 
@@ -652,7 +834,10 @@ function renderLog() {
   }
   const start = Math.max(0, state.beatIndex - 79);
   const beats = chapter.beats.slice(start, state.beatIndex + 1);
-  logStats.textContent = `第 ${chapter.index} 章 · 最近 ${beats.length} 段 · 点击可回到对应位置`;
+  const pageStatus = state.textPages.length > 1
+    ? ` · 当前段 ${state.textPageIndex + 1}/${state.textPages.length}页`
+    : "";
+  logStats.textContent = `第 ${chapter.index} 章 · 最近 ${beats.length} 段${pageStatus} · 点击可回到对应位置`;
   textLog.innerHTML = "";
 
   beats.forEach((beat, offset) => {
@@ -781,7 +966,11 @@ function wireControls() {
   chapterSearch.addEventListener("input", renderChapterList);
   fontSizeRange.addEventListener("input", () => {
     applySettings({ fontSize: Number(fontSizeRange.value) });
-    save(false);
+    if (state.chapter) {
+      repaginateCurrentBeat();
+    } else {
+      save(false);
+    }
   });
   autoScaleRange.addEventListener("input", () => {
     applySettings({ autoScale: Number(autoScaleRange.value) });
@@ -791,6 +980,14 @@ function wireControls() {
   reduceMotionToggle.addEventListener("change", () => {
     applySettings({ reduceMotion: reduceMotionToggle.checked });
     save(false);
+  });
+  paginateTextToggle.addEventListener("change", () => {
+    applySettings({ paginateText: paginateTextToggle.checked });
+    if (state.chapter) {
+      repaginateCurrentBeat();
+    } else {
+      save(false);
+    }
   });
   q("#fullBtn").addEventListener("click", () => {
     closeMobileActions();
@@ -846,6 +1043,14 @@ function wireControls() {
       closePanels();
       closeMobileActions();
     }
+  });
+
+  let resizeTimer = null;
+  window.addEventListener("resize", () => {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(() => {
+      if (state.chapter) repaginateCurrentBeat();
+    }, 140);
   });
 }
 

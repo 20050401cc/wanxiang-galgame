@@ -458,6 +458,18 @@ h1 {
   font-size: 13px;
 }
 
+.text-page-label {
+  min-width: 32px;
+  color: rgba(247, 240, 229, 0.42);
+  font: 10px/1 Consolas, sans-serif;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.text-page-label:empty {
+  display: none;
+}
+
 .story-text {
   height: 78px;
   margin: 12px 0 12px;
@@ -472,6 +484,20 @@ h1 {
 .story-text.system {
   color: #d9edf4;
   font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+.story-text.is-paged {
+  overflow: hidden;
+  scrollbar-width: none;
+}
+
+.story-text.is-paged::-webkit-scrollbar {
+  display: none;
+}
+
+.story-text.is-measuring {
+  visibility: hidden;
+  animation: none !important;
 }
 
 .controls {

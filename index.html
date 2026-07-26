@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>万象清算 Galgame</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=20260727-scene-continuity" />
+    <link rel="stylesheet" href="styles.css?v=20260727-pagination" />
   </head>
   <body>
     <div id="app" class="app is-loading">
@@ -36,7 +36,7 @@
               <button id="startBtn" class="primary-btn" type="button">进入第一章 <span>→</span></button>
               <button id="continueBtn" class="ghost-btn" type="button">读取存档</button>
             </div>
-            <p class="title-hint">← → 翻页 · Space 下一句 · L 回看 · C 目录 · S 设置 · V 存档</p>
+            <p class="title-hint">← → 翻页 · Space 翻页 · L 回看 · C 目录 · S 设置 · V 存档</p>
           </div>
           <div class="title-corner-label" aria-hidden="true">FATE / 0001—0430</div>
         </section>
@@ -77,6 +77,7 @@
             <span id="speaker" class="speaker">旁白</span>
             <span class="dialogue-context">
               <span id="sceneContext" class="scene-context">天命未明</span>
+              <span id="textPageLabel" class="text-page-label" aria-hidden="true"></span>
               <span id="kindLabel" class="kind-label">原文</span>
             </span>
           </div>
@@ -87,7 +88,7 @@
           <div class="controls">
             <button id="prevBtn" type="button" title="上一句">‹</button>
             <button id="autoBtn" type="button" title="自动播放">自动</button>
-            <button id="nextBtn" class="next-btn" type="button" title="下一句">下一句 <span>›</span></button>
+            <button id="nextBtn" class="next-btn" type="button" title="下一页或下一句"><span id="nextBtnLabel">下一句</span> <span>›</span></button>
           </div>
           <div class="dialogue-mark" aria-hidden="true">◇</div>
         </section>
@@ -151,11 +152,15 @@
             <input id="reduceMotionToggle" type="checkbox" />
             <span>减弱转场与粒子动效</span>
           </label>
-          <p class="settings-note">自动播放会根据段落长度计算停留时间，长段落不会被固定 3.2 秒强行切走。</p>
+          <label class="setting-check" for="paginateTextToggle">
+            <input id="paginateTextToggle" type="checkbox" checked />
+            <span>长段落按自然标点分页</span>
+          </label>
+          <p class="settings-note">分页模式会让“下一句”先翻完当前段落；自动播放按当前页长度计时。关闭后恢复为段落内滚动。</p>
         </div>
       </aside>
     </div>
 
-    <script src="app.js?v=20260727-scene-continuity"></script>
+    <script src="app.js?v=20260727-pagination"></script>
   </body>
 </html>
