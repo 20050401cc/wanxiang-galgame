@@ -9,7 +9,8 @@
       "text": "干涸河道向赤月秘境深处延伸，像一条被岁月剜空的骨缝。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "陆沉渊沿着河底行走，脚下碎石泛着暗红色光，偶尔有细微灵纹从裂隙里一闪而过，像某种沉睡多年的脉搏。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -27,7 +29,8 @@
       "text": "秦氏令牌贴在掌心，温度越来越高。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -35,7 +38,8 @@
       "text": "地图残页上的墨线也在发烫，原本模糊的河道尽头，竟慢慢浮现出一枚棺形标记。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -43,7 +47,8 @@
       "text": "陆沉渊停步。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -53,7 +58,8 @@
       "text": "前方三十丈处，河床塌陷，露出一截古老石阶。石阶向下，尽头被赤雾遮住，隐隐有沉闷锁链声传来。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -61,7 +67,8 @@
       "text": "“秦无极的暗线，果然不是为了寻常机缘。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -69,7 +76,8 @@
       "text": "他指腹摩挲秦氏令牌边缘，眸色微沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -77,7 +85,8 @@
       "text": "前世他也进过赤月秘境，却止步于外围。那一世的他，只听说秦无极在秘境中得了某种大造化，自此凝脉圆满，踏入更高层次，回宗后一路横压同辈。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -85,7 +94,8 @@
       "text": "可那时没人知道，这造化究竟来自哪里。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -93,7 +103,8 @@
       "text": "如今这条干涸河道、秦氏令牌、地图残页，以及赤月核心区的异常，终于拼成了一角真相。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -101,7 +112,8 @@
       "text": "“叮。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -109,7 +121,8 @@
       "text": "万象借势系统的声音忽然响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -117,7 +130,8 @@
       "text": "【检测到隐藏势场：赤月古葬。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -125,7 +139,8 @@
       "text": "【势场来源：残败传承、禁区封印、前世因果碎片。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -133,7 +148,8 @@
       "text": "【当前可借势对象：秦氏血令、玄烬残剑、宿主残缺记忆。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -141,7 +157,8 @@
       "text": "【提示：此地存在强因果锚点，若强行开启，可能引动赤月禁区禁制。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -149,7 +166,8 @@
       "text": "陆沉渊眉梢微挑。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -159,7 +177,8 @@
       "text": "前世因果碎片？",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -167,7 +186,8 @@
       "text": "他低头看向腰间玄烬残剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -175,7 +195,8 @@
       "text": "残剑安静地挂着，剑身裂纹中却有一缕黑金色光芒缓缓亮起，像是被地下某种东西唤醒。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -183,7 +204,8 @@
       "text": "陆沉渊没有立刻下去，而是抬手布下三道遮息符，又以秦氏令牌贴住地图残页。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -193,7 +215,8 @@
       "text": "令牌震颤。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -201,7 +224,8 @@
       "text": "残页上的棺形标记忽然裂开一道细线，一枚古字从纸面浮起。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -209,7 +233,8 @@
       "text": "烬。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -217,7 +242,8 @@
       "text": "陆沉渊瞳孔微缩。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -227,7 +253,8 @@
       "text": "玄烬残剑的烬。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -235,7 +262,8 @@
       "text": "下一瞬，石阶深处传来一声低沉轰鸣。赤雾倒卷，露出一座地下墓室入口。墓门半开，其上刻着密密麻麻的秦氏古纹，但在秦纹之下，还有更古老、更冷硬的剑痕。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -243,7 +271,8 @@
       "text": "那些剑痕与玄烬残剑上的裂纹，竟一一对应。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -251,7 +280,8 @@
       "text": "陆沉渊迈步而下。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -261,7 +291,8 @@
       "text": "石阶很长。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -270,6 +301,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -278,6 +310,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -286,6 +319,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -294,6 +328,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -301,7 +336,8 @@
       "text": "第三幅，是一名看不清面容的男子立在禁区边缘，身后尸山血海，面前是九条锁链缠绕的棺椁。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -309,7 +345,8 @@
       "text": "第四幅被人为抹去，只剩一个模糊背影。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -317,7 +354,8 @@
       "text": "陆沉渊走到第四幅前，心口忽然一痛。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -327,7 +365,8 @@
       "text": "前世残缺记忆像被利刃撬开。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -336,6 +375,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -344,6 +384,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -354,6 +395,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -362,6 +404,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -370,6 +413,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -378,6 +422,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -386,6 +431,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -394,6 +440,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -404,6 +451,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -411,7 +459,8 @@
       "text": "墓室尽头，古棺横陈。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -419,7 +468,8 @@
       "text": "那是一口黑金古棺，棺盖上布满赤色锁链，锁链另一端没入地下，像牵着整座秘境的血脉。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -427,7 +477,8 @@
       "text": "棺前立着一块残碑。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -435,7 +486,8 @@
       "text": "碑文断裂，只剩几行可辨。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -443,7 +495,8 @@
       "text": "赤月坠世，禁区开门。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -451,7 +504,8 @@
       "text": "玄烬断锋，镇棺百年。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -459,7 +513,8 @@
       "text": "后来者持剑而入，得吾残法，亦承吾未尽之债。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -467,7 +522,8 @@
       "text": "陆沉渊看完最后一行，眼神没有半分波动。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -477,7 +533,8 @@
       "text": "机缘与债，从来不分家。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -485,7 +542,8 @@
       "text": "他抬手握住玄烬残剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -493,7 +551,8 @@
       "text": "残剑出鞘半寸。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -501,7 +560,8 @@
       "text": "黑金光芒瞬间照亮整座墓室。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -509,7 +569,8 @@
       "text": "棺椁上的赤色锁链猛地绷直，一道苍老声音从棺中传出。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -517,7 +578,8 @@
       "text": "“秦氏后人？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -525,7 +587,8 @@
       "text": "声音厚重，带着腐朽威压。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -533,7 +596,8 @@
       "text": "若是寻常开脉修士，只这一问便要神魂颤栗。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -541,7 +605,8 @@
       "text": "陆沉渊却将秦氏令牌抛起，任其悬在身前。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -551,7 +616,8 @@
       "text": "“令牌在我手中，不代表我是秦氏后人。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -559,7 +625,8 @@
       "text": "棺中沉默片刻。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -567,7 +634,8 @@
       "text": "“非秦氏血脉，何以持秦氏血令？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -575,7 +643,8 @@
       "text": "“抢来的。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -583,7 +652,8 @@
       "text": "陆沉渊答得干脆。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -593,7 +663,8 @@
       "text": "古棺内的气息明显滞了一瞬。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -601,7 +672,8 @@
       "text": "紧接着，墓室四周壁画亮起，数十道赤色虚影从墙中走出，皆披残甲，手持长戈，气息最低也有凝脉层次。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -609,7 +681,8 @@
       "text": "古棺声音冷了下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -617,7 +690,8 @@
       "text": "“擅入赤月古葬者，死。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -625,7 +699,8 @@
       "text": "陆沉渊扫了一眼四周，非但没有退，反而笑了。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -635,7 +710,8 @@
       "text": "“若真要杀我，刚才我踏入墓门时就已经死了。你问我是不是秦氏后人，是因为秦氏血令能开棺，却不能解棺。你需要的不是血脉，而是玄烬残剑。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -643,7 +719,8 @@
       "text": "玄烬残剑彻底出鞘。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -651,7 +728,8 @@
       "text": "剑身残缺，却有一股炽烈到极致的寂灭之意席卷而出。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -659,7 +737,8 @@
       "text": "古棺上，所有赤色锁链同时震颤。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -667,7 +746,8 @@
       "text": "系统提示接连响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -675,7 +755,8 @@
       "text": "【触发特殊借势：以剑压棺。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -683,7 +764,8 @@
       "text": "【消耗显圣值：300。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -691,7 +773,8 @@
       "text": "【消耗因果点：2。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -699,7 +782,8 @@
       "text": "【当前可制造显圣场景：残剑认主、古棺让路、赤月回响。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -707,7 +791,8 @@
       "text": "【请选择借势方向。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -715,7 +800,8 @@
       "text": "陆沉渊眸光微动。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -725,7 +811,8 @@
       "text": "“借赤月回响。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -733,7 +820,8 @@
       "text": "下一息，墓室上方传来轰然巨响。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -741,7 +829,8 @@
       "text": "像有一轮赤月在地底睁眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -749,7 +838,8 @@
       "text": "无数赤色光线穿透岩层，照在玄烬残剑上。残剑剑身的裂纹被点亮，黑金剑气向四面八方扩散，竟将那些披甲虚影全部压得单膝跪地。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -757,7 +847,8 @@
       "text": "古棺里的声音终于变了。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -765,7 +856,8 @@
       "text": "“玄烬……竟还认得路。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -773,7 +865,8 @@
       "text": "陆沉渊持剑上前。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -783,7 +876,8 @@
       "text": "“棺中前辈，别把话说得太玄。你留传承，是为了等一个能进禁区的人。秦氏这些年只敢拿令牌摸到门口，不敢真正揭棺，因为他们缺剑。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -791,7 +885,8 @@
       "text": "古棺锁链一寸寸松动。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -799,7 +894,8 @@
       "text": "“你知道禁区？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -807,7 +903,8 @@
       "text": "“知道一点。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -815,7 +912,8 @@
       "text": "陆沉渊没有说多。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -825,7 +923,8 @@
       "text": "前世残缺记忆只给了他几个碎片：秦无极、黑金剑尖、赤月禁区、古棺传承。拼到这里，已经足够。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -833,7 +932,8 @@
       "text": "古棺内传来一声低笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -841,7 +941,8 @@
       "text": "“知道一点还敢来？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -849,7 +950,8 @@
       "text": "“正因为只知道一点，所以要先把剩下的拿到手。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -857,7 +959,8 @@
       "text": "陆沉渊抬掌按在棺盖上。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -867,7 +970,8 @@
       "text": "刹那间，墓室所有光芒凝成一线，刺入他眉心。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -875,7 +979,8 @@
       "text": "他看见赤月禁区深处，有一座倒悬宫殿。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -883,7 +988,8 @@
       "text": "宫殿门前，九口棺椁排成一线。每口棺上都压着一截断剑，唯有最中央那口棺空着剑槽。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -891,7 +997,8 @@
       "text": "玄烬残剑本该镇在那里。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -899,7 +1006,8 @@
       "text": "后来有人将剑拔走，剑身断裂，剑尖失落，被秦氏暗中所得。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -907,7 +1015,8 @@
       "text": "再后来，秦无极借秦氏暗线入秘境，拿走剑尖与古棺残法，踏着无数同辈尸骨走出赤月核心区。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -915,7 +1024,8 @@
       "text": "而前世的陆沉渊，正是被卷入那场清场的人之一。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -925,7 +1035,8 @@
       "text": "记忆到此骤断。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -933,7 +1044,8 @@
       "text": "随之而来的，是一篇残法。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -941,7 +1053,8 @@
       "text": "《玄烬葬月式》。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -949,7 +1062,8 @@
       "text": "不是完整剑诀，而是一式杀法。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -957,7 +1071,8 @@
       "text": "以残剑为引，以自身脉络承载寂灭剑意，一剑出，葬敌生机，断其灵机，斩其势场。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -965,7 +1080,8 @@
       "text": "这不是普通术法。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -973,7 +1089,8 @@
       "text": "这是专斩机缘、气运、布置与后手的一剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -981,7 +1098,8 @@
       "text": "陆沉渊眼底浮起锋芒。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -991,7 +1109,8 @@
       "text": "“难怪秦无极前世能一路横推。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -999,7 +1118,8 @@
       "text": "古棺内，一枚黑金符印缓缓飞出，落入陆沉渊掌心。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1009,7 +1129,8 @@
       "text": "“吾名已朽，不必问。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1017,7 +1138,8 @@
       "text": "“持玄烬者，入禁区，补剑槽，断赤月祸根。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1025,7 +1147,8 @@
       "text": "“若做不到，传承会反噬，你也会成为下一枚棺钉。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1033,7 +1156,8 @@
       "text": "陆沉渊握住符印，气息瞬间下沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1043,7 +1167,8 @@
       "text": "体内凝脉初成的脉力被黑金符印强行压缩，十二条主脉同时震动，隐隐有继续蜕变的迹象。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1051,7 +1176,8 @@
       "text": "但他没有急着突破。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1059,7 +1185,8 @@
       "text": "秘境之中，仓促破境并非好事。何况禁区在前，秦无极暗线未明，外面还有同门与外宗修士虎视眈眈。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1067,7 +1194,8 @@
       "text": "他要的不是一时境界上涨，而是能决定局面的筹码。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1075,7 +1203,8 @@
       "text": "“系统，结算。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1083,7 +1212,8 @@
       "text": "【借势成功。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1091,7 +1221,8 @@
       "text": "【获得震惊值：2100。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1099,7 +1230,8 @@
       "text": "【获得显圣值：900。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1107,7 +1239,8 @@
       "text": "【获得因果点：3。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1115,7 +1248,8 @@
       "text": "【获得特殊标记：古棺传承。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1123,7 +1257,8 @@
       "text": "【玄烬残剑契合度提升。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1131,7 +1266,8 @@
       "text": "【提示：宿主已被赤月禁区锁定。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1139,7 +1275,8 @@
       "text": "陆沉渊看着最后一行，神情平静。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1149,7 +1286,8 @@
       "text": "被禁区锁定，不全是坏事。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1157,7 +1295,8 @@
       "text": "有时候，被更大的危险盯上，反而能让小一些的杀局变得可笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1165,7 +1304,8 @@
       "text": "就在这时，秦氏令牌忽然裂开一道缝。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1173,7 +1313,8 @@
       "text": "里面竟藏着一枚微小传讯玉片。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1181,7 +1322,8 @@
       "text": "玉片亮起，传出模糊声音。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1189,7 +1331,8 @@
       "text": "“河道尽头有反应，令牌被激活了。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1197,7 +1340,8 @@
       "text": "“少主吩咐过，若有人先开古葬，不必夺令，直接把人赶进禁区。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1207,7 +1351,8 @@
       "text": "“外宗那边已经到了，宗内也有人配合。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1215,7 +1360,8 @@
       "text": "陆沉渊眯起眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1225,7 +1371,8 @@
       "text": "果然。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1233,7 +1380,8 @@
       "text": "秦无极从来没有只准备一条路。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1241,7 +1389,8 @@
       "text": "墓室上方，细碎脚步声传来。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1249,7 +1398,8 @@
       "text": "有人已经沿干涸河道追下来了。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1257,7 +1407,8 @@
       "text": "古棺内声音低沉：“传承已取，追兵将至。你若现在逃，尚有一线生路。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1265,7 +1416,8 @@
       "text": "陆沉渊将黑金符印按入玄烬残剑剑柄。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1275,7 +1427,8 @@
       "text": "残剑轻鸣。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1283,7 +1436,8 @@
       "text": "“逃？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1291,7 +1445,8 @@
       "text": "他抬头看向墓门方向，唇角微扬。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1299,7 +1454,8 @@
       "text": "“他们费尽心思把我往禁区赶，我若不去，岂不是辜负他们？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1307,7 +1463,8 @@
       "text": "他收起地图残页，转身走向另一侧暗门。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1315,7 +1472,8 @@
       "text": "那暗门之后，正是通往赤月核心区的地下裂道。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1323,7 +1481,8 @@
       "text": "身后古棺沉寂片刻，忽然传出一声意味深长的叹息。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1331,7 +1490,8 @@
       "text": "“好一个后来者。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1339,7 +1499,8 @@
       "text": "“愿你入禁区后，还能笑得出来。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1347,7 +1508,8 @@
       "text": "陆沉渊没有回头。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1357,7 +1519,8 @@
       "text": "“前辈放心。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1365,7 +1528,8 @@
       "text": "“该笑不出来的，不会是我。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1373,7 +1537,8 @@
       "text": "暗门开启，赤色月光如潮水倒灌。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1382,6 +1547,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1392,6 +1558,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1400,6 +1567,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1408,6 +1576,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1416,6 +1585,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1425,7 +1595,8 @@
       "text": "“快传讯！那小子抢先拿了传承！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1433,7 +1604,8 @@
       "text": "消息如火，沿着早已布好的暗线迅速扩散。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1441,7 +1613,8 @@
       "text": "而裂道深处，陆沉渊独行向前。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1451,7 +1624,8 @@
       "text": "玄烬残剑在他手中低鸣，前世残缺记忆在脑海里一点点清晰。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1459,7 +1633,8 @@
       "text": "赤月禁区，围猎之地。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1467,7 +1642,8 @@
       "text": "秦无极要在那里收网。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1475,7 +1651,8 @@
       "text": "可他不知道，自己布下的网，从古棺开启这一刻起，已经换了主人。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     }
   ]

@@ -7,7 +7,12 @@ import struct
 import sys
 from pathlib import Path
 
-from build_script import build, normalize_text
+from build_script import (
+    background_run_stats,
+    build,
+    normalize_text,
+    system_overlay_stats,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -28,6 +33,67 @@ SPEAKER_REGRESSIONS = {
     "ch0001_b0093": "陆沉渊",
     "ch0001_b0094": "小竹",
     "ch0001_b0162": "小竹",
+}
+
+BACKGROUND_REGRESSIONS = {
+    "ch0001_b0001": "sacrifice_hall",
+    "ch0001_b0009": "sacrifice_hall",
+    "ch0001_b0012": "sacrifice_hall",
+    "ch0001_b0042": "sacrifice_hall",
+    "ch0001_b0044": "sacrifice_hall",
+    "ch0001_b0052": "rebirth_room",
+    "ch0001_b0055": "rebirth_room",
+    "ch0001_b0059": "rebirth_room",
+    "ch0001_b0064": "rebirth_room",
+    "ch0001_b0087": "rebirth_room",
+    "ch0001_b0101": "rebirth_room",
+    "ch0001_b0154": "rebirth_room",
+    "ch0001_b0171": "qinglan_city_night",
+    "ch0002_b0001": "clan_stage",
+    "ch0002_b0030": "clan_stage",
+    "ch0002_b0106": "clan_stage",
+    "ch0002_b0239": "clan_stage",
+    "ch0015_b0001": "ancient_battlefield",
+    "ch0015_b0002": "ancient_battlefield",
+    "ch0020_b0001": "qinglan_zong_gate",
+    "ch0020_b0002": "qinglan_zong_gate",
+    "ch0021_b0001": "qinglan_zong_gate",
+    "ch0021_b0002": "qinglan_zong_gate",
+    "ch0050_b0001": "qinglan_zong_gate",
+    "ch0090_b0001": "royal_court",
+    "ch0130_b0001": "sacred_judgement_hall",
+}
+
+OVERLAY_REGRESSIONS = {
+    "ch0001_b0001": "",
+    "ch0001_b0042": "system_interface",
+    "ch0001_b0044": "reverse_causality_space",
+    "ch0001_b0049": "",
+    "ch0001_b0052": "",
+    "ch0001_b0100": "system_interface",
+    "ch0001_b0112": "system_interface",
+    "ch0001_b0113": "system_interface",
+    "ch0001_b0116": "system_interface",
+    "ch0001_b0117": "",
+    "ch0001_b0120": "",
+    "ch0001_b0123": "system_mission_panel",
+    "ch0001_b0128": "system_mission_panel",
+    "ch0001_b0129": "",
+    "ch0001_b0130": "shock_value_surge",
+    "ch0001_b0133": "shock_value_surge",
+    "ch0001_b0134": "",
+    "ch0001_b0151": "system_mission_panel",
+    "ch0001_b0153": "system_mission_panel",
+    "ch0001_b0154": "",
+}
+
+SYSTEM_OVERLAYS = {
+    "system_mission_panel",
+    "causality_debt_ledger",
+    "shock_value_surge",
+    "reverse_causality_space",
+    "system_interface",
+    "system_void",
 }
 
 
@@ -118,6 +184,9 @@ def main() -> None:
     dialogue_count = 0
     attributed_dialogue_count = 0
     observed_regressions: dict[str, str] = {}
+    observed_backgrounds: dict[str, str] = {}
+    observed_overlays: dict[str, str] = {}
+    loaded_chapters: list[dict] = []
     for chapter_index, summary in enumerate(data["chapters"]):
         chapter_path = ROOT / summary["path"]
         if not chapter_path.exists():
@@ -138,17 +207,30 @@ def main() -> None:
             fail(f"rebuilt beat count mismatch in {chapter['title']}")
         if full_script["chapters"][chapter_index] != chapter:
             fail(f"full script and chapter file differ at {chapter['title']}")
+        loaded_chapters.append(chapter)
         for beat_index, beat in enumerate(chapter["beats"]):
             if rebuilt_chapter and beat != rebuilt_chapter["beats"][beat_index]:
                 fail(f"beat metadata mismatch at chapter {chapter_index + 1}, beat {beat_index + 1}")
             if not isinstance(beat.get("speaker"), str):
                 fail(f"speaker must be a string at chapter {chapter_index + 1}, beat {beat_index + 1}")
+            if not isinstance(beat.get("background"), str):
+                fail(f"background must be a string at chapter {chapter_index + 1}, beat {beat_index + 1}")
+            if not isinstance(beat.get("overlay"), str):
+                fail(f"overlay must be a string at chapter {chapter_index + 1}, beat {beat_index + 1}")
+            if beat["background"] in SYSTEM_OVERLAYS:
+                fail(f"system visual leaked into physical background at {beat['id']}")
+            if beat["overlay"] and beat["overlay"] not in SYSTEM_OVERLAYS:
+                fail(f"unknown system overlay at {beat['id']}: {beat['overlay']}")
             if beat["kind"] == "dialogue":
                 dialogue_count += 1
                 if beat["speaker"]:
                     attributed_dialogue_count += 1
             if beat["id"] in SPEAKER_REGRESSIONS:
                 observed_regressions[beat["id"]] = beat["speaker"]
+            if beat["id"] in BACKGROUND_REGRESSIONS:
+                observed_backgrounds[beat["id"]] = beat["background"]
+            if beat["id"] in OVERLAY_REGRESSIONS:
+                observed_overlays[beat["id"]] = beat["overlay"]
             text_count += 1
 
     if text_count != data["meta"]["beatCount"]:
@@ -163,6 +245,41 @@ def main() -> None:
                 f"speaker regression at {beat_id}: "
                 f"expected {expected_speaker}, got {observed_regressions.get(beat_id, '<missing>')}"
             )
+    for beat_id, expected_background in BACKGROUND_REGRESSIONS.items():
+        if observed_backgrounds.get(beat_id) != expected_background:
+            fail(
+                f"background regression at {beat_id}: "
+                f"expected {expected_background}, got {observed_backgrounds.get(beat_id, '<missing>')}"
+            )
+    for beat_id, expected_overlay in OVERLAY_REGRESSIONS.items():
+        if observed_overlays.get(beat_id) != expected_overlay:
+            fail(
+                f"overlay regression at {beat_id}: "
+                f"expected {expected_overlay or '<none>'}, got {observed_overlays.get(beat_id, '<missing>') or '<none>'}"
+            )
+
+    background_metrics = background_run_stats(loaded_chapters)
+    overlay_metrics = system_overlay_stats(loaded_chapters)
+    expected_background_metrics = (
+        data["meta"].get("backgroundTransitionCount"),
+        data["meta"].get("backgroundRunCount"),
+        data["meta"].get("singleBeatBackgroundRunCount"),
+    )
+    expected_overlay_metrics = (
+        data["meta"].get("systemOverlayBeatCount"),
+        data["meta"].get("systemOverlayRunCount"),
+        data["meta"].get("singleBeatSystemOverlayRunCount"),
+    )
+    if background_metrics != expected_background_metrics:
+        fail(f"background metrics mismatch: expected {expected_background_metrics}, got {background_metrics}")
+    if overlay_metrics != expected_overlay_metrics:
+        fail(f"system overlay metrics mismatch: expected {expected_overlay_metrics}, got {overlay_metrics}")
+    if background_metrics[0] > 250:
+        fail(f"physical scene transitions are too noisy: {background_metrics[0]}")
+    if background_metrics[2] != 0:
+        fail(f"single-beat physical scene runs detected: {background_metrics[2]}")
+    if overlay_metrics[0] <= 0 or overlay_metrics[1] <= 0:
+        fail("system overlay cues are missing")
 
     checked_assets: list[str] = []
     for group, assets in data["assets"].items():
@@ -180,11 +297,17 @@ def main() -> None:
             checked_assets.append(f"{relative} {info['width']}x{info['height']} {info['format']}")
 
     if source_available:
-        print("OK: source hash, manifest, per-chapter files, exact text/metadata mapping, speaker regressions, and image assets verified")
+        print("OK: source hash, manifest, per-chapter files, exact text/metadata mapping, speaker/scene regressions, and image assets verified")
     else:
         print(f"WARN: source novel not found at {SOURCE_PATH}; packaged script and image assets verified")
     print(f"chapters={data['meta']['chapterCount']} beats={data['meta']['beatCount']} sha256={data['meta']['sourceSha256']}")
     print(f"dialogues={dialogue_count} attributed={attributed_dialogue_count} anonymous={dialogue_count - attributed_dialogue_count}")
+    print(
+        "scene_transitions="
+        f"{background_metrics[0]} scene_runs={background_metrics[1]} "
+        f"single_beat_scene_runs={background_metrics[2]} "
+        f"system_overlay_beats={overlay_metrics[0]} overlay_runs={overlay_metrics[1]}"
+    )
     for asset in checked_assets:
         print(f"asset={asset}")
 

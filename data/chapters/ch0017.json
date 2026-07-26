@@ -10,6 +10,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -18,6 +19,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -26,6 +28,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -34,6 +37,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -42,6 +46,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -52,6 +57,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -60,6 +66,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -69,7 +76,8 @@
       "text": "“陆家那个闹出退婚风波的少主？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -79,7 +87,8 @@
       "text": "“听说他报名资格都被人夺了，怎么又来了？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -87,7 +96,8 @@
       "text": "低语声像细针一样从四面八方刺来。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -95,7 +105,8 @@
       "text": "陆沉渊神色平静。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -105,7 +116,8 @@
       "text": "这些声音，前世他听得太多。嘲讽也好，怜悯也罢，本质都一样，都是弱者身边逃不掉的风。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -113,7 +125,8 @@
       "text": "可现在，他不再是任人揉捏的陆家弃子。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -121,7 +134,8 @@
       "text": "白玉牌楼下，一名灰袍执事负手而立，正在核验报名玉牌。他年约三十余岁，面容瘦削，眼角带着天然的倨傲。每一个少年递上玉牌，都要低头恭声称一句赵执事。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -129,7 +143,8 @@
       "text": "陆沉渊走近时，那执事的手忽然停住。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -139,7 +154,8 @@
       "text": "“陆沉渊？”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -149,7 +165,8 @@
       "text": "灰袍执事抬头，眼中闪过一丝讥诮，“你还真敢来。”",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -157,7 +174,8 @@
       "text": "人群瞬间安静了几分。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -165,7 +183,8 @@
       "text": "陆沉渊看着他，认出了此人。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -175,7 +194,8 @@
       "text": "赵岳。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -184,6 +204,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -192,6 +213,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -200,6 +222,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -208,6 +231,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -218,6 +242,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -226,6 +251,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -233,7 +259,8 @@
       "text": "他故意提高声音，“你一个被林家厌弃、被家族边缘化的废物，也配在青岚宗山门前跟我谈规矩？”",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -241,7 +268,8 @@
       "text": "周围顿时响起一阵哗然。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -249,7 +277,8 @@
       "text": "“原来真是他！”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -257,7 +286,8 @@
       "text": "“林清雪如今可是内门备选，听说已经被叶寒师兄看重。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -268,6 +298,7 @@
       "kind": "dialogue",
       "speaker": "执事",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -276,6 +307,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -286,6 +318,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -293,7 +326,8 @@
       "text": "他靠近半步，用只有附近几人能听清的声音道：“陆沉渊，做人要识相。林清雪师妹已经不是你这种人能攀扯的了，叶寒师兄也不喜欢有人拿过去那点破事出来碍眼。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -304,7 +338,8 @@
       "text": "陆沉渊眼眸微冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -315,6 +350,7 @@
       "kind": "dialogue",
       "speaker": "执事",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -323,6 +359,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -330,7 +367,8 @@
       "text": "另一人抱臂道：“他若真有骨气，当初就不会被退婚风波闹得满城皆知。”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -338,7 +376,8 @@
       "text": "有人幸灾乐祸，有人面露不忍，却无人出声。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -347,6 +386,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -355,6 +395,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -365,6 +406,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -373,6 +415,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -381,6 +424,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -388,7 +432,8 @@
       "text": "陆沉渊道：“当年你在陆家门前，拿着我父亲陆镇南给你的资源时，可不是这副嘴脸。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -398,7 +443,8 @@
       "text": "赵岳目光骤冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -406,7 +452,8 @@
       "text": "四周不少人神色微变。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -415,6 +462,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -423,6 +471,7 @@
       "kind": "dialogue",
       "speaker": "弟子",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -431,6 +480,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -440,7 +490,8 @@
       "text": "“所以你承认，当年受过陆家恩惠。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -448,7 +499,8 @@
       "text": "赵岳脸色阴沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -457,6 +509,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -467,6 +520,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -475,6 +529,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -483,6 +538,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -491,6 +547,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -501,6 +558,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -509,6 +567,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -517,6 +576,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -525,6 +585,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -533,6 +594,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -541,6 +603,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -549,6 +612,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -557,6 +621,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -565,6 +630,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -573,6 +639,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -580,7 +647,8 @@
       "text": "他看向陆沉渊，讥讽道：“你不是要规矩吗？青岚宗规矩，凡报名者可自证资质。你若能走完九十九阶，我亲自给你核验玉牌。若走不完，就滚下山去。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -590,7 +658,8 @@
       "text": "陆沉渊看向石阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -600,7 +669,8 @@
       "text": "云雾缭绕，阵纹在阶面若隐若现，像一条沉睡的巨蟒。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -608,7 +678,8 @@
       "text": "系统声音在脑海中响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -616,7 +687,8 @@
       "text": "【检测到山门压迫场景。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -624,7 +696,8 @@
       "text": "【当前围观人数：四百二十七。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -632,7 +705,8 @@
       "text": "【可触发借势目标：外门执事赵岳、内门天才叶寒、青岚宗山门威压阵。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -640,7 +714,8 @@
       "text": "【建议宿主正面破局。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -648,7 +723,8 @@
       "text": "陆沉渊心中无波。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -658,7 +734,8 @@
       "text": "他从来不怕别人把路堵死。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -666,7 +743,8 @@
       "text": "因为路堵得越死，踩碎时才越响。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -674,7 +752,8 @@
       "text": "“可以。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -682,7 +761,8 @@
       "text": "两个字落下，人群一静。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -690,7 +770,8 @@
       "text": "赵岳微微愣住，随即冷笑：“不知死活。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -698,7 +779,8 @@
       "text": "他抬手掐诀，石阶两侧阵纹骤然亮起。山风陡然一沉，空气像被无形巨掌压低。站在阶前的几个少年连连后退，脸色发白。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -706,7 +788,8 @@
       "text": "陆沉渊抬步。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -716,7 +799,8 @@
       "text": "第一阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -724,7 +808,8 @@
       "text": "嗡。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -732,7 +817,8 @@
       "text": "一股灵压落在肩头，像背上一块巨石。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -740,7 +826,8 @@
       "text": "第二阶，第三阶，第十阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -748,7 +835,8 @@
       "text": "陆沉渊步伐平稳。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -758,7 +846,8 @@
       "text": "周围议论声渐渐小了。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -766,7 +855,8 @@
       "text": "赵岳皱起眉头。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -774,7 +864,8 @@
       "text": "第二十阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -782,7 +873,8 @@
       "text": "陆沉渊衣袍被山风吹得猎猎作响，背脊却始终笔直。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -792,7 +884,8 @@
       "text": "第三十六阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -800,7 +893,8 @@
       "text": "这是普通报名者的合格线。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -808,7 +902,8 @@
       "text": "陆沉渊没有停。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -818,7 +913,8 @@
       "text": "人群中有人倒吸冷气。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -826,7 +922,8 @@
       "text": "“他竟然过了三十六阶？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -834,7 +931,8 @@
       "text": "“不是说他根基尽废吗？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -842,7 +940,8 @@
       "text": "赵岳脸色开始难看。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -850,7 +949,8 @@
       "text": "“阵压再加一成。”他低声对身旁杂役道。",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -858,7 +958,8 @@
       "text": "杂役迟疑道：“赵执事，这……”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -866,7 +967,8 @@
       "text": "赵岳眼神一狠：“加！”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -874,7 +976,8 @@
       "text": "阵纹骤亮。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -882,7 +985,8 @@
       "text": "第四十阶上，陆沉渊脚下青石微颤，灵压从四面八方涌来，仿佛要把他的骨骼一点点按碎。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -892,7 +996,8 @@
       "text": "他体内脉络轰鸣，玄骨灵髓残留的暖流在骨缝中缓缓流转。寒鸦岭、黑市废矿、夜杀追兵的每一次生死压迫，都在此刻化作他的底气。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -900,7 +1005,8 @@
       "text": "第五十阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -908,7 +1014,8 @@
       "text": "第六十阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -916,7 +1023,8 @@
       "text": "不少少年已从看笑话变成了沉默。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -924,7 +1032,8 @@
       "text": "一个被退婚风波缠身的陆家少主，一个据说失去报名资格的笑柄，竟然在全开威压阵下走到六十阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -934,7 +1043,8 @@
       "text": "这已经超过大多数世家天才。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -942,7 +1052,8 @@
       "text": "赵岳额角渗出冷汗。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -950,7 +1061,8 @@
       "text": "陆沉渊回头看了他一眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -960,7 +1072,8 @@
       "text": "那一眼很淡，却像是在问：就这？",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -968,7 +1081,8 @@
       "text": "赵岳胸口一堵，怒声道：“继续加！加到三成！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -976,7 +1090,8 @@
       "text": "“赵执事！”杂役脸色发白，“三成会出事的！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -984,7 +1099,8 @@
       "text": "“出了事我担着！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -992,7 +1108,8 @@
       "text": "阵纹第三次暴涨。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1000,7 +1117,8 @@
       "text": "轰！",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1008,7 +1126,8 @@
       "text": "整条山阶仿佛化作一座倒悬的山岳，压在陆沉渊身上。云雾被震散，石阶边古松簌簌摇晃。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1018,7 +1137,8 @@
       "text": "陆沉渊膝盖微微一沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1028,7 +1148,8 @@
       "text": "人群中有人惊呼：“他撑不住了！”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1036,7 +1157,8 @@
       "text": "赵岳眼中露出快意。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1044,7 +1166,8 @@
       "text": "可下一瞬，陆沉渊笑了。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1054,7 +1177,8 @@
       "text": "不是勉强，不是惨笑，而是一种压抑许久后终于见到猎物的冷笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1062,7 +1186,8 @@
       "text": "【山门威压强度达到奖励阈值。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1070,7 +1195,8 @@
       "text": "【宿主引发围观震惊，获得震惊值+1300。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1078,7 +1204,8 @@
       "text": "【借势成功：以外门执事赵岳之压，反证宿主资质。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1086,7 +1213,8 @@
       "text": "【奖励：灵压免疫一次。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1094,7 +1222,8 @@
       "text": "【说明：本次免疫可抵消当前阵法灵压冲击，持续至脱离阵域。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1102,7 +1231,8 @@
       "text": "陆沉渊眼底掠过一抹寒光。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1112,7 +1242,8 @@
       "text": "下一步，他踏上第七十阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1120,7 +1251,8 @@
       "text": "灵压如潮水般撞来，却在接触身体的瞬间散开。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1128,7 +1260,8 @@
       "text": "他的脚步忽然变快。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1136,7 +1269,8 @@
       "text": "七十一，七十二，七十三。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1144,7 +1278,8 @@
       "text": "赵岳瞳孔骤缩。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1152,7 +1287,8 @@
       "text": "“不可能！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1160,7 +1296,8 @@
       "text": "八十阶。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1169,6 +1306,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1179,6 +1317,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1187,6 +1326,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1195,6 +1335,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1203,6 +1344,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1211,6 +1353,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1219,6 +1362,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1227,6 +1371,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1237,6 +1382,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1245,6 +1391,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1253,6 +1400,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1261,6 +1409,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1269,6 +1418,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1279,6 +1429,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1287,6 +1438,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1295,6 +1447,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1302,7 +1455,8 @@
       "text": "他从未想过，那个曾经被他视作可以随手碾碎的陆家少主，会站在九十九阶尽头，用这种眼神看他。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1312,7 +1466,8 @@
       "text": "就在此时，牌楼旁沉寂已久的阵法石碑亮了起来。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1320,7 +1475,8 @@
       "text": "一道道青色纹路自碑底攀升，最终凝成一行字。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1328,7 +1484,8 @@
       "text": "【山门威压阵记录：九十九阶，全程通过。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1336,7 +1493,8 @@
       "text": "众人还没来得及惊呼，石碑又是一震。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1344,7 +1502,8 @@
       "text": "第二行字缓缓浮现。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1352,7 +1511,8 @@
       "text": "【资质判定：禁忌异常。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1361,6 +1521,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1369,6 +1530,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1377,6 +1539,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1385,6 +1548,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1393,6 +1557,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1401,6 +1566,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1409,6 +1575,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1419,6 +1586,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1427,6 +1595,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1435,6 +1604,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1443,6 +1613,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     }
   ]

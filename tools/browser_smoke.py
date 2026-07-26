@@ -58,6 +58,9 @@ def main(args: argparse.Namespace) -> None:
             desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             wait_for_scene(desktop)
             assert desktop.locator("#storyText").inner_text() == "烈火从骨缝里钻出来。"
+            assert desktop.locator("#app").get_attribute("data-background") == "sacrifice_hall"
+            assert desktop.locator("#app").get_attribute("data-overlay") == ""
+            assert desktop.locator("#systemOverlay.is-active").count() == 0
             assert desktop.locator("#atmosphere i").count() > 0
             assert desktop.locator(".character.is-visible").count() == 0
 
@@ -71,10 +74,45 @@ def main(args: argparse.Namespace) -> None:
             desktop.click("#nextBtn")
             assert desktop.locator("#charYun.is-visible").count() == 1
 
+            for _ in range(5):
+                desktop.click("#nextBtn")
+            assert desktop.locator("#beatIndex").inner_text() == "009"
+            assert desktop.locator("#app").get_attribute("data-background") == "sacrifice_hall"
+            assert desktop.locator("#app").get_attribute("data-overlay") == ""
+
+            for _ in range(33):
+                desktop.click("#nextBtn")
+            assert desktop.locator("#beatIndex").inner_text() == "042"
+            assert desktop.locator("#app").get_attribute("data-background") == "sacrifice_hall"
+            assert desktop.locator("#app").get_attribute("data-overlay") == "system_interface"
+            desktop.wait_for_function("document.querySelector('#systemOverlay').classList.contains('is-active')")
+            assert "system_interface" in desktop.locator("#systemOverlay").get_attribute("src")
+
+            desktop.click("#nextBtn")
+            desktop.click("#nextBtn")
+            assert desktop.locator("#beatIndex").inner_text() == "044"
+            assert desktop.locator("#app").get_attribute("data-background") == "sacrifice_hall"
+            assert desktop.locator("#app").get_attribute("data-overlay") == "reverse_causality_space"
+            desktop.wait_for_function(
+                "document.querySelector('#systemOverlay').classList.contains('is-active') "
+                "&& document.querySelector('#systemOverlay').src.includes('reverse_causality_space')"
+            )
+            desktop.screenshot(path=str(screenshots / "desktop-system-overlay-current.png"))
+
+            for _ in range(8):
+                desktop.click("#nextBtn")
+            assert desktop.locator("#beatIndex").inner_text() == "052"
+            assert desktop.locator("#app").get_attribute("data-background") == "rebirth_room"
+            assert desktop.locator("#app").get_attribute("data-overlay") == ""
+            assert desktop.locator("#systemOverlay.is-active").count() == 0
+
             desktop.click("#chapterBtn")
             desktop.fill("#chapterSearch", "第四十章")
             assert desktop.locator(".chapter-item").count() == 1
             desktop.click(".chapter-item")
+            desktop.wait_for_function(
+                "document.querySelector('#chapterLabel').textContent.includes('第四十章')"
+            )
             assert "第四十章" in desktop.locator("#chapterLabel").inner_text()
 
             desktop.click("#settingsBtn")
@@ -117,6 +155,8 @@ def main(args: argparse.Namespace) -> None:
             mobile.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             assert mobile.locator("#titleScreen").evaluate("(el) => getComputedStyle(el).visibility") == "hidden"
             wait_for_scene(mobile)
+            assert mobile.locator("#app").get_attribute("data-background") == "sacrifice_hall"
+            assert mobile.locator("#app").get_attribute("data-overlay") == ""
             box = mobile.locator(".textbox").bounding_box()
             assert box and box["width"] <= 390 and box["height"] > 180
             assert mobile.locator(".hud-actions button:visible").count() == 2

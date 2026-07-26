@@ -9,7 +9,8 @@
       "text": "青岚城的雪停在午后。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "陆家正厅前，檐角残冰滴答落下，砸在青石板上，像一声声缓慢的敲钟。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -25,7 +27,8 @@
       "text": "陆沉渊坐在主位左侧，玄衣束袖，指尖轻轻摩挲着茶盏边缘。大比之后，他夺回少主实权，祖祠显圣，药阁清账，家宴定权，生死台上又让陆家上下亲眼看见了什么叫做不可欺。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -35,7 +38,8 @@
       "text": "这几日，陆家看似安静，实则每一道门槛下都藏着暗流。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -43,7 +47,8 @@
       "text": "二房陆承远暂退，族老们收起了锋芒，可今日，另一把刀来了。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -53,7 +58,8 @@
       "text": "林家的车驾停在陆府门前时，半条长街都静了。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_city_night",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -61,7 +67,8 @@
       "text": "三辆青帷马车，二十名护卫随行。为首那辆车帘掀开，一个鬓发微白、目光阴沉的老者先下了车。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_city_night",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -70,6 +77,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -78,6 +86,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -87,7 +96,8 @@
       "text": "她穿一身月白长裙，腰悬青岚宗外门弟子的玉牌，眉眼清冷，像是天生不该沾染凡尘。她一出现，陆家不少年轻族人呼吸都慢了半拍。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -95,7 +105,8 @@
       "text": "青岚宗名额。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -104,6 +115,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -114,6 +126,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -124,6 +137,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -134,6 +148,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -144,6 +159,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -152,6 +168,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -160,6 +177,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -170,6 +188,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -178,6 +197,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -185,7 +205,8 @@
       "text": "正厅内，陆家族老陆续落座。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -193,7 +214,8 @@
       "text": "大长老陆景山面色沉凝，二长老垂眸不语，几个支脉管事相互交换眼神。陆承远没有来，可他的人都在。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -203,7 +225,8 @@
       "text": "陆沉渊端起茶盏，吹开浮叶。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -213,7 +236,8 @@
       "text": "“说。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -221,7 +245,8 @@
       "text": "林问鹤眉头一皱。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -229,7 +254,8 @@
       "text": "一个小辈，让他说？",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -237,7 +263,8 @@
       "text": "但想到今日目的，他忍住了不悦，淡淡道：“清雪已得青岚宗名额，不日便要离开青岚城。宗门规矩森严，弟子入门之前，不宜背负俗世婚约。林陆两家本是世交，若强留这门亲事，反倒误了两家颜面。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -247,7 +274,8 @@
       "text": "“所以呢？”陆沉渊道。",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -257,7 +285,8 @@
       "text": "林问鹤从袖中取出一张折好的文书。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -265,7 +294,8 @@
       "text": "“解除婚约。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -273,7 +303,8 @@
       "text": "四字落下，厅中气氛骤冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -281,7 +312,8 @@
       "text": "陆家几个年轻族人脸色微变，有人看向陆沉渊，眼里竟带着几分看笑话的兴奋。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -292,6 +324,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -300,6 +333,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -310,6 +344,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -320,6 +355,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -330,6 +366,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -338,6 +375,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -346,6 +384,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -356,6 +395,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -364,6 +404,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -373,7 +414,8 @@
       "text": "她腰间青岚宗玉牌在光下微微一晃。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -381,7 +423,8 @@
       "text": "“我即将入青岚宗。那里有更高的山，更远的道。你虽夺回了少主之位，可青岚城终究太小，陆家也困不住我。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -391,7 +434,8 @@
       "text": "陆沉渊没有说话。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -402,6 +446,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -412,6 +457,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -420,6 +466,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -427,7 +474,8 @@
       "text": "陆家支脉中立刻有人坐不住了。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -435,7 +483,8 @@
       "text": "“少主，这事……倒也不是不能谈。”一个管事干咳一声，“清雪小姐天资不凡，入青岚宗是好事。两家好聚好散，总比撕破脸强。”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -447,6 +496,7 @@
       "kind": "dialogue",
       "speaker": "管事",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -455,6 +505,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -464,7 +515,8 @@
       "text": "“忍一时不算丢人。等林小姐在青岚宗站稳脚跟，陆家也能跟着沾光。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -472,7 +524,8 @@
       "text": "话音一声接一声。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -480,7 +533,8 @@
       "text": "陆沉渊看着这些人，忽然笑了。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -490,7 +544,8 @@
       "text": "大比时他们让他让位，祖祠时他们劝他息事宁人，药阁清账时他们说家丑不可外扬，家宴上他们要他顾全族亲，生死台后他们沉默了几天。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -499,6 +554,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -507,6 +563,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -515,6 +572,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -523,6 +581,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -530,7 +589,8 @@
       "text": "陆沉渊再强，也不过是陆家少主。只要陆家内部有人逼他低头，这婚便退得顺理成章。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -541,6 +601,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -552,6 +613,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -560,6 +622,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -570,6 +633,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -577,7 +641,8 @@
       "text": "【检测到关键因果场：退婚羞辱。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -585,7 +650,8 @@
       "text": "【对方携带势：青岚宗名额、林家颜面、前世旧情。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lin_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -593,7 +659,8 @@
       "text": "【可借势方向：隐忍吞辱、当众反制、因果清算。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -601,7 +668,8 @@
       "text": "陆沉渊放下茶盏。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -611,7 +679,8 @@
       "text": "声音不高，却压过了厅内所有议论。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -619,7 +688,8 @@
       "text": "“说完了？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -627,7 +697,8 @@
       "text": "林问鹤皱眉。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -636,6 +707,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -647,6 +719,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -655,6 +728,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -665,6 +739,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -674,7 +749,8 @@
       "text": "陆家几个管事脸上刚露出松气之色，陆沉渊下一句话便落了下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -685,6 +761,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -693,6 +770,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -703,6 +781,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -713,6 +792,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -723,6 +803,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -733,6 +814,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -741,6 +823,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -750,7 +833,8 @@
       "text": "陆家主厅中议论再起。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -758,7 +842,8 @@
       "text": "不少人这才想起，当年这门婚约不是普通婚约。陆沉渊母亲出身神秘，留下的云纹半印据说不是凡物。只是这些年陆沉渊父亲失势，母亲早逝，旁人渐渐不提。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -769,6 +854,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -777,6 +863,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -787,6 +874,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -797,6 +885,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -807,6 +896,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -815,6 +905,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -826,6 +917,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -837,6 +929,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -845,6 +938,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -853,6 +947,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -861,6 +956,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -871,6 +967,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -879,6 +976,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -887,6 +985,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -897,6 +996,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -907,6 +1007,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -915,6 +1016,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -923,6 +1025,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -933,6 +1036,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -941,6 +1045,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -949,6 +1054,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -956,7 +1062,8 @@
       "text": "陆沉渊又看向那几个劝他忍让的陆家管事。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -966,7 +1073,8 @@
       "text": "“你们觉得三个杂役名额很值钱？”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -974,7 +1082,8 @@
       "text": "那几人脸色难看。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -983,6 +1092,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -993,6 +1103,7 @@
       "kind": "dialogue",
       "speaker": "管事",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1003,6 +1114,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1013,6 +1125,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1021,6 +1134,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1031,6 +1145,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1039,6 +1154,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1047,6 +1163,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1055,6 +1172,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1065,6 +1183,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1073,6 +1192,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1083,6 +1203,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1093,6 +1214,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1103,6 +1225,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1111,6 +1234,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1119,6 +1243,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1129,6 +1254,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1137,6 +1263,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1145,6 +1272,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1153,6 +1281,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1161,6 +1290,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1171,6 +1301,7 @@
       "kind": "dialogue",
       "speaker": "林清雪",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1179,6 +1310,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1189,6 +1321,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1197,6 +1330,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1205,6 +1339,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1212,7 +1347,8 @@
       "text": "“陆沉渊！你莫要得寸进尺！清雪入青岚宗已成定局，你陆家若今日闹得太难看，日后在青岚城未必好过！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -1224,6 +1360,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1231,7 +1368,8 @@
       "text": "陆家这边，几个支脉管事神色慌乱，有人低声道：“少主，算了吧……”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1241,7 +1379,8 @@
       "text": "“闭嘴。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1249,7 +1388,8 @@
       "text": "陆沉渊没有回头。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1259,7 +1399,8 @@
       "text": "只两个字，便让那人浑身一颤。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lin_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1267,7 +1408,8 @@
       "text": "他看着林问鹤，体内九条开脉同时震动。祖祠显圣后凝聚的气势在这一刻缓缓铺开，像深井之下有龙睁眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1275,7 +1417,8 @@
       "text": "林问鹤是凝脉初境。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1283,7 +1426,8 @@
       "text": "若在前几日，陆沉渊未必能稳压他。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1293,7 +1437,8 @@
       "text": "但生死台一战后，他以因果点补全脉络破损，又借陆家众人震惊之势稳住根基。此刻他虽未入凝脉，却已不是普通开脉境能衡量。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1301,7 +1446,8 @@
       "text": "林问鹤眼神微变。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1309,7 +1455,8 @@
       "text": "这小子的气息……怎么比情报中更沉？",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1317,7 +1464,8 @@
       "text": "陆沉渊抬手，掌心一缕淡金纹路浮现。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1327,7 +1475,8 @@
       "text": "那不是脉力外放，而是祖祠显圣后残留的陆家族运印痕。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1335,7 +1484,8 @@
       "text": "“林长老想动手，可以。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1343,7 +1493,8 @@
       "text": "他声音平静。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1351,7 +1502,8 @@
       "text": "“不过你最好想清楚，今日你若在陆家主厅动手，林家退婚便不是退婚，是上门夺我亡母遗物。”",
       "kind": "dialogue",
       "speaker": "弟子",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1359,7 +1511,8 @@
       "text": "“青岚城三大家族都在看。青岚宗收弟子，也会看名声。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1367,7 +1520,8 @@
       "text": "林问鹤脸色彻底沉了下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1375,7 +1529,8 @@
       "text": "他可以压陆家，但不能让事情变成林家贪夺遗物。尤其青岚宗名额还未正式落定，任何污点都可能被竞争者拿去做文章。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1383,7 +1538,8 @@
       "text": "林清雪深吸一口气。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1393,7 +1549,8 @@
       "text": "她忽然伸手，缓缓从袖中取出一只青玉匣。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1401,7 +1558,8 @@
       "text": "匣子不过巴掌大小，表面刻着细密云纹。它一出现，陆沉渊胸口处那枚母亲留下的另一半云纹残印便微微发热。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1411,7 +1569,8 @@
       "text": "陆沉渊眼底一凝。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1421,7 +1580,8 @@
       "text": "果然。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1429,7 +1589,8 @@
       "text": "林清雪托着玉匣，指尖却没有松开。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1439,7 +1600,8 @@
       "text": "“信物可以还你。”",
       "kind": "dialogue",
       "speaker": "林清雪",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1447,7 +1609,8 @@
       "text": "她望着陆沉渊，一字一句道：“但你要亲口承认，是你陆沉渊配不上我林清雪，是你自愿解除婚约。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -1458,7 +1621,8 @@
       "text": "陆家众人哗然。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1466,7 +1630,8 @@
       "text": "这不是退婚。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1474,7 +1639,8 @@
       "text": "这是要把陆沉渊的脊梁踩断后，再让他自己承认骨头软。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1484,7 +1650,8 @@
       "text": "林问鹤眼中闪过快意。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1492,7 +1659,8 @@
       "text": "“不错。”他接话道，“两家颜面要保，清雪名声也要保。陆少主若愿写一份自愿解除婚约的文书，说明此事与你自身修行不济、前途不合有关，林家当场归还信物。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -1503,7 +1671,8 @@
       "text": "陆沉渊看着那只青玉匣。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1513,7 +1682,8 @@
       "text": "系统提示再次响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1521,7 +1691,8 @@
       "text": "【检测到羞辱势升级。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1529,7 +1700,8 @@
       "text": "【可消耗因果点三，临时开启“契文辨真”。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1537,7 +1709,8 @@
       "text": "【是否开启？】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1545,7 +1718,8 @@
       "text": "陆沉渊心念一动。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1555,7 +1729,8 @@
       "text": "“开启。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1563,7 +1738,8 @@
       "text": "下一瞬，林问鹤放在桌上的那份解除文书在他眼中浮起淡淡灰线。灰线缠绕在“自愿”“修行不济”“不敢高攀”几个字上，如同一条条细小毒蛇。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1571,7 +1747,8 @@
       "text": "陆沉渊看完，唇角勾起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1581,7 +1758,8 @@
       "text": "好一份文书。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1589,7 +1767,8 @@
       "text": "只要他签下，不但退婚责任全在他，连日后林家吞下母亲信物的因果都能被抹得七七八八。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1597,7 +1776,8 @@
       "text": "前世他或许会被逼得签字。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1605,7 +1785,8 @@
       "text": "这一世？",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1613,7 +1794,8 @@
       "text": "陆沉渊转身回到案前，取过笔墨。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1623,7 +1805,8 @@
       "text": "林清雪眸光微动。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1633,7 +1816,8 @@
       "text": "陆家几个族人也松了一口气，觉得这少主终究还是认了现实。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1643,7 +1827,8 @@
       "text": "大长老想要开口，却被陆沉渊一个眼神止住。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1653,7 +1838,8 @@
       "text": "他铺开一张新纸。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1661,7 +1847,8 @@
       "text": "笔尖落下。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1669,7 +1856,8 @@
       "text": "墨色如刀。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1677,7 +1865,8 @@
       "text": "林问鹤抚须冷笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1685,7 +1874,8 @@
       "text": "林清雪神情重新恢复清冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1696,6 +1886,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1706,6 +1897,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1714,6 +1906,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1721,7 +1914,8 @@
       "text": "休书一封。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     }
   ]

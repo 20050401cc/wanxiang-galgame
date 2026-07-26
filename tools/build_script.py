@@ -37,100 +37,167 @@ INLINE_SPEECH_RE = re.compile(
 )
 
 
-BACKGROUND_RULES = [
+SYSTEM_BACKGROUND_RULES = [
     (
         "reverse_causality_space",
         re.compile(r"逆转因果|重生开始|绑定失败|备用方案|目标时间|宿主已死亡"),
     ),
     (
         "system_mission_panel",
-        re.compile(r"任务|奖励|完成|领取|触发|结算|评级"),
+        re.compile(r"任务|奖励|完成|领取|触发|结算|评级|礼包|获得："),
     ),
     (
         "causality_debt_ledger",
-        re.compile(r"因果点|因果|清算|债|债户|债主|旧账|清账"),
+        re.compile(r"因果点|因果债|债册|债户|债主|清账"),
     ),
     (
         "shock_value_surge",
-        re.compile(r"震惊值|显圣值|显圣|震惊|敬畏|信服"),
+        re.compile(r"震惊值|显圣值|显圣护体|公开显圣"),
     ),
+]
+
+SYSTEM_VISUAL_RE = re.compile(
+    r"^(?:【|系统(?:声音|提示|界面)|那道声音|冰冷机械音|眼前浮现|光幕|面板)"
+    r"|脑海(?:中|里).{0,12}(?:声音|提示)|盯着那行|数据面板"
+)
+SYSTEM_SHORT_CONTINUATION_RE = re.compile(
+    r"震惊值|显圣值|显圣护体|公开显圣|因果点|任务|奖励|礼包|系统"
+)
+
+CHAPTER_BACKGROUND_RULES = [
+    ("sacrifice_hall", re.compile(r"重生大比前夜")),
+    ("rebirth_room", re.compile(r"三日破境")),
+    ("clan_stage", re.compile(r"一指惊全场|族规如刀|生死台开")),
+    ("lu_family_hall", re.compile(r"祠堂验骨|祖祠反审|家宴争锋|二房清账")),
+    ("lin_family_hall", re.compile(r"退婚上门|我休了你")),
+    ("pill_pavilion", re.compile(r"药阁账册|丹炉将炸|丹会封神")),
+    ("qinglan_city_night", re.compile(r"黑市废矿|夜杀追兵")),
     (
-        "system_interface",
-        re.compile(r"【|系统|万象借势|震惊值|显圣值|因果点|任务|绑定"),
+        "qinglan_zong_gate",
+        re.compile(
+            r"招新之前|山门受辱|入门三关|外门杂役|杂役院立规矩|外门挑战榜|"
+            r"贡献殿打脸|剑台一鸣|拒绝拜师|外门第一战|新人问剑|断剑有灵"
+        ),
     ),
+    ("law_enforcement_hall", re.compile(r"宗规审判|宗门问罪|旧案再开|执法殿前|一令压堂")),
+    ("sect_trial_realm", re.compile(r"秘境名额|秘境开启|入境第一杀|赤月妖潮|灵泉争夺|绝境显圣")),
+    (
+        "ancient_battlefield",
+        re.compile(r"玄骨灵髓|古棺传承|禁区围猎|前世残影|赤月核心|逆命一剑|以阵开天"),
+    ),
+    ("royal_court", re.compile(r"帝都风雪|朝堂反审|女帝初醒|世家跪令")),
+    (
+        "sacred_judgement_hall",
+        re.compile(r"圣地会审|天碑留名|神子破防|圣女作证|一剑清场|盲女赠剑|云衡来信"),
+    ),
+    ("tianjiao_banquet", re.compile(r"万宗低眉|天骄围猎|九州赌局|誓碑倒转|宴上清算|赌盘翻天")),
+    ("ancient_world_gate", re.compile(r"祖地裂门|古界认主|祖脉反噬|老祖失声|血债成碑")),
+    ("burial_emperor_plain", re.compile(r"尸骨开口")),
+    (
+        "outer_heaven_battlefield",
+        re.compile(r"星墟立军|伪神落座|系统真名|司命断线|战场归账|万界作证|旧敌反噬"),
+    ),
+    ("return_zero_gate", re.compile(r"源海开门|天命退位|众生自证")),
+]
+
+PHYSICAL_SCENE_RULES = [
     (
         "return_zero_gate",
-        re.compile(r"归零之门|天命退位|新秩序|众生自证|因果之主|拒绝成为新天命"),
+        re.compile(r"归零之门|源海之门|天命之门"),
     ),
     (
         "outer_heaven_battlefield",
-        re.compile(r"天外战场|星墟古道|无光天幕|界外|诸神|诸界|天命军|战舰"),
+        re.compile(r"天外战场|星墟古道|无光天幕|界外战场|天命军阵|战舰"),
     ),
     (
         "burial_emperor_plain",
-        re.compile(r"葬帝原|埋骨|尸骨|失败救世者|上一纪元|墓|帝骨"),
+        re.compile(r"葬帝原|帝墓|埋骨之地"),
     ),
     (
         "ancient_world_gate",
-        re.compile(r"古界|古族|祖脉|血脉|传承|老祖|古界开门"),
+        re.compile(r"古界之门|古界入口|古族祖地|祖脉深处"),
     ),
     (
         "tianjiao_banquet",
-        re.compile(r"天骄宴|九州天骄|天骄大会|赌盘|排名|天骄榜|万宗"),
+        re.compile(r"天骄宴|九州宴|宴会大殿|宴厅"),
     ),
     (
         "ancient_battlefield",
-        re.compile(r"古战场|禁区|断天岭|黑碑林|血月湖|无声谷|战场|残骸"),
+        re.compile(r"古战场|断天岭|黑碑林|血月湖|无声谷|禁区入口"),
     ),
     (
         "sacrifice_hall",
-        re.compile(r"鼎炉|祭台|祭火|镇魂钉|玄骨|圣殿|封帝祭坛|祭品|魂飞魄散"),
+        re.compile(r"鼎炉|祭台|祭火|镇魂钉|封帝祭坛"),
     ),
     (
         "rebirth_room",
-        re.compile(r"夜雨|油灯|床边|药|床沿|窗外|大比前夜|小竹|屋内|木气"),
+        re.compile(r"窗外夜雨|屋内|房中|床边|床沿|卧房"),
     ),
     (
         "qinglan_city_night",
-        re.compile(r"城中|街|灯笼|雨夜"),
+        re.compile(r"青岚城(?:长街|街道|城门)|长街|黑市|矿区|雨夜中，青岚城"),
     ),
     (
         "lin_family_hall",
-        re.compile(r"退婚|婚书|休书|信物|林家|林清雪"),
+        re.compile(r"林家(?:大厅|厅堂|族堂|府邸|大门|门前)"),
     ),
     (
         "lu_family_hall",
-        re.compile(r"族堂|族老|账册|少主令|母亲遗物|二房|陆承远"),
+        re.compile(r"陆家(?:祠堂|祖祠|族堂|议事厅|大厅|族库)|祖祠|族堂"),
     ),
     (
         "pill_pavilion",
-        re.compile(r"丹阁|丹方|丹药|丹炉|炼丹|炸炉|丹会|药阁"),
+        re.compile(r"丹阁|药阁|丹房|炼丹房|丹会会场"),
     ),
     (
         "law_enforcement_hall",
-        re.compile(r"执法殿|宗规|长老派系|反审判|违规证据|赔罪"),
+        re.compile(r"执法殿|问罪殿|审判堂"),
     ),
     (
         "sect_trial_realm",
-        re.compile(r"秘境|试炼|新人考核|源头|灵根|灵脉|灵草|山谷"),
+        re.compile(r"赤月秘境|秘境入口|秘境深处|试炼之地|灵泉|山谷"),
     ),
     (
         "royal_court",
-        re.compile(r"王朝|大乾|朝堂|皇室|女帝|登基|皇城|兵权"),
+        re.compile(r"大乾朝堂|朝堂|皇宫|皇城|帝都"),
     ),
     (
         "sacred_judgement_hall",
-        re.compile(r"圣地|神子|圣女|审判|天命碑|三十三天阙|太初道场|神子试炼"),
+        re.compile(r"圣地(?:大殿|审判厅)|天命碑前|三十三天阙|太初道场"),
     ),
     (
         "qinglan_zong_gate",
-        re.compile(r"青岚宗|山门|外门|内门|宗门|考核|祖地|威压阵|执法殿"),
+        re.compile(r"青岚宗(?:山门|外门|内门)|山门前|宗门广场|外门广场|贡献殿|杂役院"),
     ),
     (
         "clan_stage",
-        re.compile(r"陆家大比|演武场|族老|少主令|陆川|陆承远|青岚城|陆家"),
+        re.compile(r"陆家演武场|演武场|擂台|比武台|生死台|剑台"),
     ),
 ]
+
+SCENE_TRANSITION_RE = re.compile(
+    r"来到|抵达|踏入|走进|进入|回到|返回|赶到|赶往|前往|去往|奔向|"
+    r"走向|降临|出现在|推开.{0,6}门|踏上|落在"
+)
+NON_SCENE_REFERENCE_RE = re.compile(
+    r"没有|不是|并非|想起|回忆|前世|曾经|曾在|曾于|传闻|听说|仿佛|"
+    r"如同|像是|地图|账册|记录|写着|标着|提及|提起|关于|有关|来自|"
+    r"出自|留下|带着|仍带|方向|传来|看见他|见他|证明|昨夜|昨日|"
+    r"前日|三日前|数日前|先前|此前|当年|上一场|明日|后日|三日后"
+)
+SCENE_OPENING_PREFIX_RE = re.compile(
+    r"^(?:(?:此时|这时|与此同时|片刻后|半个时辰后|一炷香后|不久后|"
+    r"随后|很快|次日|翌日|当天|清晨|黄昏|入夜|夜色中|雨夜中)"
+    r"[，,\s]*)?$"
+)
+LOCATION_SUFFIX_RE = re.compile(
+    r"^(?:之)?(?:中|内|里|外|前|后|上|下|旁|边|深处|入口|东侧|"
+    r"西侧|南侧|北侧|中央|尽头)"
+)
+SOURCE_LOCATION_RE = re.compile(
+    r"(?:从|离开|走出|逃出|撤出|送出|来自|出自|带着|留下|关于|"
+    r"有关|提到|说起|想起|看见|望见|听见|传来).{0,10}$"
+)
 
 CHARACTER_RULES = {
     "lu_chenyuan": re.compile(r"陆沉渊|少主"),
@@ -214,6 +281,7 @@ class Beat:
     kind: str
     speaker: str
     background: str
+    overlay: str
     characters: list[str]
 
 
@@ -223,11 +291,128 @@ def normalize_text(raw: str) -> str:
     return raw.strip() + "\n"
 
 
-def detect_background(text: str, current: str) -> str:
-    for key, pattern in BACKGROUND_RULES:
+def chapter_background(title: str, current: str, opening: str = "") -> str:
+    for key, pattern in CHAPTER_BACKGROUND_RULES:
+        if pattern.search(title):
+            return key
+    opening_candidates: list[tuple[int, int, int, str]] = []
+    opening_text = re.split(r"[。！？；]", opening, maxsplit=1)[0][:160]
+    for rule_index, (key, pattern) in enumerate(PHYSICAL_SCENE_RULES):
+        match = pattern.search(opening_text)
+        if match:
+            opening_candidates.append(
+                (match.start(), -len(match.group()), rule_index, key)
+            )
+    if opening_candidates:
+        return min(opening_candidates)[3]
+    return current or "key_art"
+
+
+def classify_system_background(text: str) -> str:
+    for key, pattern in SYSTEM_BACKGROUND_RULES:
         if pattern.search(text):
             return key
-    return current or "key_art"
+    return "system_interface"
+
+
+def detect_system_background(text: str, kind: str) -> str:
+    stripped = text.strip()
+    is_visual = kind == "system" or bool(SYSTEM_VISUAL_RE.search(stripped))
+    if not is_visual:
+        return ""
+    return classify_system_background(stripped)
+
+
+def detect_physical_background(text: str, current: str, kind: str) -> str:
+    if kind != "narration":
+        return current
+
+    scene_text = "。".join(re.split(r"[。！？；]", text, maxsplit=2)[:2])[:220]
+    if NON_SCENE_REFERENCE_RE.search(scene_text):
+        return current
+
+    candidates: list[tuple[int, int, str]] = []
+    for rule_index, (key, pattern) in enumerate(PHYSICAL_SCENE_RULES):
+        for match in pattern.finditer(scene_text):
+            prefix = scene_text[: match.start()]
+            segment_prefix = re.split(r"[。！？；]", prefix)[-1].strip()
+            nearby_prefix = prefix[-24:]
+            suffix = scene_text[match.end() : match.end() + 8]
+            if SOURCE_LOCATION_RE.search(nearby_prefix):
+                continue
+
+            destination = bool(SCENE_TRANSITION_RE.search(nearby_prefix))
+            scene_opening = bool(SCENE_OPENING_PREFIX_RE.fullmatch(segment_prefix))
+            if not destination and not scene_opening:
+                continue
+
+            score = 100 if destination else 50
+            if LOCATION_SUFFIX_RE.search(suffix):
+                score += 20
+            if key == current:
+                score += 5
+            score += min(len(match.group()), 8)
+            candidates.append((score, -rule_index, key))
+
+    if not candidates:
+        return current
+    return max(candidates)[2]
+
+
+def background_run_stats(chapters: list[dict]) -> tuple[int, int, int]:
+    backgrounds = [
+        beat["background"]
+        for chapter in chapters
+        for beat in chapter["beats"]
+    ]
+    if not backgrounds:
+        return 0, 0, 0
+
+    run_count = 1
+    single_beat_run_count = 0
+    current = backgrounds[0]
+    run_length = 1
+    for background in backgrounds[1:]:
+        if background == current:
+            run_length += 1
+            continue
+        if run_length == 1:
+            single_beat_run_count += 1
+        run_count += 1
+        current = background
+        run_length = 1
+    if run_length == 1:
+        single_beat_run_count += 1
+    return run_count - 1, run_count, single_beat_run_count
+
+
+def system_overlay_stats(chapters: list[dict]) -> tuple[int, int, int]:
+    overlay_beat_count = 0
+    run_count = 0
+    single_beat_run_count = 0
+    active_overlay = ""
+    run_length = 0
+
+    for chapter in chapters:
+        for beat in chapter["beats"]:
+            overlay = beat["overlay"]
+            if overlay:
+                overlay_beat_count += 1
+            if overlay and overlay == active_overlay:
+                run_length += 1
+                continue
+            if active_overlay:
+                run_count += 1
+                if run_length == 1:
+                    single_beat_run_count += 1
+            active_overlay = overlay
+            run_length = 1 if overlay else 0
+
+    if active_overlay:
+        run_count += 1
+        if run_length == 1:
+            single_beat_run_count += 1
+    return overlay_beat_count, run_count, single_beat_run_count
 
 
 def detect_characters(text: str) -> list[str]:
@@ -534,19 +719,55 @@ def build() -> dict:
     total_beats = 0
     dialogue_count = 0
     attributed_dialogue_count = 0
-    last_bg = "key_art"
+    physical_bg = "key_art"
     processed_chapters = []
 
     for chapter in split["chapters"]:
         beats: list[Beat] = []
         paragraphs = chapter["paragraphs"]
+        physical_bg = chapter_background(
+            chapter["title"],
+            physical_bg,
+            paragraphs[0] if paragraphs else "",
+        )
+        active_system_bg = ""
         previous_speaker = ""
         last_focus = ""
         inferred_speakers: list[str] = []
         for paragraph_index, text in enumerate(paragraphs, start=1):
-            bg = detect_background(text, last_bg)
-            chars = detect_characters(text)
             kind = detect_kind(text)
+            system_bg = detect_system_background(text, kind)
+            next_text = paragraphs[paragraph_index] if paragraph_index < len(paragraphs) else ""
+            next_system_bg = (
+                detect_system_background(next_text, detect_kind(next_text))
+                if next_text
+                else ""
+            )
+            if (
+                not system_bg
+                and next_system_bg
+                and len(text) <= 80
+                and (
+                    active_system_bg
+                    or kind == "dialogue"
+                    or SYSTEM_SHORT_CONTINUATION_RE.search(text)
+                )
+            ):
+                system_bg = (
+                    classify_system_background(text)
+                    if SYSTEM_SHORT_CONTINUATION_RE.search(text)
+                    else active_system_bg or next_system_bg
+                )
+            if system_bg:
+                if not active_system_bg or system_bg == "reverse_causality_space":
+                    active_system_bg = system_bg
+                overlay = active_system_bg
+            else:
+                active_system_bg = ""
+                physical_bg = detect_physical_background(text, physical_bg, kind)
+                overlay = ""
+
+            chars = detect_characters(text)
             speaker = detect_speaker(
                 text,
                 kind,
@@ -561,7 +782,8 @@ def build() -> dict:
                 text=text,
                 kind=kind,
                 speaker=speaker,
-                background=bg,
+                background=physical_bg,
+                overlay=overlay,
                 characters=chars,
             )
             beats.append(beat)
@@ -570,7 +792,6 @@ def build() -> dict:
                 dialogue_count += 1
                 if speaker:
                     attributed_dialogue_count += 1
-            last_bg = bg
             inferred_speakers.append(speaker)
             if speaker in SPEAKER_ALIASES:
                 previous_speaker = speaker
@@ -590,6 +811,17 @@ def build() -> dict:
             }
         )
 
+    (
+        background_transition_count,
+        background_run_count,
+        single_beat_background_run_count,
+    ) = background_run_stats(processed_chapters)
+    (
+        system_overlay_beat_count,
+        system_overlay_run_count,
+        single_beat_system_overlay_run_count,
+    ) = system_overlay_stats(processed_chapters)
+
     payload = {
         "meta": {
             **split["meta"],
@@ -600,8 +832,15 @@ def build() -> dict:
             "beatCount": total_beats,
             "dialogueCount": dialogue_count,
             "attributedDialogueCount": attributed_dialogue_count,
+            "backgroundTransitionCount": background_transition_count,
+            "backgroundRunCount": background_run_count,
+            "singleBeatBackgroundRunCount": single_beat_background_run_count,
+            "systemOverlayBeatCount": system_overlay_beat_count,
+            "systemOverlayRunCount": system_overlay_run_count,
+            "singleBeatSystemOverlayRunCount": single_beat_system_overlay_run_count,
             "restorationPolicy": "Every displayed story beat stores an exact paragraph from novel_full.txt; scene, speaker, and asset cues are additive metadata only.",
             "speakerInferencePolicy": "High-confidence attribution from inline tags and local action context; ambiguous dialogue remains anonymous instead of being forced onto a named character.",
+            "sceneDirectionPolicy": "Chapter-level physical locations persist until explicit scene movement; system visuals render as a separate temporary overlay without replacing the remembered location.",
         },
         "assets": {
             "backgrounds": {

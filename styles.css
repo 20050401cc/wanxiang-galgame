@@ -79,6 +79,32 @@ button:focus-visible {
   transform: scale(1.04);
 }
 
+.system-overlay {
+  position: absolute;
+  inset: -2%;
+  z-index: 1;
+  width: 104%;
+  height: 104%;
+  object-fit: cover;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: screen;
+  filter: saturate(0.82) contrast(1.12);
+  transform: scale(1.035);
+  mask-image: radial-gradient(ellipse at 50% 46%, #000 22%, rgba(0, 0, 0, 0.88) 64%, transparent 100%);
+  transition: opacity 180ms ease, transform 720ms ease;
+}
+
+.system-overlay.is-active {
+  opacity: 0.42;
+  transform: scale(1);
+}
+
+.app[data-overlay="reverse_causality_space"] .system-overlay,
+.app[data-overlay="causality_debt_ledger"] .system-overlay {
+  opacity: 0.52;
+}
+
 .backdrop-vignette {
   position: absolute;
   inset: 0;

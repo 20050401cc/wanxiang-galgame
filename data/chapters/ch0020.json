@@ -9,7 +9,8 @@
       "text": "断剑入手，比看上去更沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "陆沉渊回到杂役院分给自己的小屋时，外面夜色已深。屋内只有一张木床，一张残桌，一盏油灯。墙角漏风，地面潮湿，窗纸破了两个洞，寒气顺着缝隙钻进来。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -27,7 +29,8 @@
       "text": "换作旁人，从三关第一跌到这种地方，心里难免憋屈。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -35,7 +38,8 @@
       "text": "陆沉渊却很平静。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -45,7 +49,8 @@
       "text": "他把断剑放在桌上，又取出白日从柴场顺手换来的磨石、废油、麻布和半包铁砂。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -53,7 +58,8 @@
       "text": "杂役院没有灵炉，没有名匠，没有上等材料。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -61,7 +67,8 @@
       "text": "但修一把剑，未必一开始就要那些。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -69,7 +76,8 @@
       "text": "他先擦去表面浮锈。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -77,7 +85,8 @@
       "text": "麻布一层层抹过，黑红色铁屑簌簌落下。断剑原本模糊的纹路渐渐露出。那不是普通铸纹，而是一道道细密如骨节的剑脉，从剑柄延伸到断口处，只是大半都被裂痕截断。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -85,7 +94,8 @@
       "text": "陆沉渊眯起眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -95,7 +105,8 @@
       "text": "“剑脉被烧断过。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -103,7 +114,8 @@
       "text": "他前世见过兵器无数。好剑不怕断，怕的是脉死。剑脉若死，再锋利也只是废铁；剑脉若存，哪怕只剩半截，也可能重开锋芒。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -111,7 +123,8 @@
       "text": "这把断剑，脉未全死。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -119,7 +132,8 @@
       "text": "只是被一股极烈的火力封住了。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -127,7 +141,8 @@
       "text": "陆沉渊指尖按在剑脊黑痕上，玄骨微震，体内那缕玄骨灵髓留下的清冷力量顺着指腹渗入剑身。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -137,7 +152,8 @@
       "text": "嗡。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -145,7 +161,8 @@
       "text": "油灯火苗轻轻一晃。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -153,7 +170,8 @@
       "text": "断剑没有亮，却像在沉睡中吐出一口寒气。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -161,7 +179,8 @@
       "text": "【检测到残缺兵器：未知断剑。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -169,7 +188,8 @@
       "text": "【兵器状态：剑脉残损，火蚀封痕，疑似残留微弱魂性。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -177,7 +197,8 @@
       "text": "【可借势方向：玄骨定脉，万象引锋。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -185,7 +206,8 @@
       "text": "陆沉渊眼神一凝。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -195,7 +217,8 @@
       "text": "魂性。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -203,7 +226,8 @@
       "text": "兵器有灵，并不稀奇。真正稀奇的是，这么一把被丢在杂役院废库里的断剑，竟还有魂性未灭。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -211,7 +235,8 @@
       "text": "他没有急着灌力。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -219,7 +244,8 @@
       "text": "越是残损之物，越不能猛攻。剑脉像人脉，断处强冲，只会彻底崩碎。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -227,7 +253,8 @@
       "text": "陆沉渊先用铁砂细磨断口，再以废油洗去火蚀浮层，最后用麻布紧紧缠住剑柄。他做得很慢，每一步都像在处理伤口。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -237,7 +264,8 @@
       "text": "窗外，几名杂役弟子悄悄路过。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -245,7 +273,8 @@
       "text": "有人低声笑道：“还真把废剑当宝？”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -253,7 +282,8 @@
       "text": "“赵管事说了，明日给他派更狠的活。今日让他出风头，明日就让他趴下。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -262,6 +292,7 @@
       "kind": "dialogue",
       "speaker": "管事",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -270,6 +301,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -278,6 +310,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -288,6 +321,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -296,6 +330,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -304,6 +339,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -312,6 +348,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -322,6 +359,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -330,6 +368,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -338,6 +377,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -345,7 +385,8 @@
       "text": "油灯瞬间熄灭。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -354,6 +395,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -362,6 +404,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -372,6 +415,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -380,6 +424,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -388,6 +433,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -396,6 +442,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -404,6 +451,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -414,6 +462,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -422,6 +471,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -430,6 +480,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -438,6 +489,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -446,6 +498,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -454,6 +507,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -464,6 +518,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -472,6 +527,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -480,6 +536,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -490,6 +547,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -498,6 +556,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -506,6 +565,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -514,6 +574,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -522,6 +583,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -530,6 +592,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -538,6 +601,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -548,6 +612,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -556,6 +621,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -564,6 +630,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -572,6 +639,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -582,6 +650,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -590,6 +659,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -598,6 +668,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -606,6 +677,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -614,6 +686,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -624,6 +697,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -634,6 +708,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -642,6 +717,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -650,6 +726,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -658,6 +735,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -668,6 +746,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -676,6 +755,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -684,6 +764,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -692,6 +773,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -700,6 +782,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -709,7 +792,8 @@
       "text": "陆沉渊深吸一口气，玄骨之力沿脊而起。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -719,7 +803,8 @@
       "text": "他现在只是开脉境界，正面对拼并不占便宜。但他有玄骨，有万象借势。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -727,7 +812,8 @@
       "text": "剑魂的剑再凶，也要遵循兵器的势。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -735,7 +821,8 @@
       "text": "重劈之后，必有回收。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -743,7 +830,8 @@
       "text": "直刺之后，腕肩连线必露。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -751,7 +839,8 @@
       "text": "踏步发力，重心必先落足。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -759,7 +848,8 @@
       "text": "这些都是势。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -767,7 +857,8 @@
       "text": "【万象借势系统启动。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -775,7 +866,8 @@
       "text": "【可借：剑魂旧招之势、残兵共鸣之势、玄骨承压之势。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -783,7 +875,8 @@
       "text": "陆沉渊眼中，剑魂的动作忽然变得清晰。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -793,7 +886,8 @@
       "text": "不是变慢，而是每一道发力轨迹都像有痕迹可循。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -801,7 +895,8 @@
       "text": "剑魂横斩。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -809,7 +904,8 @@
       "text": "陆沉渊不挡剑锋，断剑点向对方剑身三寸处。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -819,7 +915,8 @@
       "text": "那里是力道转折。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -827,7 +924,8 @@
       "text": "铛！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -835,7 +933,8 @@
       "text": "剑势偏。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -843,7 +942,8 @@
       "text": "剑魂上挑。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -851,7 +951,8 @@
       "text": "陆沉渊压腕，断剑顺势滑下，卡住对方剑脊。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -861,7 +962,8 @@
       "text": "铛！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -869,7 +971,8 @@
       "text": "长剑停。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -877,7 +980,8 @@
       "text": "剑魂踏前重劈。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -885,7 +989,8 @@
       "text": "陆沉渊脚下不退反进，玄骨承住那一瞬压迫，断剑贴着长剑内侧逆削而上。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -895,7 +1000,8 @@
       "text": "嗤！",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -903,7 +1009,8 @@
       "text": "剑魂手臂虚影被削开一道裂痕。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -911,7 +1018,8 @@
       "text": "残缺影子停了一瞬。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -919,7 +1027,8 @@
       "text": "陆沉渊也停了一瞬。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -929,7 +1038,8 @@
       "text": "他的虎口已经裂开，血顺着断剑流下，却没有一滴落地，全被剑身裂痕吸收。断剑的赤光更亮了些，仿佛灰烬重新遇风。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -937,7 +1047,8 @@
       "text": "剑魂低声道：“你借我的剑势？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -945,7 +1056,8 @@
       "text": "陆沉渊道：“你的剑太直，直到可以被人看见骨头。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -955,7 +1067,8 @@
       "text": "“狂。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -963,7 +1076,8 @@
       "text": "剑魂双手握剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -971,7 +1085,8 @@
       "text": "兵器场内风声骤然变冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -979,7 +1094,8 @@
       "text": "这一次，它没有立刻攻来，而是摆出了一个极简的架势。剑尖低垂，肩沉，膝屈，所有力量都压在脚下。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -987,7 +1103,8 @@
       "text": "陆沉渊眼神微凝。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -997,7 +1114,8 @@
       "text": "这一剑，不能躲。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1005,7 +1123,8 @@
       "text": "因为剑魂的势已经锁住他的退路。只要他退，下一剑便会追入中线，直接破开他的防守。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1013,7 +1132,8 @@
       "text": "剑魂道：“接住，便认主。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1021,7 +1141,8 @@
       "text": "陆沉渊握紧断剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1031,7 +1152,8 @@
       "text": "剑魂一步踏出。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1039,7 +1161,8 @@
       "text": "泥地炸开。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1047,7 +1170,8 @@
       "text": "长剑由下而上，像从地底拔出的寒铁，斩向陆沉渊胸腹。没有光，没有雷，没有玄虚异象，只是一剑，带着无数次战场厮杀磨出来的决断。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1057,7 +1181,8 @@
       "text": "陆沉渊在这一瞬想起前世。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1067,7 +1192,8 @@
       "text": "想起自己被人逼到绝路，想起那些冷眼旁观的人，想起背后那只看不见的手如何一步步抽走他的命数。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1075,7 +1201,8 @@
       "text": "他重生，不是为了再躲一次。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1083,7 +1210,8 @@
       "text": "玄骨震鸣。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1091,7 +1219,8 @@
       "text": "体内脉力全部压入右臂。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1099,7 +1228,8 @@
       "text": "断剑没有迎向剑锋，而是先向下压，借对方上斩之势，让两剑贴合。紧接着，他腕骨一转，断剑沿着对方剑身滑到剑格，借力入身，肩、肘、腕、指一线贯通。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1107,7 +1237,8 @@
       "text": "“借你一剑，还你一剑。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1115,7 +1246,8 @@
       "text": "陆沉渊低喝。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1125,7 +1257,8 @@
       "text": "断剑横切。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1133,7 +1266,8 @@
       "text": "这一剑没有完整剑身，却有完整剑意。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1141,7 +1275,8 @@
       "text": "短，便贴身。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1149,7 +1284,8 @@
       "text": "断，便夺线。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1157,7 +1293,8 @@
       "text": "残，便更狠。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1165,7 +1302,8 @@
       "text": "铛！",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1173,7 +1311,8 @@
       "text": "剑魂手中的长剑被切成两截。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1181,7 +1320,8 @@
       "text": "模糊影子胸口裂开一道赤痕，整个人向后退去，最终停在兵器场中央。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1189,7 +1329,8 @@
       "text": "四周残兵同时震鸣。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1197,7 +1338,8 @@
       "text": "陆沉渊站在原地，右臂微颤，血从指缝滴落，脸色却冷静如初。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1207,7 +1349,8 @@
       "text": "剑魂低头看着胸口裂痕，许久之后，发出一声低哑笑声。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1215,7 +1358,8 @@
       "text": "“好。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1223,7 +1367,8 @@
       "text": "兵器场开始崩散。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1232,6 +1377,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1242,6 +1388,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1250,6 +1397,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1258,6 +1406,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1265,7 +1414,8 @@
       "text": "系统提示随之响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1273,7 +1423,8 @@
       "text": "【剑魂试锋完成。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1281,7 +1432,8 @@
       "text": "【宿主以玄骨承压、万象借势破残缺剑魂杀招，获得显圣值+120。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1289,7 +1441,8 @@
       "text": "【奖励发放：玄烬残剑。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1297,7 +1450,8 @@
       "text": "【玄烬残剑：残缺剑魂寄宿之兵，断而不死，遇势重燃。可随宿主战意短暂凝出玄烬锋影。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1305,7 +1459,8 @@
       "text": "陆沉渊伸手握住剑柄。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1315,7 +1470,8 @@
       "text": "这一次，断剑不再沉得像死铁，而是像一名沉默的老兵，虽伤痕累累，却愿意再上战场。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1323,7 +1479,8 @@
       "text": "他挥剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1331,7 +1488,8 @@
       "text": "一道半尺暗红锋影在断口处亮起，又迅速熄灭。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1339,7 +1497,8 @@
       "text": "陆沉渊满意地点头。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1349,7 +1508,8 @@
       "text": "有了这把剑，七日晋升外门，便更稳了。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1357,7 +1517,8 @@
       "text": "就在此时，屋外传来脚步声。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1365,7 +1526,8 @@
       "text": "胖管事的声音隔着院墙响起：“明日卯时，所有杂役去废矿搬石。陆沉渊，你也去。迟一息，扣十点贡献！”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1375,7 +1537,8 @@
       "text": "陆沉渊没有回应。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1385,7 +1548,8 @@
       "text": "扣贡献？",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1393,7 +1557,8 @@
       "text": "他现在最不缺的，就是贡献。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1401,7 +1566,8 @@
       "text": "真正要算的，是赵岳和叶寒借杂役院压他的账。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1409,7 +1575,8 @@
       "text": "他把玄烬残剑收在床侧，准备调息。可剑身忽然轻颤，残缺剑魂的声音在他脑海中响起，比试锋时低了许多。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1417,7 +1584,8 @@
       "text": "“陆沉渊。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1427,7 +1595,8 @@
       "text": "“何事？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1435,7 +1604,8 @@
       "text": "“你方才说前世。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1443,7 +1613,8 @@
       "text": "陆沉渊眼神一冷：“你能听懂？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1453,7 +1624,8 @@
       "text": "剑魂沉默片刻。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1461,7 +1633,8 @@
       "text": "“我残了很多年，记不全事。但你的血里，有一种被夺过命数的味道。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1469,7 +1642,8 @@
       "text": "陆沉渊握剑的手缓缓收紧。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1479,7 +1653,8 @@
       "text": "“说清楚。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1487,7 +1662,8 @@
       "text": "断剑赤纹微亮，剑魂声音沙哑，像从很远的灰烬里传来。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1495,7 +1671,8 @@
       "text": "“我见过那种味道。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1503,7 +1680,8 @@
       "text": "“也见过一个人，身上带着同样的因果痕。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1511,7 +1689,8 @@
       "text": "陆沉渊眸中寒意骤起。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1521,7 +1700,8 @@
       "text": "“谁？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1529,7 +1709,8 @@
       "text": "剑魂停了许久，才低声道：",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1537,7 +1718,8 @@
       "text": "“那个害过你前世的人。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     }
   ]

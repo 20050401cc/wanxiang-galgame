@@ -9,7 +9,8 @@
       "text": "剑台上的风还没有散。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "许青锋被人抬下去时，右手仍在发抖。他不是被废了根基，却被陆沉渊一剑震散了剑势。对剑修而言，这比皮肉伤更难受。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -27,7 +29,8 @@
       "text": "台下弟子看着陆沉渊，眼神已经从看热闹变成了看异数。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -38,6 +41,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -46,6 +50,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -54,6 +59,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -62,6 +68,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -70,6 +77,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -80,6 +88,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -87,7 +96,8 @@
       "text": "另一个紫衣长老摇头，“他现在锋芒太露，最该入内门静修三年。给他功法、丹药、师承，把底子补上，再谈清账。”",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -96,6 +106,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -104,6 +115,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -112,6 +124,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -120,6 +133,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -130,6 +144,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -138,6 +153,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -148,6 +164,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -158,6 +175,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -166,6 +184,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -174,6 +193,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -182,6 +202,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -190,6 +211,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -198,6 +220,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -206,6 +229,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -214,6 +238,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -224,6 +249,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -232,6 +258,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -240,6 +267,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -248,6 +276,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -258,6 +287,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -266,6 +296,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -276,6 +307,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -284,6 +316,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -294,6 +327,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -302,6 +336,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -310,6 +345,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -318,6 +354,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -326,6 +363,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -334,6 +372,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -342,6 +381,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -352,6 +392,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -360,6 +401,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -368,6 +410,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -377,7 +420,8 @@
       "text": "“意味着旧账继续算。”",
       "kind": "dialogue",
       "speaker": "长老",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -385,7 +429,8 @@
       "text": "观战台上，黑袍长老忽然笑出声。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -393,7 +438,8 @@
       "text": "“好，好一个旧账继续算！”",
       "kind": "dialogue",
       "speaker": "长老",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -401,7 +447,8 @@
       "text": "白眉长老却皱眉，“陆沉渊，你莫要一时意气。韩长老虽与叶寒有师承关系，但入他门下，确可让你少走许多弯路。”",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -411,7 +458,8 @@
       "text": "陆沉渊看向白眉长老，语气仍然平稳，“多谢长老好意。但我这一世走的，不是少走弯路的路。”",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -421,7 +469,8 @@
       "text": "他话音落下，玄烬残剑忽然轻轻震动。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -429,7 +478,8 @@
       "text": "远处观战台后的山影之中，一座几乎被云雾遮住的孤峰传来一声钟鸣。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -437,7 +487,8 @@
       "text": "咚。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -445,7 +496,8 @@
       "text": "声音不大，却压过剑台所有议论。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -453,7 +505,8 @@
       "text": "几位长老同时变色。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -461,7 +514,8 @@
       "text": "“藏剑峰？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -469,7 +523,8 @@
       "text": "“那座峰不是二十年没有收人了吗？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -477,7 +532,8 @@
       "text": "“谁敲的钟？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -485,7 +541,8 @@
       "text": "陆沉渊也抬头。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -495,7 +552,8 @@
       "text": "在他眼底，系统提示浮现。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -503,7 +561,8 @@
       "text": "【玄烬残剑触发宗门旧峰响应。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -511,7 +570,8 @@
       "text": "【检测到藏剑峰残存传承权限。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -519,7 +579,8 @@
       "text": "【提示：藏剑峰曾收录玄烬残剑来历残档，持剑者可申请试剑。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -527,7 +588,8 @@
       "text": "【选择支线：入剑堂、入戒律堂、入韩长老门下、入藏剑峰。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -535,7 +597,8 @@
       "text": "【警告：藏剑峰资源贫瘠，现存弟子稀少，宗门话语权低。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -543,7 +606,8 @@
       "text": "【隐藏收益：藏剑峰旧档、试剑令、独立查账权限。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -551,7 +615,8 @@
       "text": "陆沉渊看到最后一行，眼神微动。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -561,7 +626,8 @@
       "text": "独立查账权限。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -569,7 +635,8 @@
       "text": "这比剑池资格更重要。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -577,7 +644,8 @@
       "text": "韩长老顺着他的目光看向远处孤峰，淡淡道：“藏剑峰早已衰落。峰主多年不问宗务，弟子不过三五人，连月供都常被内务堂拖欠。陆沉渊，你若入那里，今日这些长老给你的东西，全都没有。”",
       "kind": "dialogue",
       "speaker": "长老",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -587,7 +655,8 @@
       "text": "“有账可查吗？”",
       "kind": "dialogue",
       "speaker": "长老",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -595,7 +664,8 @@
       "text": "韩长老眉头一皱。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -603,7 +673,8 @@
       "text": "陆沉渊重复道：“藏剑峰，有账可查吗？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -614,6 +685,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -622,6 +694,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -632,6 +705,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -640,6 +714,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -648,6 +723,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -656,6 +732,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -664,6 +741,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -672,6 +750,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -680,6 +759,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -688,6 +768,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -698,6 +779,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -706,6 +788,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -714,6 +797,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -722,6 +806,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -730,6 +815,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -740,6 +826,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -748,6 +835,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -756,6 +844,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -764,6 +853,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -772,6 +862,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -780,6 +871,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -788,6 +880,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -796,6 +889,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -804,6 +898,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -812,6 +907,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -820,6 +916,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -828,6 +925,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -836,6 +934,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -844,6 +943,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -852,6 +952,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -860,6 +961,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -868,6 +970,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -878,6 +981,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -886,6 +990,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -896,6 +1001,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -904,6 +1010,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -913,7 +1020,8 @@
       "text": "“我缺一处能查旧账的地方。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -921,7 +1029,8 @@
       "text": "莫老怔了一下，随即笑得更响，“好。藏剑峰别的没有，旧账最多。”",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -929,7 +1038,8 @@
       "text": "韩长老看着这一幕，眼底寒意一闪而逝。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -937,7 +1047,8 @@
       "text": "“陆沉渊，路是你自己选的。”",
       "kind": "dialogue",
       "speaker": "长老",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -947,7 +1058,8 @@
       "text": "陆沉渊点头。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -957,7 +1069,8 @@
       "text": "“账也是你们自己欠的。”",
       "kind": "dialogue",
       "speaker": "长老",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -965,7 +1078,8 @@
       "text": "这一句话落下，韩长老转身离去。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -973,7 +1087,8 @@
       "text": "赵岳站在人群里，只觉背后发冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -981,7 +1096,8 @@
       "text": "他原本以为韩长老出面，陆沉渊必然会被收编。没想到陆沉渊宁肯去冷门藏剑峰，也不肯让账到此为止。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -991,7 +1107,8 @@
       "text": "而更让他不安的是，那枚试剑令。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -999,7 +1116,8 @@
       "text": "试剑令一出，陆沉渊便有了短暂调阅旧档的权限。贡献殿钥印、杂役院私扣、剑台废人，任何一件往上追，都可能追到他头上。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1009,7 +1127,8 @@
       "text": "赵岳转身想走。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1017,7 +1136,8 @@
       "text": "陆沉渊却忽然开口。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1027,7 +1147,8 @@
       "text": "“赵岳执事。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1035,7 +1156,8 @@
       "text": "赵岳脚步一僵。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1043,7 +1165,8 @@
       "text": "所有人都看向他。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1051,7 +1174,8 @@
       "text": "陆沉渊站在剑台上，手中试剑令微微发光。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1061,7 +1185,8 @@
       "text": "“明日，我会去藏剑峰试剑。后日，我会去戒律堂递第一份账。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1069,7 +1194,8 @@
       "text": "赵岳脸色发白，“你什么意思？”",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1077,7 +1203,8 @@
       "text": "陆沉渊道：“意思是你今晚最好把能藏的账藏好。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1087,7 +1214,8 @@
       "text": "台下哗然。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1095,7 +1223,8 @@
       "text": "赵岳怒极，“陆沉渊，你敢威胁执事？”",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1105,7 +1234,8 @@
       "text": "“不是威胁。”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1113,7 +1243,8 @@
       "text": "陆沉渊将玄烬残剑归鞘，转身走下剑台。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1123,7 +1254,8 @@
       "text": "“是通知。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1131,7 +1263,8 @@
       "text": "系统提示在识海中响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1139,7 +1272,8 @@
       "text": "【选择完成：藏剑峰。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1147,7 +1281,8 @@
       "text": "【获得：藏剑峰试剑令。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1155,7 +1290,8 @@
       "text": "【获得：旧档调阅权限一次。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1163,7 +1299,8 @@
       "text": "【触发后续任务：宗规审判。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1171,7 +1308,8 @@
       "text": "【任务要求：在七日内查明赵岳至少一条违规压迫链，并于戒律堂公开反告。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1179,7 +1317,8 @@
       "text": "【奖励：戒律豁免令、因果点五十、震惊值按公开影响结算。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1187,7 +1326,8 @@
       "text": "陆沉渊抬头，看向云雾中的藏剑峰。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1197,7 +1337,8 @@
       "text": "山道荒凉，剑鸣低沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1205,7 +1346,8 @@
       "text": "那里不是坦途。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1213,7 +1355,8 @@
       "text": "可坦途上站满了别人安排好的人。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1221,7 +1364,8 @@
       "text": "他这一世要走的路，必须自己劈开。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     }
   ]

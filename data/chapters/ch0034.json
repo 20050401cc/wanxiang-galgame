@@ -10,6 +10,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -18,6 +19,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -26,6 +28,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -36,6 +39,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -44,6 +48,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -52,6 +57,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -60,6 +66,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -70,6 +77,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -78,6 +86,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -85,7 +94,8 @@
       "text": "前世碎片里，那片尸山血海的源头。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -93,7 +103,8 @@
       "text": "陆沉渊没有急着踏进去。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -103,7 +114,8 @@
       "text": "他站在石碑前，取出地图残页。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -111,7 +123,8 @@
       "text": "残页自行燃起赤火，火焰没有烧毁纸张，而是将其中隐藏的线条全部逼出。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -120,6 +133,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -128,6 +142,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -136,6 +151,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -146,6 +162,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -154,6 +171,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -162,6 +180,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -170,6 +189,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -178,6 +198,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -186,6 +207,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -194,6 +216,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -202,6 +225,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -209,7 +233,8 @@
       "text": "系统提示浮现。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -217,7 +242,8 @@
       "text": "【检测到敌对势场：禁区围猎。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -225,7 +251,8 @@
       "text": "【参与势力：秦氏暗线、外宗小队、宗内同门暗桩。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -233,7 +260,8 @@
       "text": "【当前敌方认知：宿主已获古葬传承，身怀秦氏令牌、地图残页、玄烬残剑。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -241,7 +269,8 @@
       "text": "【可借势方向：贪念、误判、禁区威压、古棺传承显圣。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -249,7 +278,8 @@
       "text": "陆沉渊收起残页。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -259,7 +289,8 @@
       "text": "“贪念最容易用。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -267,7 +298,8 @@
       "text": "他抬手，故意撤去一道遮息符。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -275,7 +307,8 @@
       "text": "玄烬残剑的气息顿时泄出一线。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -283,7 +316,8 @@
       "text": "黑金剑光冲天而起，虽只一瞬，却足够让所有埋伏者看见。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -291,7 +325,8 @@
       "text": "东面山坡上，一名秦氏随从猛地抬头。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -299,7 +334,8 @@
       "text": "“在那里！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -307,7 +343,8 @@
       "text": "他身后，秦无极负手而立，白衣不染尘，眉心有一道淡淡赤纹。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -316,6 +353,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -323,7 +361,8 @@
       "text": "“古葬传承被他拿了？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -331,7 +370,8 @@
       "text": "“令牌有裂痕回传，应当无误。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -339,7 +379,8 @@
       "text": "秦无极微微摇头。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -347,7 +388,8 @@
       "text": "“古葬传承不是谁拿到就是谁的。赤月禁区会替我们先剥他一层皮。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -355,7 +397,8 @@
       "text": "他语气平稳，可指节却轻轻摩挲着袖中一截黑金剑尖。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -363,7 +406,8 @@
       "text": "那剑尖原本毫无反应，此刻却在发烫。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -371,7 +415,8 @@
       "text": "秦无极眼底闪过一抹阴沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -379,7 +424,8 @@
       "text": "玄烬残剑主体，竟然真在陆沉渊手里。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -389,7 +435,8 @@
       "text": "另一侧，南面沙丘后，三名外宗修士也看见了剑光。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -397,7 +444,8 @@
       "text": "为首之人身材高瘦，背负双刀，修为已至凝脉初期。他舔了舔嘴唇，低笑道：“秦无极说那小子刚入凝脉，手里却有秘境传承。诸位，这买卖不亏。”",
       "kind": "dialogue",
       "speaker": "女子",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -405,7 +453,8 @@
       "text": "旁边女子皱眉：“秦无极的话能信几分？”",
       "kind": "dialogue",
       "speaker": "女子",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -413,7 +462,8 @@
       "text": "“信几分不重要。”高瘦修士道，“传承是真的，剑光是真的。他若强，我们等秦无极先上；他若弱，我们先割肉。”",
       "kind": "dialogue",
       "speaker": "女子",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -421,7 +471,8 @@
       "text": "北面，另一队外宗修士也在逼近。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -429,7 +480,8 @@
       "text": "而裂道出口处，四名同门弟子悄然封住退路。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -437,7 +489,8 @@
       "text": "其中一人低声道：“真要对陆沉渊下手？他最近风头不小，若活着出去……”",
       "kind": "dialogue",
       "speaker": "弟子",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -448,6 +501,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -458,6 +512,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -466,6 +521,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -476,6 +532,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -484,6 +541,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -492,6 +550,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -502,6 +561,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -509,7 +569,8 @@
       "text": "那冷笑之人强撑镇定：“陆沉渊，你少虚张声势！交出古葬传承和秦氏令牌，我们还能给你留个全尸。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -519,7 +580,8 @@
       "text": "陆沉渊没有回答。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -529,7 +591,8 @@
       "text": "他只是抬起秦氏令牌，指尖一弹。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -537,7 +600,8 @@
       "text": "令牌中藏着的传讯玉片亮起，先前那段声音清晰传出。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -546,6 +610,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -556,6 +621,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -564,6 +630,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -574,6 +641,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -582,6 +650,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -589,7 +658,8 @@
       "text": "系统提示响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -597,7 +667,8 @@
       "text": "【同门暗桩士气动摇。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -605,7 +676,8 @@
       "text": "【获得震惊值：320。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -613,7 +685,8 @@
       "text": "【可借势：离间成功，消耗显圣值扩大传音范围。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -621,7 +694,8 @@
       "text": "陆沉渊心念一动。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -632,6 +706,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -640,6 +715,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -648,6 +724,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -656,6 +733,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -664,6 +742,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -672,6 +751,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -680,6 +760,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -688,6 +769,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -695,7 +777,8 @@
       "text": "“诸位，陆沉渊所得之物关系赤月核心秘藏。他现在故意乱人心神，只为拖延时间。谁先擒下他，古葬传承可拓印一份，秦氏另赠凝脉丹三枚。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -705,7 +788,8 @@
       "text": "凝脉丹三字一出，外围众人呼吸都重了。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -713,7 +797,8 @@
       "text": "陆沉渊笑了。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -723,7 +808,8 @@
       "text": "“秦无极，你比前世更会开空头价。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -731,7 +817,8 @@
       "text": "秦无极目光一顿。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -739,7 +826,8 @@
       "text": "“前世？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -747,7 +835,8 @@
       "text": "陆沉渊没有解释。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -757,7 +846,8 @@
       "text": "他要的就是这一瞬间的破绽。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -766,6 +856,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -774,6 +865,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -782,6 +874,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -790,6 +883,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -798,6 +892,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -806,6 +901,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -815,7 +911,8 @@
       "text": "【触发显圣场景：古棺传承显圣。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -823,7 +920,8 @@
       "text": "【消耗显圣值：400。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -831,7 +929,8 @@
       "text": "【敌方误判加深。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -839,7 +938,8 @@
       "text": "【获得震惊值：1800。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -847,7 +947,8 @@
       "text": "高瘦外宗修士瞳孔收缩。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -856,6 +957,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -863,7 +965,8 @@
       "text": "“秦无极，你不是说他刚得传承，无法掌控吗？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -871,7 +974,8 @@
       "text": "秦无极眼神终于冷了下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -879,7 +983,8 @@
       "text": "“动手。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -887,7 +992,8 @@
       "text": "他不再等待。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -895,7 +1001,8 @@
       "text": "袖中剑尖飞出，化作一道黑金寒芒，直取陆沉渊眉心。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -905,7 +1012,8 @@
       "text": "那剑尖一出，玄烬残剑竟传来一阵刺痛般的震鸣。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -913,7 +1021,8 @@
       "text": "陆沉渊眼中寒意骤盛。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -923,7 +1032,8 @@
       "text": "前世，就是这一截剑尖洞穿了他的肩胛，断了他的退路。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -931,7 +1041,8 @@
       "text": "如今再见，倒像旧账自己送上门。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -939,7 +1050,8 @@
       "text": "他不退反进，残剑横斩。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -947,7 +1059,8 @@
       "text": "“玄烬葬月式。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -955,7 +1068,8 @@
       "text": "没有惊天剑光，也没有繁复招式。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -963,7 +1077,8 @@
       "text": "只是一道压缩到极致的黑线，从剑锋掠出。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -971,7 +1086,8 @@
       "text": "黑线与剑尖相撞。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -979,7 +1095,8 @@
       "text": "咔。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -987,7 +1104,8 @@
       "text": "清脆裂声传遍四方。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -995,7 +1113,8 @@
       "text": "秦无极脸色第一次变了。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1003,7 +1122,8 @@
       "text": "那截剑尖没有碎，却被斩得倒飞而回，表面多出一道深深裂纹。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1011,7 +1131,8 @@
       "text": "更可怕的是，剑尖上附着的赤色灵纹被这一剑斩灭大半，秦无极与剑尖之间的联系瞬间迟滞。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1019,7 +1140,8 @@
       "text": "【玄烬残剑压制失落剑尖。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1027,7 +1149,8 @@
       "text": "【斩断敌方一处后手。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1035,7 +1158,8 @@
       "text": "【获得因果点：1。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1043,7 +1167,8 @@
       "text": "陆沉渊脚步不停，左手抬起，秦氏令牌悬空炸开。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1053,7 +1178,8 @@
       "text": "令牌碎片化作十七道赤光，分别射向四周地面。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1061,7 +1187,8 @@
       "text": "这是古葬入口处留下的阵势残纹。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1070,6 +1197,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1078,6 +1206,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1086,6 +1215,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1094,6 +1224,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1102,6 +1233,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1110,6 +1242,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1118,6 +1251,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1126,6 +1260,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1134,6 +1269,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1144,6 +1280,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1152,6 +1289,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1160,6 +1298,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1168,6 +1307,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1178,6 +1318,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1186,6 +1327,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1194,6 +1336,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1202,6 +1345,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1211,7 +1355,8 @@
       "text": "【敌方合围结构破裂。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1219,7 +1364,8 @@
       "text": "【可借势：互疑、阵势反压、禁区威慑。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1227,7 +1373,8 @@
       "text": "【建议消耗因果点强化反打节点。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1235,7 +1382,8 @@
       "text": "“消耗。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1243,7 +1391,8 @@
       "text": "【消耗因果点：2。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1251,7 +1400,8 @@
       "text": "【借势完成：围猎反噬。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1260,6 +1410,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1268,6 +1419,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1276,6 +1428,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1286,6 +1439,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1294,6 +1448,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1302,6 +1457,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1312,6 +1468,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1320,6 +1477,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1328,6 +1486,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1336,6 +1495,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1344,6 +1504,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1352,6 +1513,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1360,6 +1522,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1370,6 +1533,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1378,6 +1542,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1386,6 +1551,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1393,7 +1559,8 @@
       "text": "因为这些暗线，是他经营许久的秘境布局。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1401,7 +1568,8 @@
       "text": "如今被陆沉渊当众拆掉，比杀几个人更让他肉痛。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1411,7 +1579,8 @@
       "text": "“陆沉渊！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1421,7 +1590,8 @@
       "text": "秦无极终于失了从容，掌中赤纹凝成一轮弯月，朝陆沉渊背心斩来。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1431,7 +1601,8 @@
       "text": "凝脉层次的威压爆发，周围碎石尽成齑粉。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1439,7 +1610,8 @@
       "text": "陆沉渊没有硬接。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1449,7 +1621,8 @@
       "text": "他侧身让过弯月，反手将一名正欲偷袭的外宗弟子踹向赤线边缘。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1457,7 +1630,8 @@
       "text": "那弟子吓得魂飞魄散，慌忙挥刀自救，刀芒却正好撞上秦无极的弯月余波。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1465,7 +1639,8 @@
       "text": "轰！",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1473,7 +1648,8 @@
       "text": "两股力量炸开。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1481,7 +1657,8 @@
       "text": "外宗弟子吐血倒飞，高瘦修士眼睛立刻红了。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1489,7 +1666,8 @@
       "text": "“秦无极，你连我们的人也杀？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1497,7 +1675,8 @@
       "text": "秦无极声音森寒：“他自己挡路。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1505,7 +1684,8 @@
       "text": "“好一个挡路！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1513,7 +1693,8 @@
       "text": "高瘦修士本就不是善类，见退路被封、契约被坑、同伴被伤，哪里还肯继续当刀。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1521,7 +1702,8 @@
       "text": "他双刀一震，竟转身朝秦氏随从杀去。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1529,7 +1711,8 @@
       "text": "局面彻底乱了。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1538,6 +1721,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1548,6 +1732,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1558,6 +1743,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1566,6 +1752,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1574,6 +1761,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1582,6 +1770,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1590,6 +1779,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1598,6 +1788,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1606,6 +1797,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1614,6 +1806,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1624,6 +1817,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1632,6 +1826,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1640,6 +1835,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1648,6 +1844,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1656,6 +1853,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1664,6 +1862,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1672,6 +1871,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1682,6 +1882,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1690,6 +1891,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1700,6 +1902,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1708,6 +1911,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1718,6 +1922,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1726,6 +1931,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1734,6 +1940,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1742,6 +1949,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1750,6 +1958,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1758,6 +1967,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1765,7 +1975,8 @@
       "text": "【禁区围猎反打成功。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1773,7 +1984,8 @@
       "text": "【获得震惊值：3600。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1781,7 +1993,8 @@
       "text": "【获得显圣值：1200。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1789,7 +2002,8 @@
       "text": "【获得因果点：4。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1797,7 +2011,8 @@
       "text": "【敌方围猎声势已转化为宿主显圣声势。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1805,7 +2020,8 @@
       "text": "陆沉渊没有沉迷提示。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1815,7 +2031,8 @@
       "text": "他盯着秦无极。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1823,7 +2040,8 @@
       "text": "所有人里，只有秦无极还站着。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1831,7 +2049,8 @@
       "text": "对方身前悬着那截裂纹剑尖，硬生生挡住了围阵反噬。虽衣袖破裂，气息紊乱，却仍未伤到根基。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1839,7 +2058,8 @@
       "text": "不愧是前世能夺走赤月机缘的人。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1847,7 +2067,8 @@
       "text": "难杀。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1855,7 +2076,8 @@
       "text": "但越难杀，越说明值得杀。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1863,7 +2085,8 @@
       "text": "秦无极缓缓抬手，按住剑尖。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1871,7 +2094,8 @@
       "text": "“陆沉渊，今日之局，是我低估你了。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1881,7 +2105,8 @@
       "text": "陆沉渊道：“你不是低估我，你是高估了自己布的局。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1891,7 +2116,8 @@
       "text": "秦无极冷冷一笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1900,6 +2126,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1908,6 +2135,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1916,6 +2144,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1924,6 +2153,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1932,6 +2162,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1940,6 +2171,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1948,6 +2180,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1956,6 +2189,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1966,6 +2200,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1974,6 +2209,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1982,6 +2218,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1990,6 +2227,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2000,6 +2238,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2008,6 +2247,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2016,6 +2256,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2024,6 +2265,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2032,6 +2274,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2039,7 +2282,8 @@
       "text": "古棺传承与石碑剑痕共鸣，硬生生将扩大中的缝隙压回三尺。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2047,7 +2291,8 @@
       "text": "赤色锁链撞在剑光上，发出刺耳摩擦声，却一时无法越界。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2055,7 +2300,8 @@
       "text": "陆沉渊脸色微白。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2065,7 +2311,8 @@
       "text": "这一压，消耗极大。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2073,7 +2320,8 @@
       "text": "但效果足够。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2082,6 +2330,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2090,6 +2339,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2098,6 +2348,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2108,6 +2359,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2116,6 +2368,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2124,6 +2377,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2132,6 +2386,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2141,7 +2396,8 @@
       "text": "系统结算声再次响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -2149,7 +2405,8 @@
       "text": "【本次事件结算：禁区围猎。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -2157,7 +2414,8 @@
       "text": "【宿主以古棺传承为引，借敌方贪念成局，借禁区威压破局。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -2165,7 +2423,8 @@
       "text": "【获得震惊值：总计5720。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -2173,7 +2432,8 @@
       "text": "【获得显圣值：总计1800。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -2181,7 +2441,8 @@
       "text": "【获得因果点：总计5。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -2189,7 +2450,8 @@
       "text": "【新增可追踪因果：秦无极失落剑尖、赤月禁区核心剑槽、陆镇南旧年线索。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -2197,7 +2459,8 @@
       "text": "陆沉渊看到最后一条，眼神微凝。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2207,7 +2470,8 @@
       "text": "陆镇南？",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2216,6 +2480,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2224,6 +2489,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2232,6 +2498,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2240,6 +2507,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2248,6 +2516,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2255,7 +2524,8 @@
       "text": "古棺传承、禁区石碑、玄烬残剑、陆沉渊一人反压秦无极围猎。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2265,7 +2535,8 @@
       "text": "这些消息会变成新的风暴。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2273,7 +2544,8 @@
       "text": "而陆沉渊要的，正是风暴。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2283,7 +2555,8 @@
       "text": "他握紧残剑，踏过石碑。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2292,6 +2565,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2300,6 +2574,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2308,6 +2583,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2318,6 +2594,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "ancient_battlefield",
+      "overlay": "",
       "characters": []
     }
   ]

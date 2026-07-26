@@ -10,6 +10,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -18,6 +19,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -28,6 +30,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -38,6 +41,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -46,6 +50,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -54,6 +59,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -64,6 +70,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -72,6 +79,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -80,6 +88,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -90,6 +99,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -98,6 +108,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -106,6 +117,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -114,6 +126,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -122,6 +135,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -132,6 +146,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -140,6 +155,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -148,6 +164,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -158,6 +175,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -166,6 +184,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -174,6 +193,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -184,6 +204,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -192,6 +213,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -202,6 +224,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -210,6 +233,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -217,7 +241,8 @@
       "text": "祠堂深处，供奉的主脉祖牌忽然齐齐震颤。灰尘簌簌落下，一缕缕沉寂多年的青金残光自梁柱、地砖、香案中浮起，像是古老血脉被唤醒。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -225,7 +250,8 @@
       "text": "那两名族卫刚踏上门槛，膝盖猛地一软，竟当场跪了下去。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -233,7 +259,8 @@
       "text": "咚！咚！",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -241,7 +268,8 @@
       "text": "额头磕在青石上，声音清脆。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -249,7 +277,8 @@
       "text": "全场一寂。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -258,6 +287,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -268,6 +298,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -278,6 +309,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -286,6 +318,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -296,6 +329,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -303,7 +337,8 @@
       "text": "陆家虽已不如当年，可祖祠规矩仍是根。尤其主脉旧规，平日没人提，一旦拿出来，谁也不敢当着祖牌硬踩。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -312,6 +347,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -322,6 +358,7 @@
       "kind": "dialogue",
       "speaker": "族老",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -330,6 +367,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -340,6 +378,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -348,6 +387,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -356,6 +396,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -367,6 +408,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -375,6 +417,7 @@
       "kind": "dialogue",
       "speaker": "族老",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -383,6 +426,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -393,6 +437,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -403,6 +448,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -411,6 +457,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -421,6 +468,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -431,6 +479,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -441,6 +490,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -451,6 +501,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -458,7 +509,8 @@
       "text": "那不是完整影像，而是骨镜残留的因果碎影。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -467,6 +519,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -474,7 +527,8 @@
       "text": "“陆镇南……血脉印……遮蔽镇天玄骨……”",
       "kind": "dialogue",
       "speaker": "族老",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -482,7 +536,8 @@
       "text": "紧接着，黑烟从他喉间钻出。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -490,7 +545,8 @@
       "text": "陆明岳双目凸起，身体僵硬，像被一只看不见的手掐住。随后，他喉下黑芒一闪，整个人轰然倒地。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -498,7 +554,8 @@
       "text": "残影散去。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -506,7 +563,8 @@
       "text": "祠堂外的风似乎都停了。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -514,7 +572,8 @@
       "text": "不少族卫脸色发白。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -522,7 +581,8 @@
       "text": "他们看清了。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -530,7 +590,8 @@
       "text": "陆沉渊没有出手。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -541,6 +602,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -549,6 +611,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -559,6 +622,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -569,6 +633,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -577,6 +642,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -585,6 +651,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -593,6 +660,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -603,6 +671,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -611,6 +680,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -619,6 +689,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -627,6 +698,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -635,6 +707,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -645,6 +718,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -655,6 +729,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -665,6 +740,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -675,6 +751,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -683,6 +760,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -693,6 +771,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -701,6 +780,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -709,6 +789,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -719,6 +800,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -729,6 +811,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -737,6 +820,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -745,6 +829,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -753,6 +838,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -763,6 +849,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -774,6 +861,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -784,6 +872,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -794,6 +883,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -802,6 +892,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -810,6 +901,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -818,6 +910,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -826,6 +919,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -834,6 +928,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -842,6 +937,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -850,6 +946,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -860,6 +957,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -870,6 +968,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -878,6 +977,7 @@
       "kind": "dialogue",
       "speaker": "族老",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -886,6 +986,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -896,6 +997,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -906,6 +1008,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -914,6 +1017,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -924,6 +1028,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -934,6 +1039,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -942,6 +1048,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -950,6 +1057,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -958,6 +1066,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -968,6 +1077,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -976,6 +1086,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -987,6 +1098,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -997,6 +1109,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1007,6 +1120,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1015,6 +1129,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1025,6 +1140,7 @@
       "kind": "dialogue",
       "speaker": "执事",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1033,6 +1149,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1041,6 +1158,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1049,6 +1167,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -1060,6 +1179,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1068,6 +1188,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1078,6 +1199,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1088,6 +1210,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1096,6 +1219,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1103,7 +1227,8 @@
       "text": "钉身乌黑，表面有一圈圈药蚀纹路，散发着淡淡腥甜气味。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1112,6 +1237,7 @@
       "kind": "dialogue",
       "speaker": "执事",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1120,6 +1246,7 @@
       "kind": "dialogue",
       "speaker": "老者",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1128,6 +1255,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1136,6 +1264,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1146,6 +1275,7 @@
       "kind": "dialogue",
       "speaker": "执事",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1154,6 +1284,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1162,6 +1293,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1172,6 +1304,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1182,6 +1315,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1191,7 +1325,8 @@
       "text": "“看来你不知道。”陆沉渊伸手从白布边缘轻轻一拈，没有碰钉身，只嗅了嗅那股腥甜味，“钉身有爆血丹残味，钉尾有寒铁药蚀纹。此物不是普通毒钉，需以药阁火炉温养，至少七日。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1201,7 +1336,8 @@
       "text": "白须执事惊讶：“你识得？”",
       "kind": "dialogue",
       "speaker": "陆承远",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1209,7 +1345,8 @@
       "text": "陆沉渊淡淡道：“略懂。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1219,7 +1356,8 @@
       "text": "前世他被人追杀三万里，见过的毒器比陆家库房里的药材还多。这种黑钉手法粗糙，但对青岚城这种地方已算阴狠。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1227,7 +1365,8 @@
       "text": "系统光幕也在他眼底浮现。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1235,7 +1374,8 @@
       "text": "【检测到残缺因果物：蚀脉黑钉】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1243,7 +1383,8 @@
       "text": "【来源：药毒混炼，账册可追溯】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1251,7 +1392,8 @@
       "text": "【可借势：祖祠血案、主脉残势、族规审断】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1259,7 +1401,8 @@
       "text": "【建议消耗显圣值：10，强化证物威慑】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1267,7 +1410,8 @@
       "text": "陆沉渊没有立刻使用。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1277,7 +1421,8 @@
       "text": "显圣值珍贵，要用在刀刃上。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1285,7 +1430,8 @@
       "text": "他先问：“药阁近日可有寒铁药蚀炉启用记录？”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1293,7 +1439,8 @@
       "text": "白须执事皱眉：“药阁火炉启用，按例需入账。”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1302,6 +1449,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -1312,7 +1460,8 @@
       "text": "陆承远眼中闪过一抹慌乱，但很快压下：“药阁账册岂是你想查就查？你一个被废之人，有什么资格？”",
       "kind": "dialogue",
       "speaker": "陆承远",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1322,7 +1471,8 @@
       "text": "陆沉渊举起骨镜。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1333,6 +1483,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1341,6 +1492,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1349,6 +1501,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1357,6 +1510,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1365,6 +1519,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1375,6 +1530,7 @@
       "kind": "dialogue",
       "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1383,6 +1539,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1393,6 +1550,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1403,6 +1561,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1413,6 +1572,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1421,6 +1581,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1428,7 +1589,8 @@
       "text": "【消耗显圣值10】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -1436,7 +1598,8 @@
       "text": "【借祖祠主脉残势，显化族规威压】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -1444,7 +1607,8 @@
       "text": "轰！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1452,7 +1616,8 @@
       "text": "青金光纹自祠堂门槛爆开，像一道无形墙壁横推而出。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1461,6 +1626,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -1472,6 +1638,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1480,6 +1647,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1489,7 +1657,8 @@
       "text": "系统提示随之跳出。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1497,7 +1666,8 @@
       "text": "【族卫震惊，震惊值+32】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1505,7 +1675,8 @@
       "text": "【旁支执事震惊，震惊值+18】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1513,7 +1684,8 @@
       "text": "【陆承远心神失衡，震惊值+25】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1523,7 +1695,8 @@
       "text": "【当前震惊值：314】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1531,7 +1704,8 @@
       "text": "陆沉渊眼底无波。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1541,7 +1715,8 @@
       "text": "爽是爽，但还不够。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1550,6 +1725,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1560,6 +1736,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1569,7 +1746,8 @@
       "text": "“今日三族老尸骨未寒，我不与你计较。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "burial_emperor_plain",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1577,7 +1755,8 @@
       "text": "“但从现在起，谁再阻我查药阁账册，便是阻查族老血案。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1586,6 +1765,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1596,6 +1776,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1604,6 +1785,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1612,6 +1794,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1620,6 +1803,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -1631,6 +1815,7 @@
       "kind": "dialogue",
       "speaker": "执事",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1639,6 +1824,7 @@
       "kind": "dialogue",
       "speaker": "老者",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1647,6 +1833,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1657,6 +1844,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1667,6 +1855,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1675,6 +1864,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1682,7 +1872,8 @@
       "text": "陆沉渊眯眼：“这不是一次性毒器。药阁出入库会记编号，对吗？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1692,7 +1883,8 @@
       "text": "白须执事道：“高危药器必须记。”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1700,7 +1892,8 @@
       "text": "“那就更简单了。”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1708,7 +1901,8 @@
       "text": "陆沉渊抬头，看向青岚城陆家深处药阁方向。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1718,7 +1912,8 @@
       "text": "夜风吹过，祠堂外火把忽明忽暗。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1726,7 +1921,8 @@
       "text": "黑钉尾端那道编号，在骨镜残光下浮出半行小字。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1734,7 +1930,8 @@
       "text": "“药阁外账，丙炉，十七号。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1742,7 +1939,8 @@
       "text": "陆沉渊唇角微扬。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1753,6 +1951,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1763,6 +1962,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     }
   ]

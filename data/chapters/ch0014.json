@@ -9,7 +9,8 @@
       "text": "入夜后的鸦口矿，比传闻中更冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "山风穿过废弃木架，吹得铁链轻轻碰撞，叮当声在空旷矿场里回荡，像有人拖着镣铐在黑暗中行走。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -25,7 +27,8 @@
       "text": "陆沉渊没有急着入矿深处。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -35,7 +38,8 @@
       "text": "他先绕着外围走了一圈。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -43,7 +47,8 @@
       "text": "旧矿棚三座，塌了两座。矿车轨道半埋在碎石里，向内延伸数十丈后断在一处斜坡前。矿口左侧有一条窄道，通向半坍的通风井。右侧则堆着废弃石料，石料之后藏着一处能容一人侧身通过的裂缝。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -51,7 +56,8 @@
       "text": "这些地方，与前世那张残图能对上。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -59,7 +65,8 @@
       "text": "也与系统的地势标记能对上。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -67,7 +74,8 @@
       "text": "陆沉渊把几枚碎灵玉埋在矿口附近，又拆下旧矿棚里尚能承重的木梁，重新支在内道两侧。他动作不快，却极稳。每一块石头，每一根木梁，都像落在棋盘上的子。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -77,7 +85,8 @@
       "text": "【地势标记完成：鸦口外矿道】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_city_night",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -85,7 +94,8 @@
       "text": "【可借势范围：三十七丈】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -93,7 +103,8 @@
       "text": "【当前可用借势：落石、回声、毒瘴、断轨、暗坡】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -101,7 +112,8 @@
       "text": "【提示：禁地气息微弱，可消耗显圣值临时牵引】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_city_night",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -109,7 +121,8 @@
       "text": "陆沉渊抬眼，看向矿洞深处。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -119,7 +132,8 @@
       "text": "所谓禁地，并非一定是世人立碑封锁之处。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -127,7 +141,8 @@
       "text": "凡天机沉埋、因果积压、死气不散之地，皆可称禁。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -135,7 +150,8 @@
       "text": "鸦口矿死过太多人，又压着天命债印指向的旧账，正是万象借势系统最喜欢的地方。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -143,7 +159,8 @@
       "text": "不过，这份“势”还太野，像一匹没驯服的烈马。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -151,7 +168,8 @@
       "text": "陆沉渊现在能借，却不能久借。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -161,7 +179,8 @@
       "text": "亥时刚过，山下传来第一声夜枭啼鸣。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -169,7 +188,8 @@
       "text": "陆沉渊停下手中动作，熄了矿棚里最后一点火。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -179,7 +199,8 @@
       "text": "黑暗立刻吞没整个矿场。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -187,7 +208,8 @@
       "text": "半炷香后，七道身影沿着山路摸上来。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -195,7 +217,8 @@
       "text": "为首之人穿着黑衣，腰间挂短刀，脚步压得极轻。其余六人分成两侧，显然不是临时凑来的地痞，而是受过训练的家族死士。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -203,7 +226,8 @@
       "text": "“确定他进了这里？”有人低声问。",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -211,7 +235,8 @@
       "text": "“白日有人亲眼看见他买下鸦口矿，车夫也说他在岭外下车。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -219,7 +244,8 @@
       "text": "“一个人？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -227,7 +253,8 @@
       "text": "“一个人。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -235,7 +262,8 @@
       "text": "黑衣首领冷笑：“陆家少主真是命大。白天刚在林家脸上写休书，晚上就敢独自跑到废矿来。陆镇南那老东西若知道儿子死在这里，不知还能不能撑住。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -245,7 +273,8 @@
       "text": "旁边一人道：“二房那边说了，最好别留全尸。矿洞塌方，妖物撕咬，都比刀伤干净。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -253,7 +282,8 @@
       "text": "另一人压低声音：“林家也派了人？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -261,7 +291,8 @@
       "text": "黑衣首领瞥他一眼：“不该问的别问。今晚只办一件事，杀陆沉渊。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -271,7 +302,8 @@
       "text": "他们说话极轻，却不知每一个字都被矿洞内的回声送到了陆沉渊耳中。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -281,7 +313,8 @@
       "text": "陆沉渊站在断轨阴影里，眼神冷得像井底寒铁。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -291,7 +324,8 @@
       "text": "二房的人。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -299,7 +333,8 @@
       "text": "林家的人。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -307,7 +342,8 @@
       "text": "果然都来了。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -315,7 +351,8 @@
       "text": "他没有动。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -323,7 +360,8 @@
       "text": "黑衣首领打了个手势，七人散开，三人守外口，四人入矿。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -331,7 +369,8 @@
       "text": "刚踏进矿道，最前面那名死士就皱眉：“有血味。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -339,7 +378,8 @@
       "text": "下一息，脚下碎石忽然下陷。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -347,7 +387,8 @@
       "text": "咔！",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -355,7 +396,8 @@
       "text": "一截废弃轨木弹起，正中他的膝骨。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -363,7 +405,8 @@
       "text": "那死士闷哼一声，还未来得及示警，头顶木梁轰然断裂，半车碎石顺着斜坡滚下，直接将他砸进石堆。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -371,7 +414,8 @@
       "text": "“有埋伏！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -379,7 +423,8 @@
       "text": "黑衣首领低喝，身上开脉气劲爆发，一掌震开滚石。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -387,7 +432,8 @@
       "text": "可矿道狭窄，他这一掌震碎了前方石块，却也带起大片灰尘。灰尘中夹着多年沉积的毒瘴粉末，吸入口鼻，喉咙立刻像被火灼。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -395,7 +441,8 @@
       "text": "“闭气！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -403,7 +450,8 @@
       "text": "他们反应极快，纷纷封住口鼻。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -411,7 +459,8 @@
       "text": "陆沉渊等的就是这一刻。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -421,7 +470,8 @@
       "text": "闭气，气息便乱。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -429,7 +479,8 @@
       "text": "气息一乱，开脉之力就无法长久外放。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -437,7 +488,8 @@
       "text": "黑暗里，陆沉渊一步踏出，手中短刀无声划过。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -447,7 +499,8 @@
       "text": "一名死士刚转身，颈侧便喷出热血。他瞪大眼睛，想要喊，却只发出嗬嗬声。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -455,7 +508,8 @@
       "text": "【震惊值增加】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_city_night",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -463,7 +517,8 @@
       "text": "【击杀敌意目标，因果点微量凝聚】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -471,7 +526,8 @@
       "text": "“他在左边！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -479,7 +535,8 @@
       "text": "黑衣首领刀光暴起，横斩而来。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -487,7 +544,8 @@
       "text": "陆沉渊不硬接，脚尖一点，身形贴着矿壁滑入阴影。刀锋斩在石壁上，火星四溅，照亮了他一瞬间的侧脸。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -497,7 +555,8 @@
       "text": "“陆沉渊！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -507,7 +566,8 @@
       "text": "黑衣首领眼中杀意大盛：“你果然早有准备！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -515,7 +575,8 @@
       "text": "陆沉渊淡淡道：“你们来得比我想得慢。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -525,7 +586,8 @@
       "text": "这句话像一巴掌抽在众人脸上。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -533,7 +595,8 @@
       "text": "他们是来猎杀的。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -541,7 +604,8 @@
       "text": "可现在，猎物站在黑暗里，平静得像早已替他们挖好了坟。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -549,7 +613,8 @@
       "text": "黑衣首领怒喝：“一起上！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -557,7 +622,8 @@
       "text": "剩下几人同时扑来。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -565,7 +631,8 @@
       "text": "矿道中刀风交错，开脉气劲震得碎石乱飞。陆沉渊现在仍是开脉境，若在平地被七名死士围杀，纵然能赢，也要付出代价。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -575,7 +642,8 @@
       "text": "但这里不是平地。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -583,7 +651,8 @@
       "text": "这里是鸦口矿。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -591,7 +660,8 @@
       "text": "他的脚下，是前世记忆、矿道残图与系统地势共同织成的杀局。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -599,7 +669,8 @@
       "text": "陆沉渊后退三步，故意卖出破绽。一名死士果然抢攻，短刀刺向他心口。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -609,7 +680,8 @@
       "text": "陆沉渊侧身避开半寸，肩头衣衫被划破，却没有伤到皮肉。他抬手扣住对方手腕，顺势一拧，将人撞向旁边木柱。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -619,7 +691,8 @@
       "text": "那死士狞笑：“就这点力气？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -627,7 +700,8 @@
       "text": "陆沉渊眼神平静：“够了。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -637,7 +711,8 @@
       "text": "木柱背后，一枚碎灵玉被气劲激活。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -645,7 +720,8 @@
       "text": "轰！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -653,7 +729,8 @@
       "text": "整根腐朽木柱炸裂，上方本就松动的支撑瞬间垮塌。死士被塌下的矿石压住半身，惨叫声刚起，陆沉渊一脚踏碎他的喉骨。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -663,7 +740,8 @@
       "text": "“第二个。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -671,7 +749,8 @@
       "text": "黑衣首领脸色终于变了。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -679,7 +758,8 @@
       "text": "这不是临时埋伏。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -687,7 +767,8 @@
       "text": "这是把整座废矿都变成了杀阵。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -695,7 +776,8 @@
       "text": "“退到外面！”他立刻下令。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -703,7 +785,8 @@
       "text": "可他们想退，陆沉渊却不让。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -713,7 +796,8 @@
       "text": "【显圣值消耗】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_city_night",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -721,7 +805,8 @@
       "text": "【禁地借势：回声迷踪】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -729,7 +814,8 @@
       "text": "矿洞深处忽然传来脚步声。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -737,7 +823,8 @@
       "text": "一声，两声，三声。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -745,7 +832,8 @@
       "text": "像有十几个人正从不同岔道靠近。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -753,7 +841,8 @@
       "text": "剩下死士神色一紧，本能地转头去看。黑衣首领怒道：“别被声音骗了！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -761,7 +850,8 @@
       "text": "话音刚落，外口方向传来一声惨叫。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -769,7 +859,8 @@
       "text": "原本守在矿口的三人也遭了袭。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -777,7 +868,8 @@
       "text": "不是陆沉渊亲自动手。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -787,7 +879,8 @@
       "text": "是他提前松开的废矿车。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -795,7 +888,8 @@
       "text": "矿车沿断轨滑下，撞翻石料堆，石料堆坍落后正好封住矿口，顺带砸断一名守卫的脊骨。另两人仓促躲避，被逼入通风井附近。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -803,7 +897,8 @@
       "text": "那里，毒瘴最重。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -811,7 +906,8 @@
       "text": "陆沉渊的身影在黑暗中一闪。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -821,7 +917,8 @@
       "text": "刀光落下，又是一人倒地。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -829,7 +926,8 @@
       "text": "【震惊值增加】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_city_night",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -837,7 +935,8 @@
       "text": "【当前敌方心神动摇，可继续借势】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -845,7 +944,8 @@
       "text": "黑衣首领意识到不对，猛然咬破舌尖，强行提起气血。他的气息比其他死士更强，竟已接近开脉圆满，短刀上浮现一层淡淡寒芒。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -853,7 +953,8 @@
       "text": "“陆沉渊，你以为靠这些小把戏就能活？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -863,7 +964,8 @@
       "text": "他一步踏裂地面，整个人如离弦之箭冲来。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -871,7 +973,8 @@
       "text": "这一刀又快又狠。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -879,7 +982,8 @@
       "text": "陆沉渊避开要害，仍被刀风扫中胸口，后退数步，撞在石壁上。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -889,7 +993,8 @@
       "text": "黑衣首领眼中露出喜色：“你终究只是开脉境！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -897,7 +1002,8 @@
       "text": "陆沉渊低头看了一眼胸前裂开的衣衫，里面只有一道浅浅血痕。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -907,7 +1013,8 @@
       "text": "他抬起头：“你不也是？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -915,7 +1022,8 @@
       "text": "黑衣首领脸色骤沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -923,7 +1031,8 @@
       "text": "陆沉渊伸手按住身后石壁。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -933,7 +1042,8 @@
       "text": "那一瞬，天命债印微微发热，矿洞深处像有某种冰冷目光睁开。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -941,7 +1051,8 @@
       "text": "【禁地借势：寒骨压脉】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -949,7 +1060,8 @@
       "text": "【警告：当前借势超出稳定范围，持续时间极短】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -957,7 +1069,8 @@
       "text": "一股阴寒气息沿矿壁涌出，瞬间压在黑衣首领身上。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -965,7 +1078,8 @@
       "text": "黑衣首领只觉体内脉络一滞，原本流畅的开脉之力像被冰针钉住，动作顿时慢了半拍。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -973,7 +1087,8 @@
       "text": "高手相杀，半拍足够。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -981,7 +1096,8 @@
       "text": "陆沉渊欺身而上，手中短刀反握，先斩其持刀腕，再肘击胸口，最后一掌按在黑衣首领心脉处。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -991,7 +1107,8 @@
       "text": "“这是替我父亲收的。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -999,7 +1116,8 @@
       "text": "砰！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1007,7 +1125,8 @@
       "text": "开脉气劲透体而入。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1015,7 +1134,8 @@
       "text": "黑衣首领倒飞出去，重重撞在石壁上，口中喷出鲜血。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1023,7 +1143,8 @@
       "text": "他挣扎着想起身，陆沉渊已走到面前。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1033,7 +1154,8 @@
       "text": "“谁让你来的？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1041,7 +1163,8 @@
       "text": "黑衣首领咳血冷笑：“你心里不是清楚？二房不会放过你，林家也不会放过你。你废了他们的棋，坏了他们的局，真以为一纸休书就能翻天？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1049,7 +1172,8 @@
       "text": "陆沉渊蹲下，目光冷漠：“林家为什么盯着鸦口矿？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1059,7 +1183,8 @@
       "text": "黑衣首领瞳孔微缩。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1067,7 +1192,8 @@
       "text": "这个反应，比回答更有用。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1075,7 +1201,8 @@
       "text": "陆沉渊继续问：“青岚宗的名额，和寒鸦岭到底做了什么交易？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1085,7 +1212,8 @@
       "text": "黑衣首领脸色彻底变了。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1093,7 +1221,8 @@
       "text": "“你怎么会知道……”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1101,7 +1230,8 @@
       "text": "话音未落，他忽然咬碎藏在牙后的毒囊。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1109,7 +1239,8 @@
       "text": "陆沉渊抬手卸他下颌，仍慢了一瞬。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1119,7 +1250,8 @@
       "text": "黑血从黑衣首领唇角流出，他死死盯着陆沉渊，喉间发出破碎笑声：“你查下去，也会死……陆沉渊，你娘当年……”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1129,7 +1261,8 @@
       "text": "后面的话断在喉咙里。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1137,7 +1270,8 @@
       "text": "黑衣首领眼神涣散，气息全无。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1145,7 +1279,8 @@
       "text": "矿洞内重新安静下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1153,7 +1288,8 @@
       "text": "只剩毒瘴缓缓流动，血腥味顺着冷风往深处飘。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1161,7 +1297,8 @@
       "text": "陆沉渊站起身，胸口起伏比平时重了几分。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1171,7 +1308,8 @@
       "text": "禁地借势的反噬不算轻，刚才那一瞬阴寒入脉，若不是他及时切断，自己的开脉之力也会被压住。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1179,7 +1317,8 @@
       "text": "但效果足够。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1187,7 +1326,8 @@
       "text": "七名死士，全灭。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1195,7 +1335,8 @@
       "text": "他走到矿口，移开石堆，检查外面几具尸体。每个人身上都有二房死士常用的短刃，有两人怀中还藏着林家暗记。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1203,7 +1344,8 @@
       "text": "直到他翻开黑衣首领内衫时，手指忽然停住。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1211,7 +1353,8 @@
       "text": "那人肩胛处烙着一枚极浅的印记。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1219,7 +1362,8 @@
       "text": "印记像一片斜落青叶，外围有三道细纹，若不细看，只会以为是旧伤。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1227,7 +1371,8 @@
       "text": "陆沉渊认得。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1237,7 +1382,8 @@
       "text": "前世林清雪入宗那日，青岚宗外门弟子的腰牌背面，刻的就是这道纹。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1247,7 +1393,8 @@
       "text": "青岚宗印记。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1255,7 +1402,8 @@
       "text": "陆沉渊眼底寒意一点点沉下去。",
       "kind": "narration",
       "speaker": "",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1265,7 +1413,8 @@
       "text": "二房的死士身上，怎么会有青岚宗的暗印？",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1273,7 +1422,8 @@
       "text": "林家退婚、母亲信物、青岚宗名额、寒鸦岭废矿。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1281,7 +1431,8 @@
       "text": "原本散落的线，终于开始扣成一张网。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1289,7 +1440,8 @@
       "text": "就在这时，天命债印再次发烫。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1297,7 +1449,8 @@
       "text": "矿洞深处传来极轻的一声裂响。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1305,7 +1458,8 @@
       "text": "像有什么东西，被今夜的血唤醒了。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1313,7 +1467,8 @@
       "text": "【任务进度更新：守住鸦口矿第一夜】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_city_night",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1321,7 +1476,8 @@
       "text": "【发现关键因果：青岚宗暗印】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1329,7 +1485,8 @@
       "text": "【警告：债源波动增强】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1337,7 +1494,8 @@
       "text": "陆沉渊望向漆黑矿道，缓缓握紧手中短刀。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1347,7 +1505,8 @@
       "text": "“青岚宗。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "qinglan_zong_gate",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1355,7 +1514,8 @@
       "text": "他轻声念出这三个字，声音里没有愤怒，只有冰冷的清算意味。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1363,7 +1523,8 @@
       "text": "“原来你们也欠债。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     }
   ]

@@ -10,6 +10,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "青岚城三大家族都派了人来观礼，林家也在其中。高台之上，陆家族老端坐两侧，二爷陆承远坐在主位旁，脸上挂着恰到好处的笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -28,6 +30,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -36,6 +39,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -45,7 +49,8 @@
       "text": "他穿一身洗得发白的青衫，腰间挂着少主令，脸色仍带病气。刚踏入演武场，四周便有低笑声传来。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -55,7 +60,8 @@
       "text": "“他还真敢来？”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -63,7 +69,8 @@
       "text": "“我以为他昨晚就该称病了。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -71,7 +78,8 @@
       "text": "“少主令挂在他腰上，真是浪费。父亲失踪，自己又是开脉三重，陆家脸都被他丢尽了。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -81,7 +89,8 @@
       "text": "“嘘，小声点，人家毕竟还是少主。”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -91,7 +100,8 @@
       "text": "那人故意把“还是”两个字咬得极重。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -99,7 +109,8 @@
       "text": "陆沉渊没有理会。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -109,7 +120,8 @@
       "text": "他目光扫过高台，落在陆承远身上。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -119,7 +131,8 @@
       "text": "前世这个二叔在父亲失踪后假作照拂，暗地里吞掉父亲留下的产业，买通族老，逼走忠仆。等陆沉渊入了圣地，他又摇身一变，成了最会攀附的陆家功臣。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -130,7 +143,8 @@
       "text": "最后陆家被秦无缺当作弃子灭门时，陆承远还跪在地上喊着愿为圣子效犬马之劳。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "qin_wuque",
         "lu_chengyuan"
@@ -141,7 +155,8 @@
       "text": "可惜，秦无缺连看都没看他一眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "qin_wuque"
       ]
@@ -151,7 +166,8 @@
       "text": "这样的人，陆沉渊前世懒得恨。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -161,7 +177,8 @@
       "text": "这一世，也不急着杀。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -169,7 +186,8 @@
       "text": "账要一笔一笔算。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -177,7 +195,8 @@
       "text": "“陆沉渊！”",
       "kind": "dialogue",
       "speaker": "陆川",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -187,7 +206,8 @@
       "text": "一道刺耳声音响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -195,7 +215,8 @@
       "text": "陆川从人群中走来，身穿黑色劲装，肩宽腰窄，身后跟着几个陆家子弟。他看见陆沉渊腰间少主令，眼底嫉妒一闪而过。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -206,7 +227,8 @@
       "text": "“你昨夜没逃，倒还有几分胆子。”",
       "kind": "dialogue",
       "speaker": "陆川",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -214,7 +236,8 @@
       "text": "陆沉渊淡淡看他：“你有事？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -225,6 +248,7 @@
       "kind": "dialogue",
       "speaker": "陆川",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -235,6 +259,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -243,6 +268,7 @@
       "kind": "dialogue",
       "speaker": "少女",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -253,6 +279,7 @@
       "kind": "dialogue",
       "speaker": "少女",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -263,6 +290,7 @@
       "kind": "dialogue",
       "speaker": "少女",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -273,6 +301,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -282,7 +311,8 @@
       "text": "陆嫣，三房之女。前世林家退婚那日，她第一个上来踩他的婚书，说他癞蛤蟆想吃天鹅肉。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -290,7 +320,8 @@
       "text": "后来他成了圣地亲传，陆嫣又日日送信，喊他沉渊哥哥。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -298,7 +329,8 @@
       "text": "人心这种东西，陆沉渊见得太多。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -308,7 +340,8 @@
       "text": "他只是笑了笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -316,7 +349,8 @@
       "text": "陆嫣被他看得心里一寒，随即恼羞成怒：“你笑什么？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -324,7 +358,8 @@
       "text": "陆沉渊道：“笑你声音挺大。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -334,7 +369,8 @@
       "text": "陆嫣一愣。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -342,7 +378,8 @@
       "text": "陆沉渊又道：“希望待会儿还叫得出来。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -352,7 +389,8 @@
       "text": "四周一静。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -360,7 +398,8 @@
       "text": "陆嫣脸色涨红：“你！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacred_judgement_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -369,6 +408,7 @@
       "kind": "dialogue",
       "speaker": "陆川",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -380,6 +420,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -389,7 +430,8 @@
       "text": "高台上，大族老陆青山咳嗽一声。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -397,7 +439,8 @@
       "text": "“大比开始。”",
       "kind": "dialogue",
       "speaker": "大族老",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -405,7 +448,8 @@
       "text": "第一轮是测脉。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -414,6 +458,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -422,6 +467,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -430,6 +476,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -438,6 +485,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -448,6 +496,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -456,6 +505,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -464,6 +514,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -474,6 +525,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -482,6 +534,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -490,6 +543,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -498,6 +552,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -508,6 +563,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -516,6 +572,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -525,7 +582,8 @@
       "text": "“十七岁的开脉七重，已经能进青岚宗外门了吧？”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "qinglan_zong_gate",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -534,6 +592,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -541,7 +600,8 @@
       "text": "陆承远坐在高台上，笑意压都压不住。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -551,7 +611,8 @@
       "text": "几个族老也频频点头。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -559,7 +620,8 @@
       "text": "大族老道：“陆川天资不俗，若能保持，陆家未来可期。”",
       "kind": "dialogue",
       "speaker": "大族老",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -570,6 +632,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -581,6 +644,7 @@
       "kind": "dialogue",
       "speaker": "陆川",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -589,6 +653,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -597,6 +662,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -607,6 +673,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -617,6 +684,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -625,6 +693,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -633,6 +702,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -642,7 +712,8 @@
       "text": "系统声音响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -650,7 +721,8 @@
       "text": "【检测到公开场合。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -658,7 +730,8 @@
       "text": "【建议宿主进行第一次显圣。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -666,7 +739,8 @@
       "text": "【方式一：直接展露开脉七重，震惊全场。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -674,7 +748,8 @@
       "text": "【方式二：隐藏境界，先抑后扬，收益更高。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -682,7 +757,8 @@
       "text": "陆沉渊心中道：“隐藏。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": [
         "lu_chenyuan"
       ]
@@ -692,7 +768,8 @@
       "text": "【收到。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -700,7 +777,8 @@
       "text": "他抬手按上测灵碑。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -708,7 +786,8 @@
       "text": "碑身微微一震。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -716,7 +795,8 @@
       "text": "一道光纹亮起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -724,7 +804,8 @@
       "text": "第二道。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -732,7 +813,8 @@
       "text": "第三道。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -740,7 +822,8 @@
       "text": "然后，没了。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -748,7 +831,8 @@
       "text": "“陆沉渊，开脉三重！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -759,6 +843,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -767,6 +852,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -775,6 +861,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -783,6 +870,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -794,6 +882,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -804,6 +893,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -813,7 +903,8 @@
       "text": "“堂兄，你这天赋，确实不适合再占着少主之位。你若现在把少主令交出来，我可以在比试时下手轻些。”",
       "kind": "dialogue",
       "speaker": "陆川",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -823,7 +914,8 @@
       "text": "陆沉渊收回手。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -833,7 +925,8 @@
       "text": "“你很想要？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -842,6 +935,7 @@
       "kind": "dialogue",
       "speaker": "陆川",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -852,6 +946,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -862,6 +957,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -871,7 +967,8 @@
       "text": "高台上，陆承远适时开口：“年轻人有争胜之心是好事。大比本就是检验实力，若陆沉渊能守住少主令，自然没人多说。若守不住，也该顺应族意。”",
       "kind": "dialogue",
       "speaker": "陆承远",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -882,7 +979,8 @@
       "text": "几位族老互相看了看，没有反对。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -890,7 +988,8 @@
       "text": "大族老沉声道：“下一项，比武。抽签开始。”",
       "kind": "dialogue",
       "speaker": "大族老",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -898,7 +997,8 @@
       "text": "所谓抽签，不过是早就写好的戏。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -907,6 +1007,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -918,6 +1019,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -926,6 +1028,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -934,6 +1037,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -942,6 +1046,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -951,7 +1056,8 @@
       "text": "小竹站在场边，脸色煞白，手指攥紧衣角。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "xiaozhu"
       ]
@@ -962,6 +1068,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -973,6 +1080,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -983,6 +1091,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -993,6 +1102,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1000,7 +1110,8 @@
       "text": "“堂兄，我最后给你一次机会。跪下，认输，把少主令交出来。”",
       "kind": "dialogue",
       "speaker": "陆川",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1010,7 +1121,8 @@
       "text": "陆沉渊看着他：“你废话一直这么多吗？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1021,6 +1133,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1031,6 +1144,7 @@
       "kind": "dialogue",
       "speaker": "裁判",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1039,6 +1153,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1049,6 +1164,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1059,6 +1175,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1067,6 +1184,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1075,6 +1193,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1085,6 +1204,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1095,6 +1215,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1102,7 +1223,8 @@
       "text": "陆承远眼底闪过满意。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1112,7 +1234,8 @@
       "text": "大族老眉头微皱，却没有出声。大比有伤亡，只要不死人，都算规矩之内。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1120,7 +1243,8 @@
       "text": "陆沉渊站在原地，没有躲。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1131,6 +1255,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1141,6 +1266,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1151,6 +1277,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1159,6 +1286,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1167,6 +1295,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1177,6 +1306,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1185,6 +1315,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1193,6 +1324,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1203,6 +1335,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1211,6 +1344,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1219,6 +1353,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1227,6 +1362,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1237,6 +1373,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1245,6 +1382,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1253,6 +1391,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1263,6 +1402,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1271,6 +1411,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1281,6 +1422,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1289,6 +1431,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1297,6 +1440,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1305,6 +1449,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1313,6 +1458,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1320,7 +1466,8 @@
       "text": "小竹瞪大眼睛，不敢相信自己看见了什么。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "xiaozhu"
       ]
@@ -1330,7 +1477,8 @@
       "text": "高台上，陆承远猛地站起。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1340,7 +1488,8 @@
       "text": "“怎么可能！”",
       "kind": "dialogue",
       "speaker": "陆承远",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1348,7 +1497,8 @@
       "text": "系统声音随之响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1356,7 +1506,8 @@
       "text": "【来自陆川的震惊值+300。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": [
         "lu_chuan"
       ]
@@ -1366,7 +1517,8 @@
       "text": "【来自陆嫣的震惊值+120。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1374,7 +1526,8 @@
       "text": "【来自陆承远的震惊值+500。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1384,7 +1537,8 @@
       "text": "【来自陆家众人的震惊值+1360。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1392,7 +1546,8 @@
       "text": "【当前震惊值：2280。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1400,7 +1555,8 @@
       "text": "陆沉渊眼底掠过一丝笑意。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1410,7 +1566,8 @@
       "text": "果然，有用。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1419,6 +1576,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -1430,6 +1588,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1438,6 +1597,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1446,6 +1606,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1454,6 +1615,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1462,6 +1624,7 @@
       "kind": "dialogue",
       "speaker": "陆川",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1472,6 +1635,7 @@
       "kind": "dialogue",
       "speaker": "众人",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1482,6 +1646,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1492,6 +1657,7 @@
       "kind": "dialogue",
       "speaker": "裁判",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1500,6 +1666,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1510,6 +1677,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1518,6 +1686,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1526,6 +1695,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1536,6 +1706,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -1547,6 +1718,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1557,6 +1729,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1565,6 +1738,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1573,6 +1747,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1581,6 +1756,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1591,6 +1767,7 @@
       "kind": "dialogue",
       "speaker": "陆川",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1599,6 +1776,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1609,6 +1787,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1619,6 +1798,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1627,6 +1807,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1635,6 +1816,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1645,6 +1827,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1653,6 +1836,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1663,6 +1847,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1671,6 +1856,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1681,6 +1867,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1691,6 +1878,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1699,6 +1887,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1707,6 +1896,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1717,6 +1907,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1726,7 +1917,8 @@
       "text": "“少主令，还拿吗？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1737,6 +1929,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1747,6 +1940,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1755,6 +1949,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1763,6 +1958,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1771,6 +1967,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1779,6 +1976,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1787,6 +1985,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1795,6 +1994,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1803,6 +2003,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1813,6 +2014,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1820,7 +2022,8 @@
       "text": "高台上，大族老终于坐不住了。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1828,7 +2031,8 @@
       "text": "他盯着陆沉渊，声音发沉：“陆沉渊，你隐藏了修为？”",
       "kind": "dialogue",
       "speaker": "大族老",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1838,7 +2042,8 @@
       "text": "陆沉渊抬头，神色平静。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1848,7 +2053,8 @@
       "text": "“族老说笑了，测灵碑刚测过，开脉三重。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1856,7 +2062,8 @@
       "text": "这话一出，众人脸色更怪。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1864,7 +2071,8 @@
       "text": "测灵碑不可能错。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1872,7 +2080,8 @@
       "text": "可眼前这一幕又怎么解释？",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1880,7 +2089,8 @@
       "text": "陆承远眼神阴沉，强压怒火：“沉渊，族中大比，不是让你用邪门手段逞凶的地方。”",
       "kind": "dialogue",
       "speaker": "陆承远",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1890,7 +2100,8 @@
       "text": "陆沉渊看向他。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1901,6 +2112,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan",
         "lu_chengyuan"
@@ -1911,7 +2123,8 @@
       "text": "陆承远一噎。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1921,7 +2134,8 @@
       "text": "陆沉渊继续道：“还是说，今日这场大比，只能我输，不能我赢？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1931,7 +2145,8 @@
       "text": "话音落下，四周气氛骤然紧绷。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1940,6 +2155,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1947,7 +2163,8 @@
       "text": "陆承远脸色难看。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1958,6 +2175,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1965,7 +2183,8 @@
       "text": "大族老沉声道：“够了。比试还未结束。”",
       "kind": "dialogue",
       "speaker": "大族老",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1974,6 +2193,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -1985,6 +2205,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1993,6 +2214,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -2003,6 +2225,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2011,6 +2234,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2021,6 +2245,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2028,7 +2253,8 @@
       "text": "他猛地从怀里摸出一枚赤红丹药，塞入口中。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2036,7 +2262,8 @@
       "text": "“川儿！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2044,7 +2271,8 @@
       "text": "陆承远脸色一变。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -2054,7 +2282,8 @@
       "text": "但已经晚了。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2062,7 +2291,8 @@
       "text": "丹药入喉，陆川浑身气血暴涨，双眼泛红，硬生生冲开陆沉渊那一指压制。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -2073,7 +2303,8 @@
       "text": "“陆沉渊！”",
       "kind": "dialogue",
       "speaker": "陆川",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2083,7 +2314,8 @@
       "text": "他站起身，声音嘶哑如兽。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2091,7 +2323,8 @@
       "text": "“我要你死！”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2099,7 +2332,8 @@
       "text": "场下哗然。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2107,7 +2341,8 @@
       "text": "“爆血丹！”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2115,7 +2350,8 @@
       "text": "“陆川疯了？大比不能用禁药！”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -2125,7 +2361,8 @@
       "text": "“这下陆沉渊危险了，爆血丹能让开脉境短时间提升两重！”",
       "kind": "dialogue",
       "speaker": "众人",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2136,6 +2373,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -2146,7 +2384,8 @@
       "text": "小竹惊叫：“少主！”",
       "kind": "dialogue",
       "speaker": "小竹",
-      "background": "rebirth_room",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "xiaozhu"
@@ -2157,7 +2396,8 @@
       "text": "陆承远嘴唇动了动，却没有阻止。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -2168,6 +2408,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -2179,6 +2420,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2189,6 +2431,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2196,7 +2439,8 @@
       "text": "他体内第七条经脉微微一震，玄骨深处有暗金光芒闪过。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2205,6 +2449,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -2215,6 +2460,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2225,6 +2471,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2233,6 +2480,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2241,6 +2489,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2249,6 +2498,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2257,6 +2507,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -2267,6 +2518,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2275,6 +2527,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -2285,6 +2538,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2293,6 +2547,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2303,6 +2558,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2310,7 +2566,8 @@
       "text": "他看向陆承远，语气淡淡。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -2320,7 +2577,8 @@
       "text": "“也不过如此。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "clan_stage",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -2328,7 +2586,8 @@
       "text": "【来自陆川的震惊值+800。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "shock_value_surge",
       "characters": [
         "lu_chuan"
       ]
@@ -2338,7 +2597,8 @@
       "text": "【来自陆承远的震惊值+1200。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "shock_value_surge",
       "characters": [
         "lu_chengyuan"
       ]
@@ -2348,7 +2608,8 @@
       "text": "【来自大族老陆青山的震惊值+900。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -2356,7 +2617,8 @@
       "text": "【来自陆家众人的震惊值+3200。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -2364,7 +2626,8 @@
       "text": "【来自青岚城观礼者的震惊值+2100。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -2372,7 +2635,8 @@
       "text": "【当前震惊值：9180。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "clan_stage",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -2380,7 +2644,8 @@
       "text": "陆沉渊没有理会系统提示。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2390,7 +2655,8 @@
       "text": "他的目光越过人群，落在观礼席另一侧。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2398,7 +2664,8 @@
       "text": "那里坐着林家的人。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2406,7 +2673,8 @@
       "text": "一名白衣少女正看着他，眉头微蹙，眼中第一次出现了不确定。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2414,7 +2682,8 @@
       "text": "林清雪。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -2424,7 +2693,8 @@
       "text": "还未退婚的林清雪。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -2434,7 +2704,8 @@
       "text": "前世那句“你挡了无缺的路”，像一根冰针，从记忆深处刺出。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "qin_wuque"
       ]
@@ -2444,7 +2715,8 @@
       "text": "陆沉渊眼底没有爱，也没有痛。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -2454,7 +2726,8 @@
       "text": "只剩一片平静。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2462,7 +2735,8 @@
       "text": "这场大比，只是开始。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2470,7 +2744,8 @@
       "text": "那些欠他的命，欠他的血，欠他的三百年。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     },
     {
@@ -2478,7 +2753,8 @@
       "text": "他会让他们一点一点还回来。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "clan_stage",
+      "overlay": "",
       "characters": []
     }
   ]

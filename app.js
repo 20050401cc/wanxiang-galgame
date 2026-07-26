@@ -1,10 +1,11 @@
 const SAVE_KEY = "wanxiang-galgame-save-v4";
 const SAVE_SLOTS_KEY = "wanxiang-galgame-save-slots-v1";
-const BUILD_ID = "20260726-story-direction";
+const BUILD_ID = "20260727-scene-continuity";
 
 const app = document.querySelector("#app");
 const background = document.querySelector("#background");
 const backgroundNext = document.querySelector("#backgroundNext");
+const systemOverlay = document.querySelector("#systemOverlay");
 const atmosphere = document.querySelector("#atmosphere");
 const sceneFlash = document.querySelector("#sceneFlash");
 const titleScreen = document.querySelector("#titleScreen");
@@ -55,6 +56,7 @@ const state = {
   auto: false,
   autoTimer: null,
   currentBackground: "",
+  currentOverlay: "",
   activeBackground: background,
   chapter: null,
   chapterCache: new Map(),
@@ -177,6 +179,41 @@ function setBackground(key) {
   };
   target.src = src;
   setAtmosphere(bgKey);
+}
+
+function setSystemOverlay(key) {
+  const overlayKey = key || "";
+  app.dataset.overlay = overlayKey;
+  if (!overlayKey) {
+    state.currentOverlay = "";
+    systemOverlay.classList.remove("is-active");
+    return;
+  }
+
+  const src = assetPath("backgrounds", overlayKey);
+  if (!src) {
+    state.currentOverlay = "";
+    systemOverlay.classList.remove("is-active");
+    return;
+  }
+  if (state.currentOverlay === overlayKey && systemOverlay.complete && systemOverlay.naturalWidth > 0) {
+    systemOverlay.classList.add("is-active");
+    return;
+  }
+  if (systemOverlay.getAttribute("src") === src && systemOverlay.complete && systemOverlay.naturalWidth > 0) {
+    state.currentOverlay = overlayKey;
+    systemOverlay.classList.add("is-active");
+    return;
+  }
+
+  state.currentOverlay = overlayKey;
+  systemOverlay.classList.remove("is-active");
+  systemOverlay.onload = () => {
+    if (state.currentOverlay === overlayKey) {
+      systemOverlay.classList.add("is-active");
+    }
+  };
+  systemOverlay.src = src;
 }
 
 function stageScene() {
@@ -342,6 +379,7 @@ function renderBeat() {
   if (!chapter || !beat) return;
 
   setBackground(beat.background);
+  setSystemOverlay(beat.overlay);
   setCharacters(beat);
   app.dataset.beatKind = beat.kind;
   app.dataset.background = beat.background || "key_art";
@@ -351,7 +389,7 @@ function renderBeat() {
   progressLabel.textContent = `${chapter.index}章 · ${state.beatIndex + 1} / ${chapter.beatCount}`;
   speaker.textContent = beat.speaker || (beat.kind === "dialogue" ? "？？？" : "旁白");
   sceneContext.textContent = sceneName(beat.background);
-  kindLabel.textContent = kindName(beat.kind);
+  kindLabel.textContent = beat.overlay ? "系统显影" : kindName(beat.kind);
   storyText.textContent = beat.text;
   storyText.scrollTop = 0;
   storyText.classList.toggle("system", beat.kind === "system");

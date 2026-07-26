@@ -9,7 +9,8 @@
       "text": "入门三关的余波还未散尽。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "测脉石上的“超限”判定、战力关三息碎傀儡、心魔关三息破阵，像三记重锤砸在青岚宗外门广场上。直到高台长老宣布陆沉渊三关综合第一，许多新弟子仍没从震惊里回过神来。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -27,7 +29,8 @@
       "text": "“陆沉渊，三关综合第一。按青岚宗规矩，可入外门甲等名册，另赐入门资源三倍。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -37,7 +40,8 @@
       "text": "长老的话刚落，人群便炸开。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -46,6 +50,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -54,6 +59,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -62,6 +68,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -72,6 +79,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -80,6 +88,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -88,6 +97,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -96,6 +106,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -104,6 +115,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -112,6 +124,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -120,6 +133,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -128,6 +142,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -138,6 +153,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -148,6 +164,7 @@
       "kind": "dialogue",
       "speaker": "弟子",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -156,6 +173,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -164,6 +182,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -172,6 +191,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -180,6 +200,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -188,6 +209,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -196,6 +218,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -205,7 +228,8 @@
       "text": "赵岳继续道：“按宗规，根基存疑者，不可直接列入外门正籍。需入杂役院观察，待表现合格，再行晋升。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -213,7 +237,8 @@
       "text": "这句话落下，像一盆冷水浇在人群头顶。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -221,7 +246,8 @@
       "text": "杂役院。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -230,6 +256,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -238,6 +265,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -246,6 +274,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -254,6 +283,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -262,6 +292,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -272,6 +303,7 @@
       "kind": "dialogue",
       "speaker": "长老",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -282,6 +314,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -290,6 +323,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -298,6 +332,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -308,6 +343,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -316,6 +352,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -324,6 +361,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -333,7 +371,8 @@
       "text": "“宗规既然如此，我入杂役院。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -341,7 +380,8 @@
       "text": "赵岳眉头微皱。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -349,7 +389,8 @@
       "text": "他原以为陆沉渊会闹。只要陆沉渊闹，他便能扣上一顶不敬执事、不服宗规的帽子，轻则废掉成绩，重则逐出山门。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -359,7 +400,8 @@
       "text": "可这少年竟然忍了。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -367,7 +409,8 @@
       "text": "不，是顺势接了。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -376,6 +419,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -386,6 +430,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -393,7 +438,8 @@
       "text": "“杂役弟子七日考核一次。修为、任务、贡献三项达标，可申请外门考核。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -401,7 +447,8 @@
       "text": "“达标之后，是否有人能再以根基存疑为由阻拦？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -409,7 +456,8 @@
       "text": "赵岳冷笑：“宗规明文，达标者皆可申考。你若真有本事，没人拦你。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -417,7 +465,8 @@
       "text": "“好。”",
       "kind": "dialogue",
       "speaker": "弟子",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -425,7 +474,8 @@
       "text": "陆沉渊拱手，声音不大，却足以让周围所有新弟子听见。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -436,6 +486,7 @@
       "kind": "dialogue",
       "speaker": "弟子",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -444,6 +495,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -452,6 +504,7 @@
       "kind": "dialogue",
       "speaker": "执事",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -460,6 +513,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -470,6 +524,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -478,6 +533,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": [
         "lu_chenyuan"
       ]
@@ -487,7 +543,8 @@
       "text": "【检测到宿主遭遇宗门规则压制。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -495,7 +552,8 @@
       "text": "【万象借势系统判定：可借势。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -503,7 +561,8 @@
       "text": "【任务触发：七日之内，由杂役弟子晋升外门弟子。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -511,7 +570,8 @@
       "text": "【任务奖励：贡献值翻倍卡一张。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -519,7 +579,8 @@
       "text": "【附加借势条件：宿主每次借宗规反制压迫者，可额外获得显圣值。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -527,7 +588,8 @@
       "text": "陆沉渊眼中笑意更浓。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -537,7 +599,8 @@
       "text": "叶寒想把他压进泥里。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -545,7 +608,8 @@
       "text": "可他需要的，正是泥里的规则。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -553,7 +617,8 @@
       "text": "只要规则还在，他就能借势。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -561,7 +626,8 @@
       "text": "只要有人想用规则踩他，他就能把那只脚剁下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -569,7 +635,8 @@
       "text": "分配结束后，一名灰衣弟子领着陆沉渊往山脚走。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -579,7 +646,8 @@
       "text": "青岚宗依山而建，内门在云雾之上，外门在半山，杂役院则在最下方，靠近兽栏、柴场、废库和丹炉杂房。",
       "kind": "narration",
       "speaker": "",
-      "background": "pill_pavilion",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -587,7 +655,8 @@
       "text": "越往下走，灵气越薄，路也越破。",
       "kind": "narration",
       "speaker": "",
-      "background": "pill_pavilion",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -595,7 +664,8 @@
       "text": "灰衣弟子一路冷着脸，显然早得了吩咐。",
       "kind": "narration",
       "speaker": "",
-      "background": "pill_pavilion",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -603,7 +673,8 @@
       "text": "“到了杂役院，别摆你三关第一的架子。”他斜眼道，“那里不认成绩，只认活。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "pill_pavilion",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -611,7 +682,8 @@
       "text": "陆沉渊问：“杂役任务在哪领？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -621,7 +693,8 @@
       "text": "灰衣弟子愣了一下。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -629,7 +702,8 @@
       "text": "他本想看陆沉渊失落、愤怒、难堪，没想到对方开口就是任务。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -639,7 +713,8 @@
       "text": "“院中任务墙。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -647,7 +722,8 @@
       "text": "“贡献怎么算？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -656,6 +732,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -664,6 +741,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -671,7 +749,8 @@
       "text": "“开脉后期以上，任务无误，贡献足额。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -679,7 +758,8 @@
       "text": "陆沉渊点头：“多谢。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -689,7 +769,8 @@
       "text": "灰衣弟子脸色难看。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -697,7 +778,8 @@
       "text": "他故意把最粗陋的任务说出来，就是想让陆沉渊心生厌恶，结果对方像在听账房报价。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -707,7 +789,8 @@
       "text": "杂役院大门低矮，门匾歪斜，上面写着三个褪色大字：杂役院。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -715,7 +798,8 @@
       "text": "院里一股混杂气味扑面而来，有草木灰，有兽粪，有药渣，也有汗味。几十名杂役弟子穿着灰衣，或挑水，或劈柴，或推着沉重石车，看到陆沉渊进来，皆抬头打量。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -725,7 +809,8 @@
       "text": "“新来的？”",
       "kind": "dialogue",
       "speaker": "弟子",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -733,7 +818,8 @@
       "text": "“看衣服不像穷地方出来的。”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -741,7 +827,8 @@
       "text": "“听说三关第一，被赵执事压下来了。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -749,7 +836,8 @@
       "text": "“第一又如何？进了杂役院，三天就知道什么叫现实。”",
       "kind": "dialogue",
       "speaker": "执事",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -757,7 +845,8 @@
       "text": "院角，一个胖管事坐在竹椅上嗑瓜子，见灰衣弟子把人带来，懒洋洋道：“名字。”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -765,7 +854,8 @@
       "text": "“陆沉渊。”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -775,7 +865,8 @@
       "text": "胖管事手指一顿，抬头看了他一眼，嘴角露出幸灾乐祸的笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -783,7 +874,8 @@
       "text": "“你就是那个得罪叶寒师兄的人？”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -792,6 +884,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -802,6 +895,7 @@
       "kind": "dialogue",
       "speaker": "管事",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -810,6 +904,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -818,6 +913,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -826,6 +922,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -834,6 +931,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -844,6 +942,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -852,6 +951,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -862,6 +962,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -870,6 +971,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -877,7 +979,8 @@
       "text": "杂役院有账册，任务若派下去，完成了就必须记贡献。否则被查出来，管事也要吃责罚。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -885,7 +988,8 @@
       "text": "胖管事眯起眼：“你完得成再说。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -893,7 +997,8 @@
       "text": "陆沉渊淡淡道：“给账册盖印。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lu_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -903,7 +1008,8 @@
       "text": "胖管事脸色一沉：“你在教我做事？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -911,7 +1017,8 @@
       "text": "“宗规规定，杂役任务派发需先登记，防止冒领冒记。”陆沉渊目光落在他桌上的旧册子上，“管事若不盖印，我如何证明这些活是你派给我的？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -921,7 +1028,8 @@
       "text": "院中杂役弟子都看愣了。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -929,7 +1037,8 @@
       "text": "刚入院第一刻，就拿宗规压管事？",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -937,7 +1046,8 @@
       "text": "胖管事被噎得胸口发闷。他本想不认账，可周围这么多人看着，真闹上去，他未必占理。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -945,7 +1055,8 @@
       "text": "“盖！”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -953,7 +1064,8 @@
       "text": "他重重拿起印章，啪地盖在任务册上。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -961,7 +1073,8 @@
       "text": "陆沉渊接过木牌，看了一眼任务栏，转身就走。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -971,7 +1084,8 @@
       "text": "“他真去做？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -979,7 +1093,8 @@
       "text": "“疯了吧？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -987,7 +1102,8 @@
       "text": "“这活就算三个人做三天也未必完得成。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -995,7 +1111,8 @@
       "text": "陆沉渊没有理会。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1005,7 +1122,8 @@
       "text": "他先去了柴场。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1013,7 +1131,8 @@
       "text": "柴场堆满铁木，质地沉硬，寻常开脉弟子劈一根都要费不少力。看守柴场的老杂役懒得抬头，只指了指斧头。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1021,7 +1140,8 @@
       "text": "“劈够了自己捆。”",
       "kind": "dialogue",
       "speaker": "弟子",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1029,7 +1149,8 @@
       "text": "陆沉渊拿起斧头，手腕一沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1039,7 +1160,8 @@
       "text": "好斧。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1047,7 +1169,8 @@
       "text": "不是锋利，而是重。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1055,7 +1178,8 @@
       "text": "他体内玄骨轻震，先前服下玄骨灵髓后留下的底蕴在骨节间缓缓流转。开脉之力沿臂而上，沉入斧柄。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1063,7 +1187,8 @@
       "text": "第一斧落下。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1071,7 +1196,8 @@
       "text": "咔！",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1079,7 +1205,8 @@
       "text": "铁木应声裂成两半。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1087,7 +1214,8 @@
       "text": "第二斧，第三斧，第四斧。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1095,7 +1223,8 @@
       "text": "他没有盲目挥砍，而是观察木纹、借力、顺势。每一斧都落在最该落的位置。斧头看似粗笨，在他手中却像一柄厚背刀，劈、压、挑、震，动作干净到令人发寒。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1103,7 +1232,8 @@
       "text": "【借势成功：借铁木纹理之势，效率提升。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1111,7 +1241,8 @@
       "text": "【获得震惊值+18。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1119,7 +1250,8 @@
       "text": "一旁偷看的杂役弟子张大嘴。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1127,7 +1259,8 @@
       "text": "半个时辰后，一百捆柴整齐堆起。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1135,7 +1268,8 @@
       "text": "一个时辰后，三百捆柴全部完成。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1143,7 +1277,8 @@
       "text": "陆沉渊放下斧头，指尖微麻，气息却稳。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1153,7 +1288,8 @@
       "text": "他提牌去水井。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1161,7 +1297,8 @@
       "text": "杂役院用的是寒泉水，井深二十丈，水桶入井后沉得像石头。寻常弟子挑十缸就腰酸背痛。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1169,7 +1306,8 @@
       "text": "陆沉渊却没有硬拉。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1179,7 +1317,8 @@
       "text": "他观察井绳、滑轮、井壁湿痕，发现旧滑轮阻滞，便拆下木楔，把旁边废油抹上，再用碎石垫正轴心。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1187,7 +1326,8 @@
       "text": "旁人嗤笑：“挑水还修井？真当自己是匠人？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1195,7 +1335,8 @@
       "text": "下一刻，水桶轻快上升。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1203,7 +1344,8 @@
       "text": "陆沉渊一手提桶，一手控绳，步伐如尺。两桶水悬在扁担两端，不晃不溅，力量顺肩入脊，再由玄骨卸到足底。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1213,7 +1355,8 @@
       "text": "挑水三百缸，天色未暗便完成。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1221,7 +1364,8 @@
       "text": "胖管事坐不住了。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1229,7 +1373,8 @@
       "text": "等陆沉渊走向兽栏时，他已经从竹椅上站起，脸色阴沉得能滴水。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1239,7 +1384,8 @@
       "text": "兽栏最脏。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1247,7 +1393,8 @@
       "text": "里面关着低阶灵兽，脾气躁，粪污重，还有残留的药渣毒气。别说清扫，靠近久了都容易头晕。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1255,7 +1402,8 @@
       "text": "胖管事故意把最难的十间派给他，其中两间关着暴躁的赤角兽。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1263,7 +1411,8 @@
       "text": "陆沉渊站在兽栏前，看着那头赤角兽撞得木栏砰砰作响。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1273,7 +1422,8 @@
       "text": "“怕了？”胖管事冷笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1281,7 +1431,8 @@
       "text": "陆沉渊没有说话。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1291,7 +1442,8 @@
       "text": "他从旁边取来干草、盐石，又把药渣分成三份。前世他走过无数险地，见过比赤角兽凶上百倍的妖物。兽性再烈，也有饥渴、畏惧、领地和伤痛。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1299,7 +1451,8 @@
       "text": "他把盐石抛到角落，又将带苦味的药渣撒在栏口。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1307,7 +1460,8 @@
       "text": "赤角兽先是暴怒，随后嗅了嗅，竟慢慢退到角落啃盐石去了。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1315,7 +1469,8 @@
       "text": "陆沉渊提起长柄铲，入栏清扫。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1325,7 +1480,8 @@
       "text": "【借势成功：借兽性趋避之势。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1333,7 +1489,8 @@
       "text": "【获得显圣值+22。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1341,7 +1498,8 @@
       "text": "十间兽栏，黄昏前清完。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1349,7 +1507,8 @@
       "text": "当陆沉渊带着木牌回到任务墙前时，杂役院已经没人说话了。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1359,7 +1518,8 @@
       "text": "三百六十贡献。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1367,7 +1527,8 @@
       "text": "一天。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1375,7 +1536,8 @@
       "text": "不，半天多一点。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1383,7 +1545,8 @@
       "text": "胖管事盯着木牌，手指发抖：“你作弊。”",
       "kind": "dialogue",
       "speaker": "管事",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1391,7 +1554,8 @@
       "text": "陆沉渊抬眼：“哪条宗规说，做得快就是作弊？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1401,7 +1565,8 @@
       "text": "胖管事噎住。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1409,7 +1574,8 @@
       "text": "“任务你派的，印你盖的，活我做完了。”陆沉渊声音平静，“记账。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1419,7 +1585,8 @@
       "text": "院中所有杂役都看向胖管事。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1427,7 +1594,8 @@
       "text": "胖管事脸色青白，最后只能在账册上写下陆沉渊三个字，又狠狠添上贡献数。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1437,7 +1605,8 @@
       "text": "三百六十。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1445,7 +1614,8 @@
       "text": "这个数字落在账册上，比巴掌扇在他脸上还响。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1453,7 +1623,8 @@
       "text": "陆沉渊收回木牌，脑海中系统声响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1463,7 +1634,8 @@
       "text": "【宿主借宗规反制压迫，获得显圣值+50。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1471,7 +1643,8 @@
       "text": "【当前七日任务进度：贡献条件已超额完成。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1479,7 +1652,8 @@
       "text": "陆沉渊嘴角微扬。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1489,7 +1663,8 @@
       "text": "叶寒要他当杂役。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1497,7 +1672,8 @@
       "text": "赵岳要他熬死在杂役院。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1505,7 +1681,8 @@
       "text": "可他们忘了，杂役院虽然低贱，却是宗门规则最密集的地方。任务有账，贡献有册，晋升有条文。只要他把每一条都踩准，谁压他，谁就会替他铺路。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1513,7 +1690,8 @@
       "text": "夜色降下，杂役院众人陆续散去。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1521,7 +1699,8 @@
       "text": "陆沉渊刚准备回住处，院角一间破屋里传出沙哑声音。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1531,7 +1710,8 @@
       "text": "“小子，过来。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1539,7 +1719,8 @@
       "text": "他转头看去。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1547,7 +1728,8 @@
       "text": "那破屋门口坐着一个老头，头发花白，衣衫洗得发灰，手里拄着一根断木棍。白日里陆沉渊做任务时，他一直在看，却从未开口。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1557,7 +1739,8 @@
       "text": "“前辈有事？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1565,7 +1748,8 @@
       "text": "老头咧嘴，露出几颗残牙：“别叫前辈，我就是个快入土的看库老杂役。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1573,7 +1757,8 @@
       "text": "陆沉渊走过去。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1583,7 +1768,8 @@
       "text": "老头上下打量他，浑浊眼里闪过一丝难以察觉的亮。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1591,7 +1777,8 @@
       "text": "“你会借力。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1599,7 +1786,8 @@
       "text": "“做杂活而已。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1607,7 +1795,8 @@
       "text": "“放屁。”老头哼了一声，“劈柴借木纹，挑水借井轮，扫兽栏借兽性。杂活人人会做，借势不是人人会。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1615,7 +1804,8 @@
       "text": "陆沉渊眼神微动，却仍然不动声色。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1625,7 +1815,8 @@
       "text": "老头从屋里拖出一个长条破布包，丢到他脚边。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1633,7 +1824,8 @@
       "text": "“拿着。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1641,7 +1833,8 @@
       "text": "陆沉渊打开布包。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1651,7 +1844,8 @@
       "text": "里面是一把断剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1659,7 +1853,8 @@
       "text": "剑身只剩半截，锈迹斑斑，剑脊上有一道深黑裂痕，像被雷火劈过。剑柄缠布腐烂，护手也缺了一角。若丢在废铁堆里，怕是连铁匠都懒得多看。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1667,7 +1862,8 @@
       "text": "可陆沉渊握住剑柄的瞬间，玄骨忽然轻轻一震。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1677,7 +1873,8 @@
       "text": "很轻。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1685,7 +1882,8 @@
       "text": "却真实存在。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1693,7 +1891,8 @@
       "text": "老头盯着他的手，低声道：“这剑在杂役院废库里躺了很多年，没人拔得动，也没人修得好。今日它动了一下。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1701,7 +1900,8 @@
       "text": "陆沉渊抬眸。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1711,7 +1911,8 @@
       "text": "“为什么给我？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1719,7 +1920,8 @@
       "text": "老头笑了笑，声音低哑。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1727,7 +1929,8 @@
       "text": "“因为你今天被人压成杂役，却不像来受苦的。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1735,7 +1938,8 @@
       "text": "“那像什么？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1744,6 +1948,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1751,7 +1956,8 @@
       "text": "“像来清账的。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     }
   ]

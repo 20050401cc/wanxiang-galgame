@@ -9,7 +9,8 @@
       "text": "贡献殿前，人声比往日更密。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "陆沉渊踏上石阶时，殿内原本嘈杂的议论声忽然低了半截。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -28,6 +30,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -36,6 +39,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -44,6 +48,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -53,7 +58,8 @@
       "text": "“他来交任务？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -61,7 +67,8 @@
       "text": "“一个刚恢复外门身份的人，能交什么高阶任务？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -69,7 +76,8 @@
       "text": "“听说他这两日一直在废矿区搬石。莫不是搬了几块烂矿来换贡献？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -77,7 +85,8 @@
       "text": "议论声里，贡献殿执事台后，一名青衣弟子抬起头，眼底闪过冷意。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -85,7 +94,8 @@
       "text": "赵平。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -94,6 +104,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -102,6 +113,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -109,7 +121,8 @@
       "text": "叶寒的意思很简单：废不了陆沉渊，也要让他寸步难行。挑战榜可以靠剑赢，宗门资源却要靠贡献换。只要贡献殿压住他，丹药、功法、修补兵器的资格，他一样拿不到。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -119,7 +132,8 @@
       "text": "陆沉渊走到柜台前，将包裹放下。",
       "kind": "narration",
       "speaker": "",
-      "background": "rebirth_room",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -129,7 +143,8 @@
       "text": "“交任务。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -137,7 +152,8 @@
       "text": "赵平慢条斯理地翻开任务册：“姓名。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -145,7 +161,8 @@
       "text": "“陆沉渊。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -155,7 +172,8 @@
       "text": "殿内又静了一瞬。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -163,7 +181,8 @@
       "text": "赵平嘴角微挑，“原来是陆师弟。昨日刚上榜，今日就急着来换贡献，倒是勤勉。任务牌拿来。”",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -171,7 +190,8 @@
       "text": "陆沉渊递出一枚木牌。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -181,7 +201,8 @@
       "text": "赵平扫了一眼，眉头立刻皱起，“废矿区清理任务？搬运坍塌矿石三百斤，基础贡献二十。你拿这个来交？”",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -189,7 +210,8 @@
       "text": "“任务牌只是一项。我另有材料上缴。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -197,7 +219,8 @@
       "text": "“材料？”赵平笑了，“废矿区早被掏空几十年，连碎灵砂都淘不出半两。陆师弟，挑战榜上赢了几场，莫不是以为自己眼力也能压过贡献殿？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -205,7 +228,8 @@
       "text": "陆沉渊没有争辩，只抬手解开灰布。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -215,7 +239,8 @@
       "text": "包裹里滚出几块乌黑矿石，表面粗糙，看上去与废矿区随处可见的焦石没有区别。唯独其中一块石心裂开半寸，隐隐透出暗金色纹路，像沉睡在灰烬里的火线。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -223,7 +248,8 @@
       "text": "旁边几个弟子看了一眼，嗤笑出声。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -231,7 +257,8 @@
       "text": "“这不就是烂玄铁渣？”",
       "kind": "dialogue",
       "speaker": "弟子",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -239,7 +266,8 @@
       "text": "“废矿搬来的东西，也敢说高阶？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -247,7 +275,8 @@
       "text": "赵平用铁尺敲了敲矿石，发出沉闷声响。他甚至没有拿起细看，便在册上写下一行字。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -255,7 +284,8 @@
       "text": "“废矿残渣，杂质过重，可按玄铁下品碎料计。五块，共计三点贡献。加上清理任务二十点，总计二十三点。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -263,7 +293,8 @@
       "text": "他说完，将一枚贡献玉牌随手推来。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -271,7 +302,8 @@
       "text": "陆沉渊没有接。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -281,7 +313,8 @@
       "text": "“宗规第七卷，贡献核验篇第三条。凡弟子上缴疑似高阶材料，核验人必须以三步法鉴定：观纹、试性、验灵。若未经三步定品便压级入库，按侵吞宗门资源论处。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -289,7 +322,8 @@
       "text": "赵平手中铁尺一顿。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -297,7 +331,8 @@
       "text": "殿内众人也安静下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -305,7 +340,8 @@
       "text": "宗规这种东西，大多数弟子只背处罚条款，没人会闲到去翻贡献核验篇。可陆沉渊从杂役院起家，靠的就是宗规两字把人一寸寸压回去。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -315,7 +351,8 @@
       "text": "赵平脸色微沉，“陆师弟，你这是在教我做事？”",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -323,7 +360,8 @@
       "text": "“不是教你。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -331,7 +369,8 @@
       "text": "陆沉渊抬眼，“是在提醒你别把手伸进不该伸的账里。”",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -341,7 +380,8 @@
       "text": "赵平冷笑，“好，那我便按规矩验给你看。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -349,7 +389,8 @@
       "text": "他取出测灵针，随手扎入第一块矿石。测灵针微微一亮，旋即黯淡。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -357,7 +398,8 @@
       "text": "赵平立刻道：“灵性微弱，下品。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -365,7 +407,8 @@
       "text": "“你验的是外层焦壳。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -373,7 +416,8 @@
       "text": "“矿石外层也是矿石的一部分。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -381,7 +425,8 @@
       "text": "陆沉渊伸手，从台上取过小锤。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -391,7 +436,8 @@
       "text": "赵平喝道：“谁准你动贡献殿器具？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -399,7 +445,8 @@
       "text": "“宗规第七卷第四条，上缴者若对核验结果有异，可请求公开复验，并可自行剖开样材，但不得损毁核心。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -407,7 +454,8 @@
       "text": "陆沉渊看着他，“我请求公开复验。”",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -417,7 +465,8 @@
       "text": "殿内不少弟子倒吸一口冷气。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -425,7 +474,8 @@
       "text": "公开复验不是小事。一旦闹开，若赵平真压了材料，不但要赔贡献，还要记过。若陆沉渊胡搅蛮缠，也会被扣恶意扰殿之罪。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -435,7 +485,8 @@
       "text": "赵平眼神发寒。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -443,7 +494,8 @@
       "text": "他本想随便压价，将东西收走。赵岳说过，陆沉渊最近在废矿区似乎发现了什么，不管是什么，先扣下来再说。可他没想到陆沉渊一上来就掀宗规。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -453,7 +505,8 @@
       "text": "“复验便复验。”赵平咬牙，“若验不出高阶材料，你今日扰乱贡献殿，当场扣一百贡献。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -461,7 +514,8 @@
       "text": "“可以。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -469,7 +523,8 @@
       "text": "陆沉渊举锤落下。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -479,7 +534,8 @@
       "text": "咔。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -487,7 +543,8 @@
       "text": "焦黑矿壳裂开，一道暗金色脉络骤然亮起，殿内温度仿佛瞬间升高。那纹路不是普通矿纹，而像雷火烧过后的细小符线，彼此交错，在石心深处凝成天然印痕。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -495,7 +552,8 @@
       "text": "测灵针尚未靠近，便嗡地一声弹起。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -503,7 +561,8 @@
       "text": "赵平脸色微变。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -511,7 +570,8 @@
       "text": "旁边一名老执役原本半闭着眼，此时猛地睁开。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -519,7 +579,8 @@
       "text": "“拿鉴灵盘来。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -527,7 +588,8 @@
       "text": "赵平手指一僵，“王执役，不过是些矿渣……”",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -535,7 +597,8 @@
       "text": "“拿来。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -543,7 +606,8 @@
       "text": "老执役声音不高，却压得全殿一静。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -551,7 +615,8 @@
       "text": "鉴灵盘取来，矿心放上去的一瞬，三圈纹路同时亮起，最外圈呈赤色，中圈呈金色，内圈则闪过一缕黑雷般的幽光。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -560,6 +625,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -568,6 +634,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -576,6 +643,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -584,6 +652,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -594,6 +663,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -601,7 +671,8 @@
       "text": "陆沉渊淡淡道：“宗规第五卷，任务归属篇第十一条。宗门废弃区域内，弟子执行清理任务时发现可用材料，若非任务指定回收物，按发现上缴计贡献，宗门保留优先收购权。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -611,7 +682,8 @@
       "text": "他又取出一张拓印纸，放在台面。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -619,7 +691,8 @@
       "text": "“这是废矿区第七坑的搬运记录。今日卯时，杂役院三名监工签了石车数目。此矿出自我负责的第三车，第七坑封条未破，任务牌在此。若有人想说我私带外物入宗，可以查守山登记。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -627,7 +700,8 @@
       "text": "证据一层压一层。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -635,7 +709,8 @@
       "text": "赵平想压价，陆沉渊便把账铺开；赵平想扣归属，陆沉渊便拿宗规封口；赵平想拖延，陆沉渊便把任务记录和封条摆上台面。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -645,7 +720,8 @@
       "text": "这不是来交任务。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -653,7 +729,8 @@
       "text": "这是来清账。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -661,7 +738,8 @@
       "text": "王执役看了赵平一眼，神情里已有不满，“公开复验成立。陆沉渊上缴雷烬玄金，先称重。”",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -671,7 +749,8 @@
       "text": "称重结果很快出来。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -679,7 +758,8 @@
       "text": "可用矿心共一斤六两，按旧价折算四千八百贡献。因雷烬玄金多年未见，另加稀缺材料补偿一千贡献。清理任务二十贡献照计。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -687,7 +767,8 @@
       "text": "合计五千八百二十贡献。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -695,7 +776,8 @@
       "text": "数字报出，贡献殿内所有弟子都沉默了。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -704,6 +786,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -712,6 +795,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -720,6 +804,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -730,6 +815,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -738,6 +824,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -746,6 +833,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -756,6 +844,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -763,7 +852,8 @@
       "text": "可陆沉渊眼中，系统界面已浮现一行冷光。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": [
         "lu_chenyuan"
       ]
@@ -773,7 +863,8 @@
       "text": "【鉴宝术触发。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -781,7 +872,8 @@
       "text": "【物品：尘封秘境钥印残片。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -789,7 +881,8 @@
       "text": "【状态：被雷烬玄金外壳遮蔽，需以开脉气血激活。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -797,7 +890,8 @@
       "text": "【用途：可开启青岚旧脉封存小秘境之一。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -805,7 +899,8 @@
       "text": "【清算提示：此物涉及外门资源暗账，若公开鉴出，可借势反制。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -813,7 +908,8 @@
       "text": "赵平压着怒意道：“这东西一看就是废石，陆沉渊，你还想闹到什么时候？”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -823,7 +919,8 @@
       "text": "“按疑似古物核验。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -831,7 +928,8 @@
       "text": "“古物？”赵平几乎笑出声，“废矿区挖出来的破石片，你说是古物？”",
       "kind": "dialogue",
       "speaker": "长老",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -839,7 +937,8 @@
       "text": "陆沉渊没有看他，只看向王执役，“宗规第九卷，旧物封存篇第二条，凡带有阵纹、宗印、秘钥痕迹之物，不得由普通核验人私自定废，需送长老阁或由执役公开初验。”",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -849,7 +948,8 @@
       "text": "王执役皱眉接过石片。",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -857,7 +957,8 @@
       "text": "他看了片刻，摇头，“外纹被封死，看不出。”",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -865,7 +966,8 @@
       "text": "赵平立刻道：“既看不出，便不能按古物计。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -873,7 +975,8 @@
       "text": "陆沉渊伸手按在石片上，“我可激活。”",
       "kind": "narration",
       "speaker": "",
-      "background": "law_enforcement_hall",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -884,6 +987,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -892,6 +996,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -900,6 +1005,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -908,6 +1014,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -918,6 +1025,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -926,6 +1034,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -934,6 +1043,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -942,6 +1052,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -950,6 +1061,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -958,6 +1070,7 @@
       "kind": "dialogue",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -966,6 +1079,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -973,7 +1087,8 @@
       "text": "青岚宗立宗之前，山中曾有旧脉秘境，后来因阵法残破封存多年。宗门每隔数年都会派人寻找钥印，却始终无果。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -981,7 +1096,8 @@
       "text": "如今，一枚钥印残片竟从废矿区被陆沉渊搬了出来。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -991,7 +1107,8 @@
       "text": "赵平脸色惨白。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -999,7 +1116,8 @@
       "text": "这已经不是压价的问题。若真被追查，废矿区为何多年无人细查、贡献殿为何想把钥印定废、赵岳又为何提前吩咐扣下陆沉渊所得，都会被拉到明面上。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1009,7 +1127,8 @@
       "text": "陆沉渊收回手。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1019,7 +1138,8 @@
       "text": "系统提示同时响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1027,7 +1147,8 @@
       "text": "【公开鉴出尘封秘境钥印，借势成功。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1035,7 +1156,8 @@
       "text": "【获得震惊值：2600。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1043,7 +1165,8 @@
       "text": "【获得显圣值：900。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1051,7 +1174,8 @@
       "text": "【获得因果点：1。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1059,7 +1183,8 @@
       "text": "【当前因果线：青岚旧脉秘境。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "qinglan_zong_gate",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1067,7 +1192,8 @@
       "text": "王执役深吸一口气，将钥印放入封阵盒，“此物暂封贡献殿，由长老阁定夺。陆沉渊发现并上缴钥印，按宗门旧例，记特殊贡献。初记三千贡献，后续秘境若开启，再行补偿进入名额。”",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1077,7 +1203,8 @@
       "text": "“进入名额”四字一出，所有人的眼神都变了。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1085,7 +1212,8 @@
       "text": "贡献再多，也只是资源。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1093,7 +1221,8 @@
       "text": "秘境名额，却可能改命。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1101,7 +1230,8 @@
       "text": "赵平张了张嘴，“王执役，此事是否该先请示赵师兄……”",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1110,6 +1240,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1118,6 +1249,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1126,6 +1258,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1136,6 +1269,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1144,6 +1278,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1152,6 +1287,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1162,6 +1298,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1170,6 +1307,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1178,6 +1316,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1188,6 +1327,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1196,6 +1336,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1204,6 +1345,7 @@
       "kind": "dialogue",
       "speaker": "弟子",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1212,6 +1354,7 @@
       "kind": "dialogue",
       "speaker": "弟子",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1220,6 +1363,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1228,6 +1372,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1236,6 +1381,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1243,7 +1389,8 @@
       "text": "赵岳望向贡献殿方向，声音森冷：“秘境线索，他拿不稳。明日剑台，让他连拿剑的手都留下。”",
       "kind": "dialogue",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1251,7 +1398,8 @@
       "text": "与此同时，陆沉渊走过石桥，玄烬残剑在背后轻轻震了一下。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1261,7 +1409,8 @@
       "text": "像是在回应即将到来的杀局。",
       "kind": "narration",
       "speaker": "",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1269,7 +1418,8 @@
       "text": "他没有回头，只低声道：“来得正好。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sect_trial_realm",
+      "background": "qinglan_zong_gate",
+      "overlay": "",
       "characters": []
     }
   ]
