@@ -1,6 +1,7 @@
 const SAVE_KEY = "wanxiang-galgame-save-v5";
 const SAVE_SLOTS_KEY = "wanxiang-galgame-save-slots-v1";
-const BUILD_ID = "20260727-text-reveal";
+const READ_PROGRESS_KEY = "wanxiang-galgame-read-progress-v1";
+const BUILD_ID = "20260727-read-progress";
 
 const app = document.querySelector("#app");
 const background = document.querySelector("#background");
@@ -72,6 +73,7 @@ const state = {
   activeBackground: background,
   chapter: null,
   chapterCache: new Map(),
+  readProgress: {},
   loadingChapter: false,
   toastTimer: null,
   settings: {
@@ -333,6 +335,51 @@ function currentTextPage() {
   return state.textPages[state.textPageIndex] || currentBeat()?.text || "";
 }
 
+function loadReadProgress() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(READ_PROGRESS_KEY) || "{}");
+    const storedChapters = parsed?.chapters;
+    if (!storedChapters || typeof storedChapters !== "object" || Array.isArray(storedChapters)) {
+      return {};
+    }
+    const progress = {};
+    for (const chapter of state.data.chapters) {
+      const readCount = Number(storedChapters[chapter.id]);
+      if (!Number.isInteger(readCount) || readCount <= 0) continue;
+      progress[chapter.id] = Math.min(chapter.beatCount, readCount);
+    }
+    return progress;
+  } catch {
+    return {};
+  }
+}
+
+function writeReadProgress() {
+  try {
+    localStorage.setItem(READ_PROGRESS_KEY, JSON.stringify({
+      version: 1,
+      chapters: state.readProgress,
+      updatedAt: new Date().toISOString(),
+    }));
+  } catch {
+    // Reading must continue even if private mode or storage quotas block persistence.
+  }
+}
+
+function chapterReadCount(chapter) {
+  return Math.max(0, Math.min(chapter.beatCount, Number(state.readProgress[chapter.id]) || 0));
+}
+
+function markCurrentBeatRead() {
+  const chapter = currentChapter();
+  if (!chapter || state.textPageIndex < state.textPages.length - 1) return;
+  const readCount = Math.min(chapter.beatCount, state.beatIndex + 1);
+  if (readCount <= chapterReadCount(chapter)) return;
+  state.readProgress[chapter.id] = readCount;
+  writeReadProgress();
+  updateChapterProgressItem(state.chapterIndex);
+}
+
 function cancelTextRevealAnimation() {
   window.clearTimeout(state.revealTimer);
   state.revealTimer = null;
@@ -367,6 +414,7 @@ function finishTextReveal({ schedule = true } = {}) {
   storyText.textContent = fullText;
   storyText.setAttribute("aria-label", fullText);
   app.dataset.textReveal = "complete";
+  markCurrentBeatRead();
   updateNextButtonLabel();
   if (schedule && state.auto) scheduleAuto();
 }
@@ -897,6 +945,50 @@ async function continueFromSave() {
   }
 }
 
+function readProgressTotals() {
+  return state.data.chapters.reduce((totals, chapter) => {
+    const readCount = chapterReadCount(chapter);
+    totals.beats += readCount;
+    if (readCount >= chapter.beatCount) totals.chapters += 1;
+    return totals;
+  }, { beats: 0, chapters: 0 });
+}
+
+function renderChapterStats(visibleCount = null) {
+  const totals = readProgressTotals();
+  const query = chapterSearch.value.trim();
+  if (query) {
+    chapterStats.textContent = (
+      `匹配 ${visibleCount ?? chapterList.querySelectorAll(".chapter-item").length}`
+      + ` / ${state.data.chapters.length} 章 · 已读 ${totals.beats.toLocaleString("zh-CN")} 段`
+    );
+    return;
+  }
+  chapterStats.textContent = (
+    `共 ${state.data.chapters.length} 章 · 已读 ${totals.beats.toLocaleString("zh-CN")}`
+    + ` / ${state.data.meta.beatCount.toLocaleString("zh-CN")} 段 · 完成 ${totals.chapters} 章`
+  );
+}
+
+function applyChapterProgress(item, chapter) {
+  const readCount = chapterReadCount(chapter);
+  const isComplete = readCount >= chapter.beatCount;
+  const stateName = isComplete ? "complete" : readCount > 0 ? "reading" : "unread";
+  const label = isComplete ? "已读完" : readCount > 0 ? `${readCount} / ${chapter.beatCount}` : "未读";
+  const percent = chapter.beatCount > 0 ? (readCount / chapter.beatCount) * 100 : 0;
+  item.dataset.readState = stateName;
+  item.querySelector(".chapter-item-progress").textContent = label;
+  item.querySelector(".chapter-progress-fill").style.width = `${Math.min(100, percent)}%`;
+  item.setAttribute("aria-label", `${chapter.index}. ${chapter.title}，${label}`);
+}
+
+function updateChapterProgressItem(chapterIndex) {
+  const chapter = state.data.chapters[chapterIndex];
+  const item = chapterList.querySelector(`.chapter-item[data-index="${chapterIndex}"]`);
+  if (chapter && item) applyChapterProgress(item, chapter);
+  renderChapterStats();
+}
+
 function renderChapterList() {
   chapterList.innerHTML = "";
   const query = chapterSearch.value.trim().toLocaleLowerCase();
@@ -904,15 +996,27 @@ function renderChapterList() {
     if (!query) return true;
     return `${chapter.index} ${chapter.title}`.toLocaleLowerCase().includes(query);
   });
-  chapterStats.textContent = query
-    ? `匹配 ${visibleChapters.length} / ${state.data.chapters.length} 章`
-    : `共 ${state.data.chapters.length} 章 · 当前第 ${state.chapterIndex + 1} 章`;
+
   for (const chapter of visibleChapters) {
     const item = document.createElement("button");
     item.type = "button";
     item.className = "chapter-item";
     item.dataset.index = String(chapter.index - 1);
-    item.textContent = `${chapter.index}. ${chapter.title}`;
+
+    const title = document.createElement("span");
+    title.className = "chapter-item-title";
+    title.textContent = `${chapter.index}. ${chapter.title}`;
+    const progress = document.createElement("span");
+    progress.className = "chapter-item-progress";
+    const track = document.createElement("span");
+    track.className = "chapter-progress-track";
+    track.setAttribute("aria-hidden", "true");
+    const fill = document.createElement("span");
+    fill.className = "chapter-progress-fill";
+    track.appendChild(fill);
+    item.append(title, progress, track);
+    applyChapterProgress(item, chapter);
+
     item.addEventListener("click", async () => {
       chapterPanel.classList.remove("is-open");
       await goToChapter(chapter.index - 1, 0);
@@ -920,15 +1024,14 @@ function renderChapterList() {
     chapterList.appendChild(item);
   }
   markActiveChapter();
+  renderChapterStats(visibleChapters.length);
 }
 
 function markActiveChapter() {
   for (const item of chapterList.querySelectorAll(".chapter-item")) {
     item.classList.toggle("is-active", Number(item.dataset.index) === state.chapterIndex);
   }
-  if (!chapterSearch.value.trim()) {
-    chapterStats.textContent = `共 ${state.data.chapters.length} 章 · 当前第 ${state.chapterIndex + 1} 章`;
-  }
+  renderChapterStats();
 }
 
 function renderLog() {
@@ -1180,6 +1283,7 @@ async function boot() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     state.data = await response.json();
     applySettings();
+    state.readProgress = loadReadProgress();
     titleChapterCount.textContent = state.data.meta.chapterCount.toLocaleString("zh-CN");
     titleBeatCount.textContent = state.data.meta.beatCount.toLocaleString("zh-CN");
     titleMeta.textContent = `${state.data.meta.chapterCount} 章 · ${state.data.meta.beatCount} 段原文 · ${state.data.meta.dialogueCount ?? "—"} 条对白 · 分章懒加载`;

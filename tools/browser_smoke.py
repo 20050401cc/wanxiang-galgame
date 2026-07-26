@@ -61,6 +61,11 @@ def main(args: argparse.Namespace) -> None:
             desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             wait_for_scene(desktop)
             assert desktop.locator("#storyText").inner_text() == "烈火从骨缝里钻出来。"
+            read_progress = desktop.evaluate(
+                "JSON.parse(localStorage.getItem('wanxiang-galgame-read-progress-v1'))"
+            )
+            assert read_progress["version"] == 1
+            assert read_progress["chapters"]["ch0001"] == 1
             assert desktop.locator("#app").get_attribute("data-background") == "sacrifice_hall"
             assert desktop.locator("#app").get_attribute("data-overlay") == ""
             assert desktop.locator("#systemOverlay.is-active").count() == 0
@@ -109,9 +114,34 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#app").get_attribute("data-overlay") == ""
             assert desktop.locator("#systemOverlay.is-active").count() == 0
 
+            assert desktop.evaluate("state.readProgress.ch0001") == 52
             desktop.click("#chapterBtn")
+            assert desktop.locator(
+                ".chapter-item[data-index='0'] .chapter-item-progress"
+            ).inner_text() == "52 / 172"
+            assert desktop.locator(
+                ".chapter-item[data-index='0']"
+            ).get_attribute("data-read-state") == "reading"
+            assert "已读 52 / 25,330 段" in desktop.locator("#chapterStats").inner_text()
+            desktop.wait_for_timeout(350)
+            desktop_chapter_box = desktop.locator("#chapterPanel").bounding_box()
+            assert desktop_chapter_box and desktop_chapter_box["x"] >= 0
+            desktop.screenshot(path=str(screenshots / "desktop-chapter-progress-current.png"))
+            desktop.evaluate("() => goToChapter(0, 171, Number.MAX_SAFE_INTEGER)")
+            desktop.wait_for_function(
+                "document.querySelector('#beatIndex').textContent === '172'"
+            )
+            assert desktop.evaluate("state.readProgress.ch0001") == 172
+            assert desktop.locator(
+                ".chapter-item[data-index='0'] .chapter-item-progress"
+            ).inner_text() == "已读完"
+            assert desktop.locator(
+                ".chapter-item[data-index='0']"
+            ).get_attribute("data-read-state") == "complete"
+            assert "完成 1 章" in desktop.locator("#chapterStats").inner_text()
             desktop.fill("#chapterSearch", "第四十章")
             assert desktop.locator(".chapter-item").count() == 1
+            assert desktop.locator(".chapter-item .chapter-item-progress").inner_text() == "未读"
             desktop.click(".chapter-item")
             desktop.wait_for_function(
                 "document.querySelector('#chapterLabel').textContent.includes('第四十章')"
@@ -142,6 +172,16 @@ def main(args: argparse.Namespace) -> None:
 
             desktop.click("#nextBtn")
             assert desktop.locator("#beatIndex").inner_text() == "002"
+            chapter_40_page_count = int(
+                desktop.locator("#app").get_attribute("data-text-pages")
+            )
+            assert chapter_40_page_count > 1
+            assert desktop.evaluate("state.readProgress.ch0040") == 1
+            for page_number in range(2, chapter_40_page_count + 1):
+                desktop.click("#nextBtn")
+                assert desktop.locator("#beatIndex").inner_text() == "002"
+                assert desktop.locator("#app").get_attribute("data-text-page") == str(page_number)
+            assert desktop.evaluate("state.readProgress.ch0040") == 2
             desktop.click("#logBtn")
             assert desktop.locator(".log-item").count() >= 2
             desktop.screenshot(path=str(screenshots / "desktop-log-current.png"))
@@ -158,7 +198,18 @@ def main(args: argparse.Namespace) -> None:
                 "document.querySelector('#beatIndex').textContent === '001'"
             )
             assert desktop.locator("#beatIndex").inner_text() == "001"
+            read_progress_before_reload = desktop.evaluate(
+                "JSON.parse(localStorage.getItem('wanxiang-galgame-read-progress-v1'))"
+            )
+            assert read_progress_before_reload["chapters"]["ch0040"] == 2
             desktop.reload(wait_until="networkidle")
+            read_progress_after_reload = desktop.evaluate(
+                "JSON.parse(localStorage.getItem('wanxiang-galgame-read-progress-v1'))"
+            )
+            assert read_progress_after_reload == read_progress_before_reload
+            assert desktop.locator(
+                ".chapter-item[data-index='39'] .chapter-item-progress"
+            ).inner_text() == "2 / 239"
             assert desktop.locator("#continueBtn").inner_text() == "继续第 40 章"
             desktop.click("#continueBtn")
             desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
@@ -174,6 +225,7 @@ def main(args: argparse.Namespace) -> None:
             )
             assert int(desktop.locator("#app").get_attribute("data-text-pages")) > 1
             assert desktop.locator("#app").get_attribute("data-text-page") == "1"
+            assert desktop.evaluate("state.readProgress.ch0007 || 0") == 0
             full_paragraph = desktop.evaluate("currentBeat().text")
 
             desktop.click("#settingsBtn")
@@ -182,6 +234,11 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#storyText").inner_text() == full_paragraph
             desktop.check("#paginateTextToggle")
             desktop.click("#closeSettingsBtn")
+            desktop.evaluate(
+                "delete state.readProgress.ch0007; "
+                "writeReadProgress(); updateChapterProgressItem(6)"
+            )
+            assert desktop.evaluate("state.readProgress.ch0007 || 0") == 0
 
             page_count = int(desktop.locator("#app").get_attribute("data-text-pages"))
             assert page_count > 1
@@ -198,10 +255,14 @@ def main(args: argparse.Namespace) -> None:
                 assert desktop.locator("#storyText").evaluate(
                     "(el) => el.scrollHeight <= el.clientHeight + 1"
                 )
+                read_count = desktop.evaluate("state.readProgress.ch0007 || 0")
+                assert read_count == (36 if page_number == page_count else 0)
             assert "".join(page_fragments) == full_paragraph
+            assert desktop.evaluate("state.readProgress.ch0007") == 36
             assert desktop.locator("#nextBtnLabel").inner_text() == "下一句"
 
             desktop.click("#prevBtn")
+            assert desktop.evaluate("state.readProgress.ch0007") == 36
             saved_page = desktop.locator("#app").get_attribute("data-text-page")
             saved_page_text = desktop.locator("#storyText").inner_text()
             saved_before_reload = desktop.evaluate(
@@ -298,6 +359,21 @@ def main(args: argparse.Namespace) -> None:
             assert box and box["width"] <= 390 and box["height"] > 180
             assert mobile.locator(".hud-actions button:visible").count() == 2
             assert mobile.locator(".character.is-visible").count() <= 2
+            mobile.click("#chapterBtn")
+            assert mobile.locator("#chapterPanel.is-open").count() == 1
+            assert mobile.locator(
+                ".chapter-item[data-index='0'] .chapter-item-progress"
+            ).inner_text() == "1 / 172"
+            assert mobile.locator(
+                ".chapter-item[data-index='6'] .chapter-item-progress"
+            ).inner_text() == "未读"
+            mobile.wait_for_timeout(350)
+            mobile_chapter_box = mobile.locator("#chapterPanel").bounding_box()
+            assert mobile_chapter_box and mobile_chapter_box["x"] >= 0
+            assert mobile_chapter_box["width"] <= 390
+            assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth") is True
+            mobile.screenshot(path=str(screenshots / "mobile-chapter-progress-current.png"))
+            mobile.click("#closeChapterBtn")
             mobile.click("#moreBtn")
             assert mobile.locator(".hud-actions button:visible").count() == 6
             assert mobile.locator("#moreBtn").get_attribute("aria-expanded") == "true"
