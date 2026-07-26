@@ -500,6 +500,18 @@ h1 {
   animation: none !important;
 }
 
+.story-text.is-revealing::after {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 1.05em;
+  margin-left: 0.18em;
+  vertical-align: -0.12em;
+  background: rgba(240, 204, 123, 0.86);
+  box-shadow: 0 0 10px rgba(211, 173, 98, 0.42);
+  animation: reveal-caret 720ms steps(1, end) infinite;
+}
+
 .controls {
   display: grid;
   grid-template-columns: 54px minmax(72px, 120px) 1fr;
@@ -654,6 +666,11 @@ h1 {
 @keyframes text-arrive {
   from { opacity: 0.35; transform: translateY(4px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes reveal-caret {
+  0%, 46% { opacity: 0.95; }
+  47%, 100% { opacity: 0.16; }
 }
 
 html[data-reduce-motion="true"] *,

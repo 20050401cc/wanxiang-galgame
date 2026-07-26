@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>万象清算 Galgame</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=20260727-pagination" />
+    <link rel="stylesheet" href="styles.css?v=20260727-text-reveal" />
   </head>
   <body>
     <div id="app" class="app is-loading">
@@ -36,7 +36,7 @@
               <button id="startBtn" class="primary-btn" type="button">进入第一章 <span>→</span></button>
               <button id="continueBtn" class="ghost-btn" type="button">读取存档</button>
             </div>
-            <p class="title-hint">← → 翻页 · Space 翻页 · L 回看 · C 目录 · S 设置 · V 存档</p>
+            <p class="title-hint">← → 翻页 · Space 补全 / 翻页 · L 回看 · C 目录 · S 设置 · V 存档</p>
           </div>
           <div class="title-corner-label" aria-hidden="true">FATE / 0001—0430</div>
         </section>
@@ -144,6 +144,10 @@
             <span>文字大小 <output id="fontSizeValue">20px</output></span>
             <input id="fontSizeRange" type="range" min="16" max="28" step="1" value="20" />
           </label>
+          <label class="setting-row" for="textSpeedRange">
+            <span>文字显现 <output id="textSpeedValue">标准</output></span>
+            <input id="textSpeedRange" type="range" min="0" max="3" step="1" value="2" />
+          </label>
           <label class="setting-row" for="autoScaleRange">
             <span>自动速度 <output id="autoScaleValue">标准</output></span>
             <input id="autoScaleRange" type="range" min="0.7" max="1.5" step="0.1" value="1" />
@@ -156,11 +160,11 @@
             <input id="paginateTextToggle" type="checkbox" checked />
             <span>长段落按自然标点分页</span>
           </label>
-          <p class="settings-note">分页模式会让“下一句”先翻完当前段落；自动播放按当前页长度计时。关闭后恢复为段落内滚动。</p>
+          <p class="settings-note">文字显现时点击或按 Space 会先补全当前页；再次操作才翻页。自动播放会等文字显现完成后再按当前页长度计时。</p>
         </div>
       </aside>
     </div>
 
-    <script src="app.js?v=20260727-pagination"></script>
+    <script src="app.js?v=20260727-text-reveal"></script>
   </body>
 </html>

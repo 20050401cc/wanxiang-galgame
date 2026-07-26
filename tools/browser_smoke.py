@@ -52,7 +52,10 @@ def main(args: argparse.Namespace) -> None:
             desktop.reload(wait_until="networkidle")
             desktop.wait_for_selector("#titleMeta")
             assert "430 章" in desktop.locator("#titleMeta").inner_text()
+            assert desktop.locator("#textSpeedValue").inner_text() == "标准"
             desktop.screenshot(path=str(screenshots / "desktop-title-current.png"), full_page=True)
+            desktop.evaluate("applySettings({ textSpeed: 0 })")
+            assert desktop.locator("#textSpeedValue").inner_text() == "即时"
 
             desktop.click("#startBtn")
             desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
@@ -118,6 +121,14 @@ def main(args: argparse.Namespace) -> None:
             desktop.click("#settingsBtn")
             desktop.locator("#fontSizeRange").evaluate("(el) => { el.value = '24'; el.dispatchEvent(new Event('input', { bubbles: true })); }")
             assert desktop.locator("#fontSizeValue").inner_text() == "24px"
+            desktop.locator("#textSpeedRange").evaluate(
+                "(el) => { el.value = '1'; el.dispatchEvent(new Event('input', { bubbles: true })); }"
+            )
+            assert desktop.locator("#textSpeedValue").inner_text() == "快速"
+            desktop.locator("#textSpeedRange").evaluate(
+                "(el) => { el.value = '0'; el.dispatchEvent(new Event('input', { bubbles: true })); }"
+            )
+            assert desktop.locator("#textSpeedValue").inner_text() == "即时"
             desktop.check("#reduceMotionToggle")
             assert desktop.locator("html").get_attribute("data-reduce-motion") == "true"
             desktop.click("#closeSettingsBtn")
@@ -153,6 +164,7 @@ def main(args: argparse.Namespace) -> None:
             desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             assert "第四十章" in desktop.locator("#chapterLabel").inner_text()
             assert desktop.locator("#fontSizeValue").inner_text() == "24px"
+            assert desktop.locator("#textSpeedValue").inner_text() == "即时"
             desktop.screenshot(path=str(screenshots / "desktop-current.png"), full_page=True)
 
             desktop.evaluate("() => goToChapter(6, 35, 0)")
@@ -229,8 +241,53 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#storyText").inner_text() == saved_page_text
             desktop.screenshot(path=str(screenshots / "desktop-pagination-current.png"))
 
+            desktop.evaluate(
+                "applySettings({ textSpeed: 3, reduceMotion: false }); "
+                "renderTextPage({ persist: false, schedule: false, reveal: true })"
+            )
+            desktop.wait_for_function(
+                "document.querySelector('#app').dataset.textReveal === 'active'"
+            )
+            reveal_beat = desktop.locator("#beatIndex").inner_text()
+            reveal_page = desktop.locator("#app").get_attribute("data-text-page")
+            reveal_full_text = desktop.evaluate("currentTextPage()")
+            desktop.wait_for_timeout(160)
+            reveal_partial_text = desktop.locator("#storyText").inner_text()
+            assert 0 < len(reveal_partial_text) < len(reveal_full_text)
+            assert desktop.locator("#storyText").get_attribute("aria-label") == reveal_full_text
+            assert desktop.locator("#nextBtnLabel").inner_text() == "显示全文"
+            desktop.screenshot(path=str(screenshots / "desktop-reveal-current.png"))
+
+            desktop.click("#autoBtn")
+            assert desktop.evaluate("state.auto && state.autoTimer === null") is True
+            desktop.click("#nextBtn")
+            assert desktop.locator("#beatIndex").inner_text() == reveal_beat
+            assert desktop.locator("#app").get_attribute("data-text-page") == reveal_page
+            assert desktop.locator("#app").get_attribute("data-text-reveal") == "complete"
+            assert desktop.locator("#storyText").inner_text() == reveal_full_text
+            assert desktop.evaluate("state.autoTimer !== null") is True
+            desktop.click("#autoBtn")
+
+            desktop.click("#nextBtn")
+            assert desktop.locator("#beatIndex").inner_text() == reveal_beat
+            assert int(desktop.locator("#app").get_attribute("data-text-page")) == int(reveal_page) + 1
+            assert desktop.locator("#app").get_attribute("data-text-reveal") == "active"
+            desktop.keyboard.press("Space")
+            assert desktop.locator("#app").get_attribute("data-text-reveal") == "complete"
+            desktop.evaluate(
+                "applySettings({ textSpeed: 3, reduceMotion: true }); "
+                "renderTextPage({ persist: false, schedule: false, reveal: true })"
+            )
+            assert desktop.locator("#app").get_attribute("data-text-reveal") == "complete"
+            assert desktop.locator("#storyText").inner_text() == desktop.evaluate("currentTextPage()")
+            desktop.evaluate(
+                "applySettings({ textSpeed: 0, reduceMotion: false }); "
+                "finishTextReveal({ schedule: false }); save(false)"
+            )
+
             mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, device_scale_factor=2)
             mobile.goto(url, wait_until="networkidle")
+            mobile.evaluate("applySettings({ textSpeed: 0 })")
             mobile.click("#startBtn")
             mobile.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             assert mobile.locator("#titleScreen").evaluate("(el) => getComputedStyle(el).visibility") == "hidden"
@@ -271,6 +328,27 @@ def main(args: argparse.Namespace) -> None:
             )
             assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth") is True
             mobile.screenshot(path=str(screenshots / "mobile-pagination-current.png"))
+
+            mobile.evaluate(
+                "applySettings({ textSpeed: 3, reduceMotion: false }); "
+                "renderTextPage({ persist: false, schedule: false, reveal: true })"
+            )
+            mobile.wait_for_function(
+                "document.querySelector('#app').dataset.textReveal === 'active'"
+            )
+            mobile_reveal_beat = mobile.locator("#beatIndex").inner_text()
+            mobile_reveal_page = mobile.locator("#app").get_attribute("data-text-page")
+            mobile_reveal_full_text = mobile.evaluate("currentTextPage()")
+            mobile.wait_for_timeout(160)
+            mobile_reveal_partial_text = mobile.locator("#storyText").inner_text()
+            assert 0 < len(mobile_reveal_partial_text) < len(mobile_reveal_full_text)
+            assert mobile.locator("#nextBtnLabel").inner_text() == "显示全文"
+            mobile.screenshot(path=str(screenshots / "mobile-reveal-current.png"))
+            mobile.click("#storyText")
+            assert mobile.locator("#beatIndex").inner_text() == mobile_reveal_beat
+            assert mobile.locator("#app").get_attribute("data-text-page") == mobile_reveal_page
+            assert mobile.locator("#app").get_attribute("data-text-reveal") == "complete"
+            assert mobile.locator("#storyText").inner_text() == mobile_reveal_full_text
             mobile.close()
             browser.close()
     finally:

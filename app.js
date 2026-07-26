@@ -1,6 +1,6 @@
 const SAVE_KEY = "wanxiang-galgame-save-v5";
 const SAVE_SLOTS_KEY = "wanxiang-galgame-save-slots-v1";
-const BUILD_ID = "20260727-pagination";
+const BUILD_ID = "20260727-text-reveal";
 
 const app = document.querySelector("#app");
 const background = document.querySelector("#background");
@@ -46,6 +46,8 @@ const moreBtn = document.querySelector("#moreBtn");
 const toast = document.querySelector("#toast");
 const fontSizeRange = document.querySelector("#fontSizeRange");
 const fontSizeValue = document.querySelector("#fontSizeValue");
+const textSpeedRange = document.querySelector("#textSpeedRange");
+const textSpeedValue = document.querySelector("#textSpeedValue");
 const autoScaleRange = document.querySelector("#autoScaleRange");
 const autoScaleValue = document.querySelector("#autoScaleValue");
 const reduceMotionToggle = document.querySelector("#reduceMotionToggle");
@@ -60,6 +62,11 @@ const state = {
   titleVisible: true,
   auto: false,
   autoTimer: null,
+  revealTimer: null,
+  revealGeneration: 0,
+  revealCharacters: [],
+  revealIndex: 0,
+  textRevealComplete: true,
   currentBackground: "",
   currentOverlay: "",
   activeBackground: background,
@@ -69,6 +76,7 @@ const state = {
   toastTimer: null,
   settings: {
     fontSize: 20,
+    textSpeed: 2,
     autoScale: 1,
     reduceMotion: false,
     paginateText: true,
@@ -318,8 +326,92 @@ function sceneName(backgroundKey) {
   return sceneNames[backgroundKey] || "天命未明";
 }
 
+const textSpeedLabels = ["即时", "快速", "标准", "舒缓"];
+const textSpeedDelays = [0, 11, 22, 36];
+
 function currentTextPage() {
   return state.textPages[state.textPageIndex] || currentBeat()?.text || "";
+}
+
+function cancelTextRevealAnimation() {
+  window.clearTimeout(state.revealTimer);
+  state.revealTimer = null;
+  state.revealGeneration += 1;
+  storyText.classList.remove("is-revealing");
+}
+
+function updateNextButtonLabel() {
+  if (!state.textRevealComplete) {
+    nextBtnLabel.textContent = "显示全文";
+    q("#nextBtn").title = "显示当前页全文";
+    return;
+  }
+  const hasNextPage = state.textPageIndex < state.textPages.length - 1;
+  nextBtnLabel.textContent = hasNextPage ? "下一页" : "下一句";
+  q("#nextBtn").title = hasNextPage ? "下一页" : "下一句";
+}
+
+function revealDelayAfter(character) {
+  const baseDelay = textSpeedDelays[state.settings.textSpeed] || 0;
+  if (/[。！？!?…]/.test(character)) return baseDelay * 7;
+  if (/[，、；：,:;]/.test(character)) return baseDelay * 3;
+  return baseDelay;
+}
+
+function finishTextReveal({ schedule = true } = {}) {
+  cancelTextRevealAnimation();
+  const fullText = currentTextPage();
+  state.revealCharacters = Array.from(fullText);
+  state.revealIndex = state.revealCharacters.length;
+  state.textRevealComplete = true;
+  storyText.textContent = fullText;
+  storyText.setAttribute("aria-label", fullText);
+  app.dataset.textReveal = "complete";
+  updateNextButtonLabel();
+  if (schedule && state.auto) scheduleAuto();
+}
+
+function startTextReveal({ animate = true, schedule = true, startIndex = 0 } = {}) {
+  cancelTextRevealAnimation();
+  const fullText = currentTextPage();
+  const characters = Array.from(fullText);
+  state.revealCharacters = characters;
+  state.revealIndex = Math.max(0, Math.min(Number(startIndex) || 0, characters.length));
+  storyText.setAttribute("aria-label", fullText);
+
+  const shouldAnimate = (
+    animate
+    && !state.settings.reduceMotion
+    && state.settings.textSpeed > 0
+    && state.revealIndex < characters.length
+  );
+  if (!shouldAnimate) {
+    finishTextReveal({ schedule });
+    return;
+  }
+
+  state.textRevealComplete = false;
+  app.dataset.textReveal = "active";
+  storyText.classList.add("is-revealing");
+  storyText.textContent = characters.slice(0, state.revealIndex).join("");
+  updateNextButtonLabel();
+  const generation = state.revealGeneration;
+
+  const revealNext = () => {
+    if (generation !== state.revealGeneration) return;
+    state.revealIndex += 1;
+    storyText.textContent = characters.slice(0, state.revealIndex).join("");
+    if (state.revealIndex >= characters.length) {
+      finishTextReveal({ schedule });
+      return;
+    }
+    state.revealTimer = window.setTimeout(
+      revealNext,
+      revealDelayAfter(characters[state.revealIndex - 1]),
+    );
+  };
+
+  revealNext();
 }
 
 function naturalPageEnd(characters, start, fit) {
@@ -347,6 +439,7 @@ function naturalPageEnd(characters, start, fit) {
 
 function paginateStoryText(text) {
   const fullText = String(text || "");
+  cancelTextRevealAnimation();
   storyText.classList.toggle("is-paged", state.settings.paginateText);
   if (!state.settings.paginateText || !fullText) return [fullText];
 
@@ -417,18 +510,17 @@ async function waitForStoryLayout() {
   });
 }
 
-function renderTextPage({ persist = true, schedule = true } = {}) {
+function renderTextPage({ persist = true, schedule = true, reveal = true } = {}) {
   const chapter = currentChapter();
   if (!chapter) return;
 
+  window.clearTimeout(state.autoTimer);
   const pageCount = Math.max(1, state.textPages.length);
   state.textPageIndex = Math.max(0, Math.min(state.textPageIndex, pageCount - 1));
-  storyText.textContent = currentTextPage();
   storyText.scrollTop = 0;
   textPageLabel.textContent = pageCount > 1
     ? `${state.textPageIndex + 1}/${pageCount}`
     : "";
-  nextBtnLabel.textContent = state.textPageIndex < pageCount - 1 ? "下一页" : "下一句";
   app.dataset.textPage = String(state.textPageIndex + 1);
   app.dataset.textPages = String(pageCount);
 
@@ -441,8 +533,8 @@ function renderTextPage({ persist = true, schedule = true } = {}) {
     + (pageCount > 1 ? ` · ${state.textPageIndex + 1} / ${pageCount}页` : "")
   );
 
+  startTextReveal({ animate: reveal, schedule });
   if (persist) save(false);
-  if (schedule && state.auto) scheduleAuto();
 }
 
 function repaginateCurrentBeat() {
@@ -451,7 +543,7 @@ function repaginateCurrentBeat() {
   const offset = currentPageStartOffset();
   state.textPages = paginateStoryText(beat.text);
   state.textPageIndex = pageIndexForOffset(state.textPages, offset);
-  renderTextPage();
+  renderTextPage({ reveal: false });
 }
 
 function setControlsDisabled(disabled) {
@@ -473,8 +565,12 @@ async function loadChapter(index) {
 
   state.loadingChapter = true;
   setControlsDisabled(true);
+  cancelTextRevealAnimation();
+  state.textRevealComplete = true;
+  app.dataset.textReveal = "complete";
   progressLabel.textContent = `读取第 ${summary.index} 章中...`;
   storyText.textContent = "正在读取本章原文。";
+  storyText.setAttribute("aria-label", "正在读取本章原文。");
 
   try {
     const response = await fetch(`${summary.path}?v=${BUILD_ID}`);
@@ -547,16 +643,19 @@ function renderBeat(requestedTextPage = 0, requestedTextOffset = null) {
       0,
       Math.min(Number(requestedTextPage) || 0, state.textPages.length - 1),
     );
-  renderTextPage({ persist: false, schedule: false });
+  renderTextPage({ persist: false });
   markActiveChapter();
   save(false);
   if (logPanel.classList.contains("is-open")) renderLog();
-  if (state.auto) scheduleAuto();
 }
 
 async function nextBeat() {
   if (state.loadingChapter || !state.chapter) return;
   window.clearTimeout(state.autoTimer);
+  if (!state.textRevealComplete) {
+    finishTextReveal();
+    return;
+  }
   if (state.textPageIndex < state.textPages.length - 1) {
     state.textPageIndex += 1;
     renderTextPage();
@@ -738,10 +837,15 @@ function renderSaveSlots() {
 }
 
 function applySettings(nextSettings = {}) {
+  const requestedTextSpeed = Number(nextSettings.textSpeed ?? state.settings.textSpeed);
+  const textSpeed = Number.isFinite(requestedTextSpeed)
+    ? Math.max(0, Math.min(3, Math.round(requestedTextSpeed)))
+    : state.settings.textSpeed;
   state.settings = {
     ...state.settings,
     ...nextSettings,
     fontSize: Math.max(16, Math.min(28, Number(nextSettings.fontSize ?? state.settings.fontSize))),
+    textSpeed,
     autoScale: Math.max(0.7, Math.min(1.5, Number(nextSettings.autoScale ?? state.settings.autoScale))),
     reduceMotion: Boolean(nextSettings.reduceMotion ?? state.settings.reduceMotion),
     paginateText: Boolean(nextSettings.paginateText ?? state.settings.paginateText),
@@ -750,6 +854,8 @@ function applySettings(nextSettings = {}) {
   document.documentElement.dataset.reduceMotion = state.settings.reduceMotion ? "true" : "false";
   fontSizeRange.value = String(state.settings.fontSize);
   fontSizeValue.textContent = `${state.settings.fontSize}px`;
+  textSpeedRange.value = String(state.settings.textSpeed);
+  textSpeedValue.textContent = textSpeedLabels[state.settings.textSpeed];
   autoScaleRange.value = String(state.settings.autoScale);
   autoScaleValue.textContent = state.settings.autoScale < 0.9 ? "快" : state.settings.autoScale > 1.1 ? "慢" : "标准";
   reduceMotionToggle.checked = state.settings.reduceMotion;
@@ -769,7 +875,7 @@ function autoDelayMs() {
 
 function scheduleAuto() {
   window.clearTimeout(state.autoTimer);
-  if (!state.auto || !state.chapter) return;
+  if (!state.auto || !state.chapter || !state.textRevealComplete) return;
   state.autoTimer = window.setTimeout(() => {
     void nextBeat();
   }, autoDelayMs());
@@ -972,13 +1078,27 @@ function wireControls() {
       save(false);
     }
   });
+  textSpeedRange.addEventListener("input", () => {
+    const revealIndex = state.revealIndex;
+    applySettings({ textSpeed: Number(textSpeedRange.value) });
+    if (state.chapter && !state.textRevealComplete) {
+      startTextReveal({ startIndex: revealIndex });
+    } else if (state.auto) {
+      scheduleAuto();
+    }
+    save(false);
+  });
   autoScaleRange.addEventListener("input", () => {
     applySettings({ autoScale: Number(autoScaleRange.value) });
     if (state.auto) scheduleAuto();
     save(false);
   });
   reduceMotionToggle.addEventListener("change", () => {
+    const revealIndex = state.revealIndex;
     applySettings({ reduceMotion: reduceMotionToggle.checked });
+    if (state.chapter && !state.textRevealComplete) {
+      startTextReveal({ startIndex: revealIndex });
+    }
     save(false);
   });
   paginateTextToggle.addEventListener("change", () => {
