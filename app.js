@@ -1,7 +1,7 @@
 const SAVE_KEY = "wanxiang-galgame-save-v5";
 const SAVE_SLOTS_KEY = "wanxiang-galgame-save-slots-v1";
 const READ_PROGRESS_KEY = "wanxiang-galgame-read-progress-v1";
-const BUILD_ID = "20260727-read-progress";
+const BUILD_ID = "20260727-procedural-audio";
 
 const app = document.querySelector("#app");
 const background = document.querySelector("#background");
@@ -51,6 +51,11 @@ const textSpeedRange = document.querySelector("#textSpeedRange");
 const textSpeedValue = document.querySelector("#textSpeedValue");
 const autoScaleRange = document.querySelector("#autoScaleRange");
 const autoScaleValue = document.querySelector("#autoScaleValue");
+const ambientVolumeRange = document.querySelector("#ambientVolumeRange");
+const ambientVolumeValue = document.querySelector("#ambientVolumeValue");
+const audioMutedToggle = document.querySelector("#audioMutedToggle");
+const audioStatus = document.querySelector("#audioStatus");
+const soundBtn = document.querySelector("#soundBtn");
 const reduceMotionToggle = document.querySelector("#reduceMotionToggle");
 const paginateTextToggle = document.querySelector("#paginateTextToggle");
 
@@ -80,6 +85,8 @@ const state = {
     fontSize: 20,
     textSpeed: 2,
     autoScale: 1,
+    ambientVolume: 22,
+    audioMuted: false,
     reduceMotion: false,
     paginateText: true,
   },
@@ -115,6 +122,61 @@ const sceneNames = {
   reverse_causality_space: "逆转因果空间",
   system_interface: "系统界面",
   system_void: "系统虚空",
+};
+
+const ambienceLabels = {
+  embers: "祭火余烬",
+  rain: "雨夜檐声",
+  wind: "荒原风声",
+  hall: "幽殿回声",
+  cosmic: "因果低鸣",
+  quiet: "静夜底噪",
+};
+
+const ambienceSceneGroups = {
+  embers: new Set(["sacrifice_hall", "pill_pavilion"]),
+  rain: new Set(["rebirth_room", "qinglan_city_night"]),
+  hall: new Set([
+    "lu_family_hall",
+    "lin_family_hall",
+    "law_enforcement_hall",
+    "royal_court",
+    "sacred_judgement_hall",
+    "tianjiao_banquet",
+  ]),
+  wind: new Set([
+    "clan_stage",
+    "qinglan_zong_gate",
+    "sect_trial_realm",
+    "ancient_world_gate",
+    "ancient_battlefield",
+    "burial_emperor_plain",
+    "outer_heaven_battlefield",
+  ]),
+  cosmic: new Set([
+    "key_art",
+    "return_zero_gate",
+    "system_mission_panel",
+    "causality_debt_ledger",
+    "shock_value_surge",
+    "reverse_causality_space",
+    "system_interface",
+    "system_void",
+  ]),
+};
+
+const audioState = {
+  context: null,
+  masterGain: null,
+  noiseBuffer: null,
+  desiredBase: "cosmic",
+  desiredOverlay: "",
+  layers: {
+    base: null,
+    overlay: null,
+  },
+  activated: false,
+  unavailable: false,
 };
 
 const characterElements = {
@@ -154,6 +216,354 @@ function q(id) {
   return document.querySelector(id);
 }
 
+function ambienceForScene(sceneKey = "") {
+  for (const [mood, scenes] of Object.entries(ambienceSceneGroups)) {
+    if (scenes.has(sceneKey)) return mood;
+  }
+  return "quiet";
+}
+
+function createNoiseBuffer(context) {
+  const duration = 4;
+  const buffer = context.createBuffer(1, context.sampleRate * duration, context.sampleRate);
+  const data = buffer.getChannelData(0);
+  let previous = 0;
+  for (let index = 0; index < data.length; index += 1) {
+    const white = Math.random() * 2 - 1;
+    previous = previous * 0.985 + white * 0.015;
+    data[index] = white * 0.68 + previous * 0.32;
+  }
+  return buffer;
+}
+
+function createNoiseLayer(group, options = {}) {
+  const context = audioState.context;
+  if (!context || !audioState.noiseBuffer) return [];
+  const source = context.createBufferSource();
+  const filter = context.createBiquadFilter();
+  const gain = context.createGain();
+  source.buffer = audioState.noiseBuffer;
+  source.loop = true;
+  filter.type = options.filterType || "bandpass";
+  filter.frequency.value = options.frequency || 1000;
+  filter.Q.value = options.q || 0.7;
+  gain.gain.value = options.gain || 0.03;
+  source.connect(filter);
+  filter.connect(gain);
+  gain.connect(group);
+
+  const sources = [source];
+  if (options.modRate && options.modDepth) {
+    const lfo = context.createOscillator();
+    const lfoGain = context.createGain();
+    lfo.frequency.value = options.modRate;
+    lfoGain.gain.value = options.modDepth;
+    lfo.connect(lfoGain);
+    lfoGain.connect(gain.gain);
+    lfo.start();
+    sources.push(lfo);
+  }
+  source.start(0, Math.random() * audioState.noiseBuffer.duration);
+  return sources;
+}
+
+function createToneLayer(group, options = {}) {
+  const context = audioState.context;
+  if (!context) return [];
+  const tone = context.createOscillator();
+  const gain = context.createGain();
+  tone.type = options.type || "sine";
+  tone.frequency.value = options.frequency || 80;
+  gain.gain.value = options.gain || 0.01;
+  tone.connect(gain);
+  gain.connect(group);
+
+  const sources = [tone];
+  if (options.modRate && options.modDepth) {
+    const lfo = context.createOscillator();
+    const lfoGain = context.createGain();
+    lfo.frequency.value = options.modRate;
+    lfoGain.gain.value = options.modDepth;
+    lfo.connect(lfoGain);
+    lfoGain.connect(gain.gain);
+    lfo.start();
+    sources.push(lfo);
+  }
+  tone.start();
+  return sources;
+}
+
+function createAmbienceLayer(mood) {
+  const context = audioState.context;
+  if (!context || !audioState.masterGain) return null;
+  const group = context.createGain();
+  const sources = [];
+  group.gain.value = 0;
+  group.connect(audioState.masterGain);
+
+  if (mood === "rain") {
+    sources.push(...createNoiseLayer(group, {
+      frequency: 3400,
+      q: 0.58,
+      gain: 0.11,
+      modRate: 0.17,
+      modDepth: 0.018,
+    }));
+    sources.push(...createNoiseLayer(group, {
+      filterType: "lowpass",
+      frequency: 360,
+      gain: 0.025,
+      modRate: 0.09,
+      modDepth: 0.007,
+    }));
+  } else if (mood === "embers") {
+    sources.push(...createNoiseLayer(group, {
+      frequency: 2300,
+      q: 0.9,
+      gain: 0.045,
+      modRate: 3.7,
+      modDepth: 0.014,
+    }));
+    sources.push(...createToneLayer(group, {
+      type: "triangle",
+      frequency: 62,
+      gain: 0.008,
+      modRate: 0.21,
+      modDepth: 0.003,
+    }));
+  } else if (mood === "wind") {
+    sources.push(...createNoiseLayer(group, {
+      frequency: 680,
+      q: 0.52,
+      gain: 0.074,
+      modRate: 0.08,
+      modDepth: 0.024,
+    }));
+    sources.push(...createToneLayer(group, {
+      frequency: 48,
+      gain: 0.006,
+      modRate: 0.12,
+      modDepth: 0.002,
+    }));
+  } else if (mood === "hall") {
+    sources.push(...createNoiseLayer(group, {
+      filterType: "lowpass",
+      frequency: 430,
+      gain: 0.023,
+      modRate: 0.07,
+      modDepth: 0.006,
+    }));
+    sources.push(...createToneLayer(group, {
+      frequency: 98,
+      gain: 0.011,
+      modRate: 0.05,
+      modDepth: 0.003,
+    }));
+    sources.push(...createToneLayer(group, {
+      frequency: 147,
+      gain: 0.005,
+      modRate: 0.04,
+      modDepth: 0.0015,
+    }));
+  } else if (mood === "cosmic") {
+    sources.push(...createNoiseLayer(group, {
+      filterType: "lowpass",
+      frequency: 920,
+      gain: 0.019,
+      modRate: 0.11,
+      modDepth: 0.006,
+    }));
+    sources.push(...createToneLayer(group, {
+      frequency: 55,
+      gain: 0.011,
+      modRate: 0.08,
+      modDepth: 0.003,
+    }));
+    sources.push(...createToneLayer(group, {
+      frequency: 82.4,
+      gain: 0.008,
+      modRate: 0.13,
+      modDepth: 0.002,
+    }));
+  } else {
+    sources.push(...createNoiseLayer(group, {
+      filterType: "lowpass",
+      frequency: 520,
+      gain: 0.014,
+      modRate: 0.06,
+      modDepth: 0.004,
+    }));
+  }
+
+  return { mood, group, sources };
+}
+
+function rampAudioParam(param, target, duration = 0.7) {
+  const context = audioState.context;
+  if (!context) return;
+  const now = context.currentTime;
+  if (typeof param.cancelAndHoldAtTime === "function") {
+    param.cancelAndHoldAtTime(now);
+  } else {
+    const current = param.value;
+    param.cancelScheduledValues(now);
+    param.setValueAtTime(current, now);
+  }
+  param.linearRampToValueAtTime(target, now + Math.max(0.01, duration));
+}
+
+function retireAmbienceLayer(layer, duration = 0.7) {
+  const context = audioState.context;
+  if (!context || !layer) return;
+  const stopAt = context.currentTime + duration + 0.08;
+  rampAudioParam(layer.group.gain, 0, duration);
+  for (const source of layer.sources) {
+    try {
+      source.stop(stopAt);
+    } catch {
+      // The source may already be scheduled to stop after a rapid scene change.
+    }
+  }
+  window.setTimeout(() => {
+    try {
+      layer.group.disconnect();
+    } catch {
+      // The page may have closed while the crossfade was finishing.
+    }
+  }, Math.ceil((duration + 0.12) * 1000));
+}
+
+function switchAmbienceLayer(layerName, mood) {
+  if (!audioState.context || !audioState.masterGain) return;
+  const current = audioState.layers[layerName];
+  if (current?.mood === mood) return;
+  if (current) retireAmbienceLayer(current);
+  audioState.layers[layerName] = null;
+  if (!mood) return;
+
+  const next = createAmbienceLayer(mood);
+  if (!next) return;
+  audioState.layers[layerName] = next;
+  rampAudioParam(next.group.gain, layerName === "overlay" ? 0.42 : 1, 0.85);
+}
+
+function syncAmbienceLayers() {
+  if (!audioState.context || !audioState.masterGain) return;
+  switchAmbienceLayer("base", audioState.desiredBase);
+  switchAmbienceLayer("overlay", audioState.desiredOverlay);
+}
+
+function audioSceneLabel() {
+  const base = ambienceLabels[audioState.desiredBase] || ambienceLabels.quiet;
+  return audioState.desiredOverlay ? `${base} + 系统低鸣` : base;
+}
+
+function updateAudioUi() {
+  const muted = state.settings.audioMuted;
+  const contextState = audioState.context?.state || "idle";
+  const status = audioState.unavailable
+    ? "unavailable"
+    : muted
+      ? "muted"
+      : audioState.activated
+        ? contextState
+        : "idle";
+  document.documentElement.dataset.audioState = status;
+  app.dataset.audioBase = audioState.desiredBase;
+  app.dataset.audioOverlay = audioState.desiredOverlay;
+  ambientVolumeRange.value = String(state.settings.ambientVolume);
+  ambientVolumeValue.textContent = `${state.settings.ambientVolume}%`;
+  audioMutedToggle.checked = muted;
+  soundBtn.disabled = audioState.unavailable;
+  soundBtn.classList.toggle("is-active", !muted && contextState === "running");
+  soundBtn.textContent = muted ? "静音" : "声景";
+  soundBtn.setAttribute("aria-pressed", String(!muted));
+  soundBtn.title = muted ? "恢复环境声（M）" : "静音环境声（M）";
+
+  if (audioState.unavailable) {
+    audioStatus.textContent = "当前浏览器不支持程序化环境声；阅读功能不受影响。";
+  } else if (muted) {
+    audioStatus.textContent = `${audioSceneLabel()} · 已静音`;
+  } else if (!audioState.activated) {
+    audioStatus.textContent = `${audioSceneLabel()} · 进入剧情后播放`;
+  } else if (contextState === "running") {
+    audioStatus.textContent = `${audioSceneLabel()} · 音量 ${state.settings.ambientVolume}%`;
+  } else {
+    audioStatus.textContent = `${audioSceneLabel()} · 等待浏览器音频授权`;
+  }
+}
+
+function setAudioMasterLevel(immediate = false) {
+  if (!audioState.masterGain) {
+    updateAudioUi();
+    return;
+  }
+  const target = state.settings.audioMuted ? 0 : state.settings.ambientVolume / 100;
+  rampAudioParam(audioState.masterGain.gain, target, immediate ? 0.01 : 0.16);
+  updateAudioUi();
+}
+
+function ensureAudioContext() {
+  if (audioState.context || audioState.unavailable) return audioState.context;
+  const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextClass) {
+    audioState.unavailable = true;
+    updateAudioUi();
+    return null;
+  }
+  try {
+    audioState.context = new AudioContextClass({ latencyHint: "playback" });
+    audioState.masterGain = audioState.context.createGain();
+    audioState.noiseBuffer = createNoiseBuffer(audioState.context);
+    audioState.masterGain.gain.value = 0;
+    audioState.masterGain.connect(audioState.context.destination);
+    audioState.context.onstatechange = updateAudioUi;
+    return audioState.context;
+  } catch {
+    audioState.unavailable = true;
+    updateAudioUi();
+    return null;
+  }
+}
+
+async function activateAudio() {
+  if (state.settings.audioMuted) {
+    updateAudioUi();
+    return false;
+  }
+  const context = ensureAudioContext();
+  if (!context) return false;
+  audioState.activated = true;
+  syncAmbienceLayers();
+  setAudioMasterLevel();
+  if (context.state === "suspended") {
+    try {
+      await context.resume();
+    } catch {
+      updateAudioUi();
+      return false;
+    }
+  }
+  syncAmbienceLayers();
+  setAudioMasterLevel();
+  updateAudioUi();
+  return context.state === "running";
+}
+
+function setAudioBackground(sceneKey) {
+  audioState.desiredBase = ambienceForScene(sceneKey);
+  app.dataset.audioBase = audioState.desiredBase;
+  syncAmbienceLayers();
+  updateAudioUi();
+}
+
+function setAudioOverlay(overlayKey) {
+  audioState.desiredOverlay = overlayKey ? "cosmic" : "";
+  app.dataset.audioOverlay = audioState.desiredOverlay;
+  syncAmbienceLayers();
+  updateAudioUi();
+}
+
 function chapterSummary(index = state.chapterIndex) {
   return state.data.chapters[index];
 }
@@ -176,6 +586,7 @@ function assetPath(kind, key) {
 
 function setBackground(key) {
   const bgKey = key === "system_void" ? "key_art" : key;
+  setAudioBackground(bgKey);
   const src = assetPath("backgrounds", bgKey);
   if (!src || state.currentBackground === src) {
     if (state.activeBackground.complete && state.activeBackground.naturalWidth > 0) {
@@ -201,6 +612,7 @@ function setSystemOverlay(key) {
   const overlayKey = key || "";
   app.dataset.overlay = overlayKey;
   if (!overlayKey) {
+    setAudioOverlay("");
     state.currentOverlay = "";
     systemOverlay.classList.remove("is-active");
     return;
@@ -208,10 +620,12 @@ function setSystemOverlay(key) {
 
   const src = assetPath("backgrounds", overlayKey);
   if (!src) {
+    setAudioOverlay("");
     state.currentOverlay = "";
     systemOverlay.classList.remove("is-active");
     return;
   }
+  setAudioOverlay(overlayKey);
   if (state.currentOverlay === overlayKey && systemOverlay.complete && systemOverlay.naturalWidth > 0) {
     systemOverlay.classList.add("is-active");
     return;
@@ -595,7 +1009,7 @@ function repaginateCurrentBeat() {
 }
 
 function setControlsDisabled(disabled) {
-  for (const selector of ["#startBtn", "#continueBtn", "#nextBtn", "#prevBtn", "#autoBtn", "#chapterBtn", "#logBtn", "#settingsBtn", "#saveBtn", "#moreBtn"]) {
+  for (const selector of ["#startBtn", "#continueBtn", "#nextBtn", "#prevBtn", "#autoBtn", "#chapterBtn", "#logBtn", "#settingsBtn", "#saveBtn", "#soundBtn", "#moreBtn"]) {
     const button = q(selector);
     if (button) button.disabled = disabled;
   }
@@ -889,12 +1303,18 @@ function applySettings(nextSettings = {}) {
   const textSpeed = Number.isFinite(requestedTextSpeed)
     ? Math.max(0, Math.min(3, Math.round(requestedTextSpeed)))
     : state.settings.textSpeed;
+  const requestedAmbientVolume = Number(nextSettings.ambientVolume ?? state.settings.ambientVolume);
+  const ambientVolume = Number.isFinite(requestedAmbientVolume)
+    ? Math.max(0, Math.min(100, Math.round(requestedAmbientVolume)))
+    : state.settings.ambientVolume;
   state.settings = {
     ...state.settings,
     ...nextSettings,
     fontSize: Math.max(16, Math.min(28, Number(nextSettings.fontSize ?? state.settings.fontSize))),
     textSpeed,
     autoScale: Math.max(0.7, Math.min(1.5, Number(nextSettings.autoScale ?? state.settings.autoScale))),
+    ambientVolume,
+    audioMuted: Boolean(nextSettings.audioMuted ?? state.settings.audioMuted),
     reduceMotion: Boolean(nextSettings.reduceMotion ?? state.settings.reduceMotion),
     paginateText: Boolean(nextSettings.paginateText ?? state.settings.paginateText),
   };
@@ -908,6 +1328,7 @@ function applySettings(nextSettings = {}) {
   autoScaleValue.textContent = state.settings.autoScale < 0.9 ? "快" : state.settings.autoScale > 1.1 ? "慢" : "标准";
   reduceMotionToggle.checked = state.settings.reduceMotion;
   paginateTextToggle.checked = state.settings.paginateText;
+  setAudioMasterLevel();
   if (state.currentBackground) setAtmosphere(app.dataset.background || "key_art");
 }
 
@@ -932,6 +1353,7 @@ function scheduleAuto() {
 async function continueFromSave() {
   const saved = loadSave();
   restoreSavedSettings(saved);
+  void activateAudio();
   if (saved) {
     const index = Math.min(saved.chapterIndex, state.data.chapters.length - 1);
     await goToChapter(
@@ -1135,8 +1557,22 @@ function togglePanel(panel) {
   closeMobileActions();
 }
 
+async function setAudioMuted(muted, announce = true) {
+  applySettings({ audioMuted: muted });
+  save(false);
+  if (!muted) {
+    const started = await activateAudio();
+    if (announce) {
+      showToast(started ? `环境声已恢复 · ${audioSceneLabel()}` : "浏览器暂未允许播放环境声");
+    }
+  } else if (announce) {
+    showToast("环境声已静音");
+  }
+}
+
 function wireControls() {
   q("#startBtn").addEventListener("click", () => {
+    void activateAudio();
     void goToChapter(0, 0);
   });
   q("#continueBtn").addEventListener("click", () => {
@@ -1158,6 +1594,10 @@ function wireControls() {
     });
   });
   q("#settingsBtn").addEventListener("click", () => openPanel(settingsPanel));
+  soundBtn.addEventListener("click", () => {
+    closeMobileActions();
+    void setAudioMuted(!state.settings.audioMuted);
+  });
   q("#saveBtn").addEventListener("click", () => {
     renderSaveSlots();
     openPanel(savePanel);
@@ -1195,6 +1635,13 @@ function wireControls() {
     applySettings({ autoScale: Number(autoScaleRange.value) });
     if (state.auto) scheduleAuto();
     save(false);
+  });
+  ambientVolumeRange.addEventListener("input", () => {
+    applySettings({ ambientVolume: Number(ambientVolumeRange.value) });
+    save(false);
+  });
+  audioMutedToggle.addEventListener("change", () => {
+    void setAudioMuted(audioMutedToggle.checked, false);
   });
   reduceMotionToggle.addEventListener("change", () => {
     const revealIndex = state.revealIndex;
@@ -1261,6 +1708,9 @@ function wireControls() {
     if (event.key.toLowerCase() === "v") {
       renderSaveSlots();
       togglePanel(savePanel);
+    }
+    if (event.key.toLowerCase() === "m") {
+      void setAudioMuted(!state.settings.audioMuted);
     }
     if (event.key === "Escape") {
       closePanels();

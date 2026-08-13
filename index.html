@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>万象清算 Galgame</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=20260727-read-progress" />
+    <link rel="stylesheet" href="styles.css?v=20260727-procedural-audio" />
   </head>
   <body>
     <div id="app" class="app is-loading">
@@ -36,7 +36,7 @@
               <button id="startBtn" class="primary-btn" type="button">进入第一章 <span>→</span></button>
               <button id="continueBtn" class="ghost-btn" type="button">读取存档</button>
             </div>
-            <p class="title-hint">← → 翻页 · Space 补全 / 翻页 · L 回看 · C 目录 · S 设置 · V 存档</p>
+            <p class="title-hint">← → 翻页 · Space 补全 / 翻页 · L 回看 · C 目录 · S 设置 · V 存档 · M 静音</p>
           </div>
           <div class="title-corner-label" aria-hidden="true">FATE / 0001—0430</div>
         </section>
@@ -55,6 +55,7 @@
             <button id="logBtn" class="hud-secondary" type="button" title="回看">回看</button>
             <button id="settingsBtn" class="hud-secondary" type="button" title="阅读设置">设置</button>
             <button id="saveBtn" class="hud-secondary" type="button" title="存档">存档</button>
+            <button id="soundBtn" class="hud-secondary" type="button" aria-pressed="true" title="静音环境声（M）">声景</button>
             <button id="fullBtn" class="hud-secondary" type="button" title="全屏">全屏</button>
             <button id="moreBtn" class="mobile-more" type="button" aria-expanded="false" title="更多操作">菜单</button>
           </div>
@@ -152,6 +153,15 @@
             <span>自动速度 <output id="autoScaleValue">标准</output></span>
             <input id="autoScaleRange" type="range" min="0.7" max="1.5" step="0.1" value="1" />
           </label>
+          <label class="setting-row" for="ambientVolumeRange">
+            <span>环境声景 <output id="ambientVolumeValue">22%</output></span>
+            <input id="ambientVolumeRange" type="range" min="0" max="100" step="1" value="22" />
+          </label>
+          <label class="setting-check" for="audioMutedToggle">
+            <input id="audioMutedToggle" type="checkbox" />
+            <span>静音环境声</span>
+          </label>
+          <p id="audioStatus" class="audio-status" role="status">因果低鸣 · 进入剧情后播放</p>
           <label class="setting-check" for="reduceMotionToggle">
             <input id="reduceMotionToggle" type="checkbox" />
             <span>减弱转场与粒子动效</span>
@@ -160,11 +170,11 @@
             <input id="paginateTextToggle" type="checkbox" checked />
             <span>长段落按自然标点分页</span>
           </label>
-          <p class="settings-note">文字显现时点击或按 Space 会先补全当前页；再次操作才翻页。自动播放会等文字显现完成后再按当前页长度计时。</p>
+          <p class="settings-note">环境声由浏览器离线生成，不加载外部音频素材。文字显现时点击或按 Space 会先补全当前页；再次操作才翻页。</p>
         </div>
       </aside>
     </div>
 
-    <script src="app.js?v=20260727-read-progress"></script>
+    <script src="app.js?v=20260727-procedural-audio"></script>
   </body>
 </html>

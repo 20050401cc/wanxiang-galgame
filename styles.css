@@ -663,6 +663,39 @@ h1 {
   line-height: 1.6;
 }
 
+.audio-status {
+  position: relative;
+  margin: -4px 0 0;
+  padding: 9px 10px 9px 28px;
+  border: 1px solid rgba(238, 219, 174, 0.12);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.audio-status::before {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(185, 175, 161, 0.48);
+  content: "";
+}
+
+html[data-audio-state="running"] .audio-status::before {
+  background: var(--gold);
+  box-shadow: 0 0 0 4px rgba(211, 173, 98, 0.09);
+}
+
+html[data-audio-state="muted"] .audio-status::before,
+html[data-audio-state="unavailable"] .audio-status::before {
+  background: rgba(154, 56, 45, 0.72);
+}
+
 @keyframes text-arrive {
   from { opacity: 0.35; transform: translateY(4px); }
   to { opacity: 1; transform: translateY(0); }
@@ -1158,6 +1191,11 @@ html[data-reduce-motion="true"] *::after {
 .hud-actions button:hover,
 .hud-actions button:focus-visible {
   background: rgba(211, 173, 98, 0.13);
+}
+
+.hud-actions #soundBtn.is-active {
+  border-color: rgba(211, 173, 98, 0.48);
+  color: var(--gold);
 }
 
 .textbox {

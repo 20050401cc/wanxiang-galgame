@@ -53,6 +53,9 @@ def main(args: argparse.Namespace) -> None:
             desktop.wait_for_selector("#titleMeta")
             assert "430 章" in desktop.locator("#titleMeta").inner_text()
             assert desktop.locator("#textSpeedValue").inner_text() == "标准"
+            assert desktop.locator("#ambientVolumeValue").inner_text() == "22%"
+            assert desktop.locator("#app").get_attribute("data-audio-base") == "cosmic"
+            assert desktop.locator("html").get_attribute("data-audio-state") == "idle"
             desktop.screenshot(path=str(screenshots / "desktop-title-current.png"), full_page=True)
             desktop.evaluate("applySettings({ textSpeed: 0 })")
             assert desktop.locator("#textSpeedValue").inner_text() == "即时"
@@ -60,6 +63,11 @@ def main(args: argparse.Namespace) -> None:
             desktop.click("#startBtn")
             desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             wait_for_scene(desktop)
+            desktop.wait_for_function(
+                "audioState.context?.state === 'running' "
+                "&& audioState.layers.base?.mood === 'embers' "
+                "&& audioState.masterGain.gain.value > 0.1"
+            )
             assert desktop.locator("#storyText").inner_text() == "烈火从骨缝里钻出来。"
             read_progress = desktop.evaluate(
                 "JSON.parse(localStorage.getItem('wanxiang-galgame-read-progress-v1'))"
@@ -68,6 +76,10 @@ def main(args: argparse.Namespace) -> None:
             assert read_progress["chapters"]["ch0001"] == 1
             assert desktop.locator("#app").get_attribute("data-background") == "sacrifice_hall"
             assert desktop.locator("#app").get_attribute("data-overlay") == ""
+            assert desktop.locator("#app").get_attribute("data-audio-base") == "embers"
+            assert desktop.locator("#app").get_attribute("data-audio-overlay") == ""
+            assert desktop.locator("html").get_attribute("data-audio-state") == "running"
+            assert desktop.locator("#soundBtn").get_attribute("aria-pressed") == "true"
             assert desktop.locator("#systemOverlay.is-active").count() == 0
             assert desktop.locator("#atmosphere i").count() > 0
             assert desktop.locator(".character.is-visible").count() == 0
@@ -93,6 +105,9 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#beatIndex").inner_text() == "042"
             assert desktop.locator("#app").get_attribute("data-background") == "sacrifice_hall"
             assert desktop.locator("#app").get_attribute("data-overlay") == "system_interface"
+            assert desktop.locator("#app").get_attribute("data-audio-base") == "embers"
+            assert desktop.locator("#app").get_attribute("data-audio-overlay") == "cosmic"
+            assert desktop.evaluate("audioState.layers.overlay?.mood") == "cosmic"
             desktop.wait_for_function("document.querySelector('#systemOverlay').classList.contains('is-active')")
             assert "system_interface" in desktop.locator("#systemOverlay").get_attribute("src")
 
@@ -112,6 +127,10 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#beatIndex").inner_text() == "052"
             assert desktop.locator("#app").get_attribute("data-background") == "rebirth_room"
             assert desktop.locator("#app").get_attribute("data-overlay") == ""
+            assert desktop.locator("#app").get_attribute("data-audio-base") == "rain"
+            assert desktop.locator("#app").get_attribute("data-audio-overlay") == ""
+            assert desktop.evaluate("audioState.layers.base?.mood") == "rain"
+            assert desktop.evaluate("audioState.layers.overlay") is None
             assert desktop.locator("#systemOverlay.is-active").count() == 0
 
             assert desktop.evaluate("state.readProgress.ch0001") == 52
@@ -159,6 +178,25 @@ def main(args: argparse.Namespace) -> None:
                 "(el) => { el.value = '0'; el.dispatchEvent(new Event('input', { bubbles: true })); }"
             )
             assert desktop.locator("#textSpeedValue").inner_text() == "即时"
+            desktop.locator("#ambientVolumeRange").evaluate(
+                "(el) => { el.value = '31'; el.dispatchEvent(new Event('input', { bubbles: true })); }"
+            )
+            assert desktop.locator("#ambientVolumeValue").inner_text() == "31%"
+            desktop.check("#audioMutedToggle")
+            desktop.wait_for_function(
+                "document.documentElement.dataset.audioState === 'muted' "
+                "&& audioState.masterGain.gain.value < 0.01"
+            )
+            assert desktop.locator("#soundBtn").inner_text() == "静音"
+            assert desktop.locator("#soundBtn").get_attribute("aria-pressed") == "false"
+            desktop.uncheck("#audioMutedToggle")
+            desktop.wait_for_function(
+                "document.documentElement.dataset.audioState === 'running' "
+                "&& audioState.masterGain.gain.value > 0.25"
+            )
+            assert desktop.locator("#soundBtn").inner_text() == "声景"
+            assert "音量 31%" in desktop.locator("#audioStatus").inner_text()
+            desktop.screenshot(path=str(screenshots / "desktop-audio-settings-current.png"))
             desktop.check("#reduceMotionToggle")
             assert desktop.locator("html").get_attribute("data-reduce-motion") == "true"
             desktop.click("#closeSettingsBtn")
@@ -216,6 +254,8 @@ def main(args: argparse.Namespace) -> None:
             assert "第四十章" in desktop.locator("#chapterLabel").inner_text()
             assert desktop.locator("#fontSizeValue").inner_text() == "24px"
             assert desktop.locator("#textSpeedValue").inner_text() == "即时"
+            assert desktop.locator("#ambientVolumeValue").inner_text() == "31%"
+            assert desktop.locator("html").get_attribute("data-audio-state") == "running"
             desktop.screenshot(path=str(screenshots / "desktop-current.png"), full_page=True)
 
             desktop.evaluate("() => goToChapter(6, 35, 0)")
@@ -346,6 +386,73 @@ def main(args: argparse.Namespace) -> None:
                 "finishTextReveal({ schedule: false }); save(false)"
             )
 
+            compatibility = browser.new_page(viewport={"width": 1120, "height": 760})
+            compatibility.on("pageerror", lambda error: errors.append(str(error)))
+            compatibility.on(
+                "console",
+                lambda message: errors.append(message.text) if message.type == "error" else None,
+            )
+            compatibility.goto(url, wait_until="networkidle")
+            compatibility.evaluate(
+                """() => {
+                    localStorage.clear();
+                    localStorage.setItem('wanxiang-galgame-save-v4', JSON.stringify({
+                        version: 4,
+                        chapterIndex: 0,
+                        beatIndex: 0,
+                        settings: {
+                            fontSize: 21,
+                            textSpeed: 0,
+                            autoScale: 1,
+                            reduceMotion: false,
+                            paginateText: true
+                        }
+                    }));
+                }"""
+            )
+            compatibility.reload(wait_until="networkidle")
+            compatibility.click("#continueBtn")
+            compatibility.wait_for_function(
+                "audioState.context?.state === 'running' "
+                "&& document.querySelector('#titleScreen').classList.contains('is-hidden')"
+            )
+            assert compatibility.locator("#ambientVolumeValue").inner_text() == "22%"
+            assert compatibility.evaluate("state.settings.audioMuted") is False
+
+            compatibility.evaluate(
+                """() => {
+                    localStorage.clear();
+                    localStorage.setItem('wanxiang-galgame-save-v5', JSON.stringify({
+                        version: 5,
+                        chapterIndex: 0,
+                        beatIndex: 0,
+                        textPageIndex: 0,
+                        textPageOffset: 0,
+                        settings: {
+                            fontSize: 20,
+                            textSpeed: 0,
+                            autoScale: 1,
+                            ambientVolume: 37,
+                            audioMuted: true,
+                            reduceMotion: false,
+                            paginateText: true
+                        }
+                    }));
+                }"""
+            )
+            compatibility.reload(wait_until="networkidle")
+            compatibility.click("#continueBtn")
+            compatibility.wait_for_function(
+                "document.querySelector('#titleScreen').classList.contains('is-hidden')"
+            )
+            assert compatibility.evaluate("audioState.context") is None
+            assert compatibility.locator("html").get_attribute("data-audio-state") == "muted"
+            assert compatibility.locator("#ambientVolumeValue").inner_text() == "37%"
+            compatibility.click("#soundBtn")
+            compatibility.wait_for_function("audioState.context?.state === 'running'")
+            assert compatibility.evaluate("state.settings.audioMuted") is False
+            compatibility.close()
+
             mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, device_scale_factor=2)
             mobile.goto(url, wait_until="networkidle")
             mobile.evaluate("applySettings({ textSpeed: 0 })")
@@ -353,8 +460,13 @@ def main(args: argparse.Namespace) -> None:
             mobile.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             assert mobile.locator("#titleScreen").evaluate("(el) => getComputedStyle(el).visibility") == "hidden"
             wait_for_scene(mobile)
+            mobile.wait_for_function(
+                "audioState.context?.state === 'running' "
+                "&& audioState.layers.base?.mood === 'embers'"
+            )
             assert mobile.locator("#app").get_attribute("data-background") == "sacrifice_hall"
             assert mobile.locator("#app").get_attribute("data-overlay") == ""
+            assert mobile.locator("#app").get_attribute("data-audio-base") == "embers"
             box = mobile.locator(".textbox").bounding_box()
             assert box and box["width"] <= 390 and box["height"] > 180
             assert mobile.locator(".hud-actions button:visible").count() == 2
@@ -375,17 +487,35 @@ def main(args: argparse.Namespace) -> None:
             mobile.screenshot(path=str(screenshots / "mobile-chapter-progress-current.png"))
             mobile.click("#closeChapterBtn")
             mobile.click("#moreBtn")
-            assert mobile.locator(".hud-actions button:visible").count() == 6
+            assert mobile.locator(".hud-actions button:visible").count() == 7
             assert mobile.locator("#moreBtn").get_attribute("aria-expanded") == "true"
+            mobile.wait_for_timeout(250)
+            mobile.screenshot(path=str(screenshots / "mobile-audio-menu-current.png"))
+            mobile.click("#soundBtn")
+            assert mobile.locator("html").get_attribute("data-audio-state") == "muted"
+            assert mobile.locator(".hud-actions button:visible").count() == 2
+            mobile.click("#moreBtn")
+            mobile.click("#soundBtn")
+            mobile.wait_for_function("document.documentElement.dataset.audioState === 'running'")
+            mobile.click("#moreBtn")
             mobile.click("#saveBtn")
             assert mobile.locator("#savePanel.is-open").count() == 1
             mobile.click("#closeSaveBtn")
-            mobile.wait_for_timeout(350)
+            mobile.wait_for_timeout(2300)
             save_box = mobile.locator("#savePanel").bounding_box()
             assert save_box and save_box["x"] >= 390
             assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth") is True
             assert mobile.evaluate("document.body.scrollWidth <= window.innerWidth") is True
             mobile.screenshot(path=str(screenshots / "mobile-current.png"))
+            mobile.click("#moreBtn")
+            mobile.click("#settingsBtn")
+            mobile.wait_for_timeout(350)
+            assert "祭火余烬" in mobile.locator("#audioStatus").inner_text()
+            settings_box = mobile.locator("#settingsPanel").bounding_box()
+            assert settings_box and settings_box["x"] >= 0 and settings_box["width"] <= 390
+            assert settings_box["x"] + settings_box["width"] <= 391
+            mobile.screenshot(path=str(screenshots / "mobile-audio-settings-current.png"))
+            mobile.click("#closeSettingsBtn")
 
             mobile.evaluate("() => goToChapter(6, 35, 0)")
             mobile.wait_for_function(
