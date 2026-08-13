@@ -1,7 +1,21 @@
-const SAVE_KEY = "wanxiang-galgame-save-v5";
-const SAVE_SLOTS_KEY = "wanxiang-galgame-save-slots-v1";
-const READ_PROGRESS_KEY = "wanxiang-galgame-read-progress-v1";
-const BUILD_ID = "20260727-procedural-audio";
+const core = globalThis.WanxiangGameCore;
+if (!core?.audio || !core?.config || !core?.stage || !core?.storage || !core?.text) {
+  throw new Error("游戏核心模块载入失败");
+}
+
+const { config } = core;
+const textCore = core.text;
+const gameStorage = core.storage.createStorage(localStorage, config.storageKeys);
+const {
+  buildId: BUILD_ID,
+  characterFocusPatterns,
+  controlSelectors,
+  fallbackBackgrounds,
+  sceneNames,
+  speakerCharacterKeys,
+  textSpeedDelays,
+  textSpeedLabels,
+} = config;
 
 const app = document.querySelector("#app");
 const background = document.querySelector("#background");
@@ -73,110 +87,12 @@ const state = {
   revealCharacters: [],
   revealIndex: 0,
   textRevealComplete: true,
-  currentBackground: "",
-  currentOverlay: "",
-  activeBackground: background,
   chapter: null,
   chapterCache: new Map(),
   readProgress: {},
   loadingChapter: false,
   toastTimer: null,
-  settings: {
-    fontSize: 20,
-    textSpeed: 2,
-    autoScale: 1,
-    ambientVolume: 22,
-    audioMuted: false,
-    reduceMotion: false,
-    paginateText: true,
-  },
-};
-
-const fallbackBackgrounds = {
-  system_void: "key_art",
-};
-
-const sceneNames = {
-  key_art: "命运裂隙",
-  sacrifice_hall: "祭火台",
-  rebirth_room: "重生雨夜",
-  qinglan_city_night: "青岚城",
-  lu_family_hall: "陆家族堂",
-  lin_family_hall: "林家退婚厅",
-  clan_stage: "家族演武场",
-  qinglan_zong_gate: "青岚宗山门",
-  law_enforcement_hall: "执法殿",
-  sect_trial_realm: "赤月秘境",
-  pill_pavilion: "丹阁",
-  royal_court: "大乾朝堂",
-  sacred_judgement_hall: "圣地审判厅",
-  tianjiao_banquet: "九州天骄宴",
-  ancient_world_gate: "古界之门",
-  ancient_battlefield: "古战场",
-  burial_emperor_plain: "葬帝原",
-  outer_heaven_battlefield: "天外战场",
-  return_zero_gate: "归零之门",
-  system_mission_panel: "系统任务界面",
-  causality_debt_ledger: "因果债册",
-  shock_value_surge: "显圣值涌动",
-  reverse_causality_space: "逆转因果空间",
-  system_interface: "系统界面",
-  system_void: "系统虚空",
-};
-
-const ambienceLabels = {
-  embers: "祭火余烬",
-  rain: "雨夜檐声",
-  wind: "荒原风声",
-  hall: "幽殿回声",
-  cosmic: "因果低鸣",
-  quiet: "静夜底噪",
-};
-
-const ambienceSceneGroups = {
-  embers: new Set(["sacrifice_hall", "pill_pavilion"]),
-  rain: new Set(["rebirth_room", "qinglan_city_night"]),
-  hall: new Set([
-    "lu_family_hall",
-    "lin_family_hall",
-    "law_enforcement_hall",
-    "royal_court",
-    "sacred_judgement_hall",
-    "tianjiao_banquet",
-  ]),
-  wind: new Set([
-    "clan_stage",
-    "qinglan_zong_gate",
-    "sect_trial_realm",
-    "ancient_world_gate",
-    "ancient_battlefield",
-    "burial_emperor_plain",
-    "outer_heaven_battlefield",
-  ]),
-  cosmic: new Set([
-    "key_art",
-    "return_zero_gate",
-    "system_mission_panel",
-    "causality_debt_ledger",
-    "shock_value_surge",
-    "reverse_causality_space",
-    "system_interface",
-    "system_void",
-  ]),
-};
-
-const audioState = {
-  context: null,
-  masterGain: null,
-  noiseBuffer: null,
-  desiredBase: "cosmic",
-  desiredOverlay: "",
-  layers: {
-    base: null,
-    overlay: null,
-  },
-  activated: false,
-  unavailable: false,
+  settings: { ...config.defaultSettings },
 };
 
 const characterElements = {
@@ -190,378 +106,26 @@ const characterElements = {
   lu_chengyuan: charLuChengyuan,
 };
 
-const speakerCharacterKeys = {
-  陆沉渊: "lu_chenyuan",
-  林清雪: "lin_qingxue",
-  秦无缺: "qin_wuque",
-  云衡真人: "yunheng_zhenren",
-  小竹: "xiaozhu",
-  沈清鸾: "shen_qingluan",
-  陆川: "lu_chuan",
-  陆承远: "lu_chengyuan",
-};
-
-const characterFocusPatterns = {
-  lu_chenyuan: /陆沉渊|少主/,
-  lin_qingxue: /林清雪|清雪/,
-  qin_wuque: /秦无缺|无缺|天命圣子/,
-  yunheng_zhenren: /云衡真人|云衡|师尊/,
-  xiaozhu: /小竹/,
-  shen_qingluan: /沈清鸾/,
-  lu_chuan: /陆川/,
-  lu_chengyuan: /陆承远|二叔|二爷/,
-};
 
 function q(id) {
   return document.querySelector(id);
 }
 
-function ambienceForScene(sceneKey = "") {
-  for (const [mood, scenes] of Object.entries(ambienceSceneGroups)) {
-    if (scenes.has(sceneKey)) return mood;
-  }
-  return "quiet";
-}
+const audioController = core.audio.createAudioController({
+  app,
+  button: soundBtn,
+  status: audioStatus,
+  volumeRange: ambientVolumeRange,
+  volumeValue: ambientVolumeValue,
+  mutedToggle: audioMutedToggle,
+});
 
-function createNoiseBuffer(context) {
-  const duration = 4;
-  const buffer = context.createBuffer(1, context.sampleRate * duration, context.sampleRate);
-  const data = buffer.getChannelData(0);
-  let previous = 0;
-  for (let index = 0; index < data.length; index += 1) {
-    const white = Math.random() * 2 - 1;
-    previous = previous * 0.985 + white * 0.015;
-    data[index] = white * 0.68 + previous * 0.32;
-  }
-  return buffer;
-}
-
-function createNoiseLayer(group, options = {}) {
-  const context = audioState.context;
-  if (!context || !audioState.noiseBuffer) return [];
-  const source = context.createBufferSource();
-  const filter = context.createBiquadFilter();
-  const gain = context.createGain();
-  source.buffer = audioState.noiseBuffer;
-  source.loop = true;
-  filter.type = options.filterType || "bandpass";
-  filter.frequency.value = options.frequency || 1000;
-  filter.Q.value = options.q || 0.7;
-  gain.gain.value = options.gain || 0.03;
-  source.connect(filter);
-  filter.connect(gain);
-  gain.connect(group);
-
-  const sources = [source];
-  if (options.modRate && options.modDepth) {
-    const lfo = context.createOscillator();
-    const lfoGain = context.createGain();
-    lfo.frequency.value = options.modRate;
-    lfoGain.gain.value = options.modDepth;
-    lfo.connect(lfoGain);
-    lfoGain.connect(gain.gain);
-    lfo.start();
-    sources.push(lfo);
-  }
-  source.start(0, Math.random() * audioState.noiseBuffer.duration);
-  return sources;
-}
-
-function createToneLayer(group, options = {}) {
-  const context = audioState.context;
-  if (!context) return [];
-  const tone = context.createOscillator();
-  const gain = context.createGain();
-  tone.type = options.type || "sine";
-  tone.frequency.value = options.frequency || 80;
-  gain.gain.value = options.gain || 0.01;
-  tone.connect(gain);
-  gain.connect(group);
-
-  const sources = [tone];
-  if (options.modRate && options.modDepth) {
-    const lfo = context.createOscillator();
-    const lfoGain = context.createGain();
-    lfo.frequency.value = options.modRate;
-    lfoGain.gain.value = options.modDepth;
-    lfo.connect(lfoGain);
-    lfoGain.connect(gain.gain);
-    lfo.start();
-    sources.push(lfo);
-  }
-  tone.start();
-  return sources;
-}
-
-function createAmbienceLayer(mood) {
-  const context = audioState.context;
-  if (!context || !audioState.masterGain) return null;
-  const group = context.createGain();
-  const sources = [];
-  group.gain.value = 0;
-  group.connect(audioState.masterGain);
-
-  if (mood === "rain") {
-    sources.push(...createNoiseLayer(group, {
-      frequency: 3400,
-      q: 0.58,
-      gain: 0.11,
-      modRate: 0.17,
-      modDepth: 0.018,
-    }));
-    sources.push(...createNoiseLayer(group, {
-      filterType: "lowpass",
-      frequency: 360,
-      gain: 0.025,
-      modRate: 0.09,
-      modDepth: 0.007,
-    }));
-  } else if (mood === "embers") {
-    sources.push(...createNoiseLayer(group, {
-      frequency: 2300,
-      q: 0.9,
-      gain: 0.045,
-      modRate: 3.7,
-      modDepth: 0.014,
-    }));
-    sources.push(...createToneLayer(group, {
-      type: "triangle",
-      frequency: 62,
-      gain: 0.008,
-      modRate: 0.21,
-      modDepth: 0.003,
-    }));
-  } else if (mood === "wind") {
-    sources.push(...createNoiseLayer(group, {
-      frequency: 680,
-      q: 0.52,
-      gain: 0.074,
-      modRate: 0.08,
-      modDepth: 0.024,
-    }));
-    sources.push(...createToneLayer(group, {
-      frequency: 48,
-      gain: 0.006,
-      modRate: 0.12,
-      modDepth: 0.002,
-    }));
-  } else if (mood === "hall") {
-    sources.push(...createNoiseLayer(group, {
-      filterType: "lowpass",
-      frequency: 430,
-      gain: 0.023,
-      modRate: 0.07,
-      modDepth: 0.006,
-    }));
-    sources.push(...createToneLayer(group, {
-      frequency: 98,
-      gain: 0.011,
-      modRate: 0.05,
-      modDepth: 0.003,
-    }));
-    sources.push(...createToneLayer(group, {
-      frequency: 147,
-      gain: 0.005,
-      modRate: 0.04,
-      modDepth: 0.0015,
-    }));
-  } else if (mood === "cosmic") {
-    sources.push(...createNoiseLayer(group, {
-      filterType: "lowpass",
-      frequency: 920,
-      gain: 0.019,
-      modRate: 0.11,
-      modDepth: 0.006,
-    }));
-    sources.push(...createToneLayer(group, {
-      frequency: 55,
-      gain: 0.011,
-      modRate: 0.08,
-      modDepth: 0.003,
-    }));
-    sources.push(...createToneLayer(group, {
-      frequency: 82.4,
-      gain: 0.008,
-      modRate: 0.13,
-      modDepth: 0.002,
-    }));
-  } else {
-    sources.push(...createNoiseLayer(group, {
-      filterType: "lowpass",
-      frequency: 520,
-      gain: 0.014,
-      modRate: 0.06,
-      modDepth: 0.004,
-    }));
-  }
-
-  return { mood, group, sources };
-}
-
-function rampAudioParam(param, target, duration = 0.7) {
-  const context = audioState.context;
-  if (!context) return;
-  const now = context.currentTime;
-  if (typeof param.cancelAndHoldAtTime === "function") {
-    param.cancelAndHoldAtTime(now);
-  } else {
-    const current = param.value;
-    param.cancelScheduledValues(now);
-    param.setValueAtTime(current, now);
-  }
-  param.linearRampToValueAtTime(target, now + Math.max(0.01, duration));
-}
-
-function retireAmbienceLayer(layer, duration = 0.7) {
-  const context = audioState.context;
-  if (!context || !layer) return;
-  const stopAt = context.currentTime + duration + 0.08;
-  rampAudioParam(layer.group.gain, 0, duration);
-  for (const source of layer.sources) {
-    try {
-      source.stop(stopAt);
-    } catch {
-      // The source may already be scheduled to stop after a rapid scene change.
-    }
-  }
-  window.setTimeout(() => {
-    try {
-      layer.group.disconnect();
-    } catch {
-      // The page may have closed while the crossfade was finishing.
-    }
-  }, Math.ceil((duration + 0.12) * 1000));
-}
-
-function switchAmbienceLayer(layerName, mood) {
-  if (!audioState.context || !audioState.masterGain) return;
-  const current = audioState.layers[layerName];
-  if (current?.mood === mood) return;
-  if (current) retireAmbienceLayer(current);
-  audioState.layers[layerName] = null;
-  if (!mood) return;
-
-  const next = createAmbienceLayer(mood);
-  if (!next) return;
-  audioState.layers[layerName] = next;
-  rampAudioParam(next.group.gain, layerName === "overlay" ? 0.42 : 1, 0.85);
-}
-
-function syncAmbienceLayers() {
-  if (!audioState.context || !audioState.masterGain) return;
-  switchAmbienceLayer("base", audioState.desiredBase);
-  switchAmbienceLayer("overlay", audioState.desiredOverlay);
+function activateAudio() {
+  return audioController.activate();
 }
 
 function audioSceneLabel() {
-  const base = ambienceLabels[audioState.desiredBase] || ambienceLabels.quiet;
-  return audioState.desiredOverlay ? `${base} + 系统低鸣` : base;
-}
-
-function updateAudioUi() {
-  const muted = state.settings.audioMuted;
-  const contextState = audioState.context?.state || "idle";
-  const status = audioState.unavailable
-    ? "unavailable"
-    : muted
-      ? "muted"
-      : audioState.activated
-        ? contextState
-        : "idle";
-  document.documentElement.dataset.audioState = status;
-  app.dataset.audioBase = audioState.desiredBase;
-  app.dataset.audioOverlay = audioState.desiredOverlay;
-  ambientVolumeRange.value = String(state.settings.ambientVolume);
-  ambientVolumeValue.textContent = `${state.settings.ambientVolume}%`;
-  audioMutedToggle.checked = muted;
-  soundBtn.disabled = audioState.unavailable;
-  soundBtn.classList.toggle("is-active", !muted && contextState === "running");
-  soundBtn.textContent = muted ? "静音" : "声景";
-  soundBtn.setAttribute("aria-pressed", String(!muted));
-  soundBtn.title = muted ? "恢复环境声（M）" : "静音环境声（M）";
-
-  if (audioState.unavailable) {
-    audioStatus.textContent = "当前浏览器不支持程序化环境声；阅读功能不受影响。";
-  } else if (muted) {
-    audioStatus.textContent = `${audioSceneLabel()} · 已静音`;
-  } else if (!audioState.activated) {
-    audioStatus.textContent = `${audioSceneLabel()} · 进入剧情后播放`;
-  } else if (contextState === "running") {
-    audioStatus.textContent = `${audioSceneLabel()} · 音量 ${state.settings.ambientVolume}%`;
-  } else {
-    audioStatus.textContent = `${audioSceneLabel()} · 等待浏览器音频授权`;
-  }
-}
-
-function setAudioMasterLevel(immediate = false) {
-  if (!audioState.masterGain) {
-    updateAudioUi();
-    return;
-  }
-  const target = state.settings.audioMuted ? 0 : state.settings.ambientVolume / 100;
-  rampAudioParam(audioState.masterGain.gain, target, immediate ? 0.01 : 0.16);
-  updateAudioUi();
-}
-
-function ensureAudioContext() {
-  if (audioState.context || audioState.unavailable) return audioState.context;
-  const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-  if (!AudioContextClass) {
-    audioState.unavailable = true;
-    updateAudioUi();
-    return null;
-  }
-  try {
-    audioState.context = new AudioContextClass({ latencyHint: "playback" });
-    audioState.masterGain = audioState.context.createGain();
-    audioState.noiseBuffer = createNoiseBuffer(audioState.context);
-    audioState.masterGain.gain.value = 0;
-    audioState.masterGain.connect(audioState.context.destination);
-    audioState.context.onstatechange = updateAudioUi;
-    return audioState.context;
-  } catch {
-    audioState.unavailable = true;
-    updateAudioUi();
-    return null;
-  }
-}
-
-async function activateAudio() {
-  if (state.settings.audioMuted) {
-    updateAudioUi();
-    return false;
-  }
-  const context = ensureAudioContext();
-  if (!context) return false;
-  audioState.activated = true;
-  syncAmbienceLayers();
-  setAudioMasterLevel();
-  if (context.state === "suspended") {
-    try {
-      await context.resume();
-    } catch {
-      updateAudioUi();
-      return false;
-    }
-  }
-  syncAmbienceLayers();
-  setAudioMasterLevel();
-  updateAudioUi();
-  return context.state === "running";
-}
-
-function setAudioBackground(sceneKey) {
-  audioState.desiredBase = ambienceForScene(sceneKey);
-  app.dataset.audioBase = audioState.desiredBase;
-  syncAmbienceLayers();
-  updateAudioUi();
-}
-
-function setAudioOverlay(overlayKey) {
-  audioState.desiredOverlay = overlayKey ? "cosmic" : "";
-  app.dataset.audioOverlay = audioState.desiredOverlay;
-  syncAmbienceLayers();
-  updateAudioUi();
+  return audioController.label();
 }
 
 function chapterSummary(index = state.chapterIndex) {
@@ -584,153 +148,24 @@ function assetPath(kind, key) {
   return state.data.assets.characters[key];
 }
 
-function setBackground(key) {
-  const bgKey = key === "system_void" ? "key_art" : key;
-  setAudioBackground(bgKey);
-  const src = assetPath("backgrounds", bgKey);
-  if (!src || state.currentBackground === src) {
-    if (state.activeBackground.complete && state.activeBackground.naturalWidth > 0) {
-      state.activeBackground.classList.add("is-ready", "is-active");
-    }
-    return;
-  }
-  state.currentBackground = src;
-  const current = state.activeBackground;
-  const target = current === background ? backgroundNext : background;
-  target.classList.remove("is-ready", "is-active");
-  target.onload = () => {
-    target.classList.add("is-ready", "is-active");
-    current.classList.remove("is-active", "is-ready");
-    state.activeBackground = target;
-    stageScene();
-  };
-  target.src = src;
-  setAtmosphere(bgKey);
-}
-
-function setSystemOverlay(key) {
-  const overlayKey = key || "";
-  app.dataset.overlay = overlayKey;
-  if (!overlayKey) {
-    setAudioOverlay("");
-    state.currentOverlay = "";
-    systemOverlay.classList.remove("is-active");
-    return;
-  }
-
-  const src = assetPath("backgrounds", overlayKey);
-  if (!src) {
-    setAudioOverlay("");
-    state.currentOverlay = "";
-    systemOverlay.classList.remove("is-active");
-    return;
-  }
-  setAudioOverlay(overlayKey);
-  if (state.currentOverlay === overlayKey && systemOverlay.complete && systemOverlay.naturalWidth > 0) {
-    systemOverlay.classList.add("is-active");
-    return;
-  }
-  if (systemOverlay.getAttribute("src") === src && systemOverlay.complete && systemOverlay.naturalWidth > 0) {
-    state.currentOverlay = overlayKey;
-    systemOverlay.classList.add("is-active");
-    return;
-  }
-
-  state.currentOverlay = overlayKey;
-  systemOverlay.classList.remove("is-active");
-  systemOverlay.onload = () => {
-    if (state.currentOverlay === overlayKey) {
-      systemOverlay.classList.add("is-active");
-    }
-  };
-  systemOverlay.src = src;
-}
-
-function stageScene() {
-  if (state.settings.reduceMotion) return;
-  sceneFlash.classList.remove("is-playing");
-  void sceneFlash.offsetWidth;
-  sceneFlash.classList.add("is-playing");
-}
-
-function setAtmosphere(backgroundKey) {
-  const effect = backgroundKey.includes("rebirth_room") || backgroundKey.includes("city_night")
-    ? "rain"
-    : backgroundKey.includes("battlefield") || backgroundKey.includes("burial")
-      ? "ash"
-      : backgroundKey.includes("system") || backgroundKey.includes("reverse_causality") || backgroundKey.includes("return_zero")
-        ? "cosmic"
-        : "dust";
-  atmosphere.dataset.effect = effect;
-  atmosphere.innerHTML = "";
-  const count = state.settings.reduceMotion ? 0 : effect === "rain" ? 18 : effect === "cosmic" ? 12 : 10;
-  for (let index = 0; index < count; index += 1) {
-    const particle = document.createElement("i");
-    particle.style.setProperty("--particle-x", `${(index * 37) % 100}%`);
-    particle.style.setProperty("--particle-delay", `${(index % 7) * -0.7}s`);
-    particle.style.setProperty("--particle-duration", `${4 + (index % 5)}s`);
-    atmosphere.appendChild(particle);
-  }
-}
-
-function addCharacterScore(scores, key, score) {
-  if (!key || !characterElements[key] || score <= 0) return;
-  scores.set(key, (scores.get(key) || 0) + score);
-}
-
-function focusedCharacters(beat) {
-  const firstClause = beat.text.split(/[，。！？；：]/, 1)[0].replace(/^[“"【]/, "");
-  const focused = [];
-  for (const [key, pattern] of Object.entries(characterFocusPatterns)) {
-    if (pattern.test(firstClause)) focused.push(key);
-  }
-  return focused;
-}
-
-function stagedCharacters() {
-  const chapter = currentChapter();
-  if (!chapter) return [];
-  const scores = new Map();
-  const start = Math.max(0, state.beatIndex - 4);
-  const end = state.beatIndex;
-
-  for (let index = start; index <= end; index += 1) {
-    const beat = chapter.beats[index];
-    const distance = Math.abs(index - state.beatIndex);
-    const speakerKey = speakerCharacterKeys[beat.speaker];
-    addCharacterScore(scores, speakerKey, distance === 0 ? 100 : 26 - distance * 4);
-    for (const key of focusedCharacters(beat)) {
-      addCharacterScore(scores, key, distance === 0 ? 18 : 13 - distance * 2);
-    }
-    if (distance === 0) {
-      for (const key of beat.characters || []) {
-        addCharacterScore(scores, key, 3);
-      }
-    }
-  }
-
-  const limit = window.matchMedia("(max-width: 760px)").matches ? 2 : 3;
-  return [...scores.entries()]
-    .filter(([, score]) => score >= 8)
-    .sort((left, right) => right[1] - left[1])
-    .slice(0, limit)
-    .map(([key]) => key);
-}
-
-function setCharacters(beat) {
-  const visibleCharacters = new Set(stagedCharacters());
-  const activeCharacter = speakerCharacterKeys[beat.speaker] || "";
-  for (const [key, element] of Object.entries(characterElements)) {
-    const visible = visibleCharacters.has(key);
-    if (visible && !element.src) {
-      const src = assetPath("characters", key);
-      if (src) element.src = src;
-    }
-    element.classList.toggle("is-visible", visible);
-    element.classList.toggle("is-speaking", visible && key === activeCharacter);
-    element.classList.toggle("is-supporting", visible && Boolean(activeCharacter) && key !== activeCharacter);
-  }
-}
+const stageController = core.stage.createStageController({
+  app,
+  atmosphere,
+  audio: audioController,
+  background,
+  backgroundNext,
+  characterElements,
+  characterFocusPatterns,
+  getRuntime: () => ({
+    beatIndex: state.beatIndex,
+    chapter: state.chapter,
+    reduceMotion: state.settings.reduceMotion,
+  }),
+  resolveAsset: assetPath,
+  sceneFlash,
+  speakerCharacterKeys,
+  systemOverlay,
+});
 
 function kindName(kind) {
   if (kind === "dialogue") return "对白";
@@ -742,42 +177,16 @@ function sceneName(backgroundKey) {
   return sceneNames[backgroundKey] || "天命未明";
 }
 
-const textSpeedLabels = ["即时", "快速", "标准", "舒缓"];
-const textSpeedDelays = [0, 11, 22, 36];
-
 function currentTextPage() {
   return state.textPages[state.textPageIndex] || currentBeat()?.text || "";
 }
 
 function loadReadProgress() {
-  try {
-    const parsed = JSON.parse(localStorage.getItem(READ_PROGRESS_KEY) || "{}");
-    const storedChapters = parsed?.chapters;
-    if (!storedChapters || typeof storedChapters !== "object" || Array.isArray(storedChapters)) {
-      return {};
-    }
-    const progress = {};
-    for (const chapter of state.data.chapters) {
-      const readCount = Number(storedChapters[chapter.id]);
-      if (!Number.isInteger(readCount) || readCount <= 0) continue;
-      progress[chapter.id] = Math.min(chapter.beatCount, readCount);
-    }
-    return progress;
-  } catch {
-    return {};
-  }
+  return gameStorage.loadReadProgress(state.data.chapters);
 }
 
 function writeReadProgress() {
-  try {
-    localStorage.setItem(READ_PROGRESS_KEY, JSON.stringify({
-      version: 1,
-      chapters: state.readProgress,
-      updatedAt: new Date().toISOString(),
-    }));
-  } catch {
-    // Reading must continue even if private mode or storage quotas block persistence.
-  }
+  gameStorage.writeReadProgress(state.readProgress);
 }
 
 function chapterReadCount(chapter) {
@@ -813,10 +222,7 @@ function updateNextButtonLabel() {
 }
 
 function revealDelayAfter(character) {
-  const baseDelay = textSpeedDelays[state.settings.textSpeed] || 0;
-  if (/[。！？!?…]/.test(character)) return baseDelay * 7;
-  if (/[，、；：,:;]/.test(character)) return baseDelay * 3;
-  return baseDelay;
+  return textCore.revealDelayAfter(character, state.settings.textSpeed, textSpeedDelays);
 }
 
 function finishTextReveal({ schedule = true } = {}) {
@@ -876,37 +282,12 @@ function startTextReveal({ animate = true, schedule = true, startIndex = 0 } = {
   revealNext();
 }
 
-function naturalPageEnd(characters, start, fit) {
-  if (fit >= characters.length) return characters.length;
-  const minimum = start + Math.max(1, Math.floor((fit - start) * 0.58));
-  const strongBreak = /[。！？；…】]/;
-  const closingQuote = /[”’」』]/;
-  const weakBreak = /[，、：]/;
-
-  for (let index = fit - 1; index >= minimum; index -= 1) {
-    if (strongBreak.test(characters[index])) return index + 1;
-    if (
-      closingQuote.test(characters[index])
-      && index > start
-      && strongBreak.test(characters[index - 1])
-    ) {
-      return index + 1;
-    }
-  }
-  for (let index = fit - 1; index >= minimum; index -= 1) {
-    if (weakBreak.test(characters[index])) return index + 1;
-  }
-  return fit;
-}
-
 function paginateStoryText(text) {
   const fullText = String(text || "");
   cancelTextRevealAnimation();
   storyText.classList.toggle("is-paged", state.settings.paginateText);
   if (!state.settings.paginateText || !fullText) return [fullText];
 
-  const characters = Array.from(fullText);
-  const pages = [];
   storyText.classList.add("is-measuring");
 
   try {
@@ -914,53 +295,20 @@ function paginateStoryText(text) {
       return [fullText];
     }
 
-    let start = 0;
-    while (start < characters.length) {
-      let low = start + 1;
-      let high = characters.length;
-      let fit = start;
-
-      while (low <= high) {
-        const middle = Math.floor((low + high) / 2);
-        storyText.textContent = characters.slice(start, middle).join("");
-        const fits = (
+    return textCore.paginateText(fullText, (candidate) => {
+      storyText.textContent = candidate;
+      return (
           storyText.scrollHeight <= storyText.clientHeight + 1
           && storyText.scrollWidth <= storyText.clientWidth + 1
-        );
-        if (fits) {
-          fit = middle;
-          low = middle + 1;
-        } else {
-          high = middle - 1;
-        }
-      }
-
-      if (fit <= start) fit = start + 1;
-      const end = naturalPageEnd(characters, start, fit);
-      pages.push(characters.slice(start, end).join(""));
-      start = end;
-    }
+      );
+    });
   } finally {
     storyText.classList.remove("is-measuring");
   }
-
-  return pages.length > 0 && pages.join("") === fullText ? pages : [fullText];
 }
 
 function currentPageStartOffset() {
-  return state.textPages
-    .slice(0, state.textPageIndex)
-    .reduce((total, page) => total + Array.from(page).length, 0);
-}
-
-function pageIndexForOffset(pages, offset) {
-  let consumed = 0;
-  for (let index = 0; index < pages.length; index += 1) {
-    const pageLength = Array.from(pages[index]).length;
-    if (offset < consumed + pageLength) return index;
-    consumed += pageLength;
-  }
-  return Math.max(0, pages.length - 1);
+  return textCore.pageStartOffset(state.textPages, state.textPageIndex);
 }
 
 async function waitForStoryLayout() {
@@ -1004,12 +352,12 @@ function repaginateCurrentBeat() {
   if (!beat) return;
   const offset = currentPageStartOffset();
   state.textPages = paginateStoryText(beat.text);
-  state.textPageIndex = pageIndexForOffset(state.textPages, offset);
+  state.textPageIndex = textCore.pageIndexForOffset(state.textPages, offset);
   renderTextPage({ reveal: false });
 }
 
 function setControlsDisabled(disabled) {
-  for (const selector of ["#startBtn", "#continueBtn", "#nextBtn", "#prevBtn", "#autoBtn", "#chapterBtn", "#logBtn", "#settingsBtn", "#saveBtn", "#soundBtn", "#moreBtn"]) {
+  for (const selector of controlSelectors) {
     const button = q(selector);
     if (button) button.disabled = disabled;
   }
@@ -1087,9 +435,9 @@ function renderBeat(requestedTextPage = 0, requestedTextOffset = null) {
   if (!chapter || !beat) return;
   window.clearTimeout(state.autoTimer);
 
-  setBackground(beat.background);
-  setSystemOverlay(beat.overlay);
-  setCharacters(beat);
+  stageController.setBackground(beat.background);
+  stageController.setOverlay(beat.overlay);
+  stageController.setCharacters(beat);
   app.dataset.beatKind = beat.kind;
   app.dataset.background = beat.background || "key_art";
   chapterLabel.textContent = chapter.title;
@@ -1100,7 +448,7 @@ function renderBeat(requestedTextPage = 0, requestedTextOffset = null) {
   storyText.classList.toggle("system", beat.kind === "system");
   state.textPages = paginateStoryText(beat.text);
   state.textPageIndex = Number.isInteger(requestedTextOffset)
-    ? pageIndexForOffset(state.textPages, requestedTextOffset)
+    ? textCore.pageIndexForOffset(state.textPages, requestedTextOffset)
     : Math.max(
       0,
       Math.min(Number(requestedTextPage) || 0, state.textPages.length - 1),
@@ -1184,45 +532,22 @@ function saveSnapshot() {
 }
 
 function save(forceToast = true) {
-  localStorage.setItem(SAVE_KEY, JSON.stringify(saveSnapshot()));
+  gameStorage.writeSave(saveSnapshot());
   if (forceToast && state.chapter) {
     showToast(`进度已保存 · 第 ${state.chapter.index} 章 · 第 ${state.beatIndex + 1} 段`);
   }
 }
 
 function loadSave() {
-  try {
-    const raw = localStorage.getItem(SAVE_KEY)
-      || localStorage.getItem("wanxiang-galgame-save-v4")
-      || localStorage.getItem("wanxiang-galgame-save-v3")
-      || localStorage.getItem("wanxiang-galgame-save-v2")
-      || localStorage.getItem("wanxiang-galgame-save-v1");
-    if (!raw) return null;
-    const parsed = JSON.parse(raw);
-    if (!Number.isInteger(parsed.chapterIndex) || !Number.isInteger(parsed.beatIndex)) return null;
-    return parsed;
-  } catch {
-    return null;
-  }
+  return gameStorage.loadSave();
 }
 
 function loadSaveSlots() {
-  try {
-    const parsed = JSON.parse(localStorage.getItem(SAVE_SLOTS_KEY) || "[]");
-    if (!Array.isArray(parsed)) return [null, null, null];
-    return [0, 1, 2].map((index) => {
-      const slot = parsed[index];
-      return slot && Number.isInteger(slot.chapterIndex) && Number.isInteger(slot.beatIndex)
-        ? slot
-        : null;
-    });
-  } catch {
-    return [null, null, null];
-  }
+  return gameStorage.loadSlots();
 }
 
 function writeSaveSlots(slots) {
-  localStorage.setItem(SAVE_SLOTS_KEY, JSON.stringify(slots));
+  gameStorage.writeSlots(slots);
 }
 
 function formatSaveTime(value) {
@@ -1299,25 +624,7 @@ function renderSaveSlots() {
 }
 
 function applySettings(nextSettings = {}) {
-  const requestedTextSpeed = Number(nextSettings.textSpeed ?? state.settings.textSpeed);
-  const textSpeed = Number.isFinite(requestedTextSpeed)
-    ? Math.max(0, Math.min(3, Math.round(requestedTextSpeed)))
-    : state.settings.textSpeed;
-  const requestedAmbientVolume = Number(nextSettings.ambientVolume ?? state.settings.ambientVolume);
-  const ambientVolume = Number.isFinite(requestedAmbientVolume)
-    ? Math.max(0, Math.min(100, Math.round(requestedAmbientVolume)))
-    : state.settings.ambientVolume;
-  state.settings = {
-    ...state.settings,
-    ...nextSettings,
-    fontSize: Math.max(16, Math.min(28, Number(nextSettings.fontSize ?? state.settings.fontSize))),
-    textSpeed,
-    autoScale: Math.max(0.7, Math.min(1.5, Number(nextSettings.autoScale ?? state.settings.autoScale))),
-    ambientVolume,
-    audioMuted: Boolean(nextSettings.audioMuted ?? state.settings.audioMuted),
-    reduceMotion: Boolean(nextSettings.reduceMotion ?? state.settings.reduceMotion),
-    paginateText: Boolean(nextSettings.paginateText ?? state.settings.paginateText),
-  };
+  state.settings = textCore.normalizeSettings(state.settings, nextSettings);
   document.documentElement.style.setProperty("--story-size", `${state.settings.fontSize}px`);
   document.documentElement.dataset.reduceMotion = state.settings.reduceMotion ? "true" : "false";
   fontSizeRange.value = String(state.settings.fontSize);
@@ -1328,8 +635,8 @@ function applySettings(nextSettings = {}) {
   autoScaleValue.textContent = state.settings.autoScale < 0.9 ? "快" : state.settings.autoScale > 1.1 ? "慢" : "标准";
   reduceMotionToggle.checked = state.settings.reduceMotion;
   paginateTextToggle.checked = state.settings.paginateText;
-  setAudioMasterLevel();
-  if (state.currentBackground) setAtmosphere(app.dataset.background || "key_art");
+  audioController.applySettings(state.settings);
+  stageController.refreshAtmosphere();
 }
 
 function restoreSavedSettings(saved) {
@@ -1337,9 +644,7 @@ function restoreSavedSettings(saved) {
 }
 
 function autoDelayMs() {
-  const textLength = currentTextPage().length;
-  const readingTime = 1500 + Math.min(9000, textLength * 75);
-  return Math.round(readingTime * state.settings.autoScale);
+  return textCore.autoDelay(currentTextPage(), state.settings.autoScale);
 }
 
 function scheduleAuto() {
@@ -1737,7 +1042,7 @@ async function boot() {
     titleChapterCount.textContent = state.data.meta.chapterCount.toLocaleString("zh-CN");
     titleBeatCount.textContent = state.data.meta.beatCount.toLocaleString("zh-CN");
     titleMeta.textContent = `${state.data.meta.chapterCount} 章 · ${state.data.meta.beatCount} 段原文 · ${state.data.meta.dialogueCount ?? "—"} 条对白 · 分章懒加载`;
-    setBackground("key_art");
+    stageController.setBackground("key_art");
     renderChapterList();
     renderSourceInfo();
     renderSaveSlots();
@@ -1755,5 +1060,42 @@ async function boot() {
     storyText.textContent = `脚本读取失败：${error.message}。请用 run.bat 或本地服务器打开，不要直接双击 index.html。`;
   }
 }
+
+function inspectRuntime() {
+  return Object.freeze({
+    chapterIndex: state.chapterIndex,
+    beatIndex: state.beatIndex,
+    textPageIndex: state.textPageIndex,
+    textPageLengths: state.textPages.map((text) => Array.from(text).length),
+    textRevealComplete: state.textRevealComplete,
+    currentTextPage: currentTextPage(),
+    currentBeatText: currentBeat()?.text || "",
+    settings: { ...state.settings },
+    readProgress: { ...state.readProgress },
+    auto: state.auto,
+    autoTimerActive: state.autoTimer !== null,
+    audio: audioController.snapshot(),
+    stage: stageController.snapshot(),
+  });
+}
+
+const localTestHost = ["127.0.0.1", "localhost"].includes(location.hostname);
+globalThis.WanxiangGame = Object.freeze({
+  inspect: inspectRuntime,
+  test: localTestHost
+    ? Object.freeze({
+      applySettings,
+      finishTextReveal,
+      goToChapter,
+      renderTextPage,
+      save,
+      clearReadProgress(chapterId, chapterIndex) {
+        delete state.readProgress[chapterId];
+        writeReadProgress();
+        updateChapterProgressItem(chapterIndex);
+      },
+    })
+    : null,
+});
 
 boot();

@@ -57,16 +57,16 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#app").get_attribute("data-audio-base") == "cosmic"
             assert desktop.locator("html").get_attribute("data-audio-state") == "idle"
             desktop.screenshot(path=str(screenshots / "desktop-title-current.png"), full_page=True)
-            desktop.evaluate("applySettings({ textSpeed: 0 })")
+            desktop.evaluate("WanxiangGame.test.applySettings({ textSpeed: 0 })")
             assert desktop.locator("#textSpeedValue").inner_text() == "即时"
 
             desktop.click("#startBtn")
             desktop.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             wait_for_scene(desktop)
             desktop.wait_for_function(
-                "audioState.context?.state === 'running' "
-                "&& audioState.layers.base?.mood === 'embers' "
-                "&& audioState.masterGain.gain.value > 0.1"
+                "WanxiangGame.inspect().audio.contextState === 'running' "
+                "&& WanxiangGame.inspect().audio.baseLayer === 'embers' "
+                "&& WanxiangGame.inspect().audio.masterGain > 0.1"
             )
             assert desktop.locator("#storyText").inner_text() == "烈火从骨缝里钻出来。"
             read_progress = desktop.evaluate(
@@ -107,7 +107,7 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#app").get_attribute("data-overlay") == "system_interface"
             assert desktop.locator("#app").get_attribute("data-audio-base") == "embers"
             assert desktop.locator("#app").get_attribute("data-audio-overlay") == "cosmic"
-            assert desktop.evaluate("audioState.layers.overlay?.mood") == "cosmic"
+            assert desktop.evaluate("WanxiangGame.inspect().audio.overlayLayer") == "cosmic"
             desktop.wait_for_function("document.querySelector('#systemOverlay').classList.contains('is-active')")
             assert "system_interface" in desktop.locator("#systemOverlay").get_attribute("src")
 
@@ -129,11 +129,11 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#app").get_attribute("data-overlay") == ""
             assert desktop.locator("#app").get_attribute("data-audio-base") == "rain"
             assert desktop.locator("#app").get_attribute("data-audio-overlay") == ""
-            assert desktop.evaluate("audioState.layers.base?.mood") == "rain"
-            assert desktop.evaluate("audioState.layers.overlay") is None
+            assert desktop.evaluate("WanxiangGame.inspect().audio.baseLayer") == "rain"
+            assert desktop.evaluate("WanxiangGame.inspect().audio.overlayLayer") == ""
             assert desktop.locator("#systemOverlay.is-active").count() == 0
 
-            assert desktop.evaluate("state.readProgress.ch0001") == 52
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0001") == 52
             desktop.click("#chapterBtn")
             assert desktop.locator(
                 ".chapter-item[data-index='0'] .chapter-item-progress"
@@ -146,11 +146,11 @@ def main(args: argparse.Namespace) -> None:
             desktop_chapter_box = desktop.locator("#chapterPanel").bounding_box()
             assert desktop_chapter_box and desktop_chapter_box["x"] >= 0
             desktop.screenshot(path=str(screenshots / "desktop-chapter-progress-current.png"))
-            desktop.evaluate("() => goToChapter(0, 171, Number.MAX_SAFE_INTEGER)")
+            desktop.evaluate("() => WanxiangGame.test.goToChapter(0, 171, Number.MAX_SAFE_INTEGER)")
             desktop.wait_for_function(
                 "document.querySelector('#beatIndex').textContent === '172'"
             )
-            assert desktop.evaluate("state.readProgress.ch0001") == 172
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0001") == 172
             assert desktop.locator(
                 ".chapter-item[data-index='0'] .chapter-item-progress"
             ).inner_text() == "已读完"
@@ -185,14 +185,14 @@ def main(args: argparse.Namespace) -> None:
             desktop.check("#audioMutedToggle")
             desktop.wait_for_function(
                 "document.documentElement.dataset.audioState === 'muted' "
-                "&& audioState.masterGain.gain.value < 0.01"
+                "&& WanxiangGame.inspect().audio.masterGain < 0.01"
             )
             assert desktop.locator("#soundBtn").inner_text() == "静音"
             assert desktop.locator("#soundBtn").get_attribute("aria-pressed") == "false"
             desktop.uncheck("#audioMutedToggle")
             desktop.wait_for_function(
                 "document.documentElement.dataset.audioState === 'running' "
-                "&& audioState.masterGain.gain.value > 0.25"
+                "&& WanxiangGame.inspect().audio.masterGain > 0.25"
             )
             assert desktop.locator("#soundBtn").inner_text() == "声景"
             assert "音量 31%" in desktop.locator("#audioStatus").inner_text()
@@ -214,12 +214,12 @@ def main(args: argparse.Namespace) -> None:
                 desktop.locator("#app").get_attribute("data-text-pages")
             )
             assert chapter_40_page_count > 1
-            assert desktop.evaluate("state.readProgress.ch0040") == 1
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0040") == 1
             for page_number in range(2, chapter_40_page_count + 1):
                 desktop.click("#nextBtn")
                 assert desktop.locator("#beatIndex").inner_text() == "002"
                 assert desktop.locator("#app").get_attribute("data-text-page") == str(page_number)
-            assert desktop.evaluate("state.readProgress.ch0040") == 2
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0040") == 2
             desktop.click("#logBtn")
             assert desktop.locator(".log-item").count() >= 2
             desktop.screenshot(path=str(screenshots / "desktop-log-current.png"))
@@ -258,15 +258,15 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("html").get_attribute("data-audio-state") == "running"
             desktop.screenshot(path=str(screenshots / "desktop-current.png"), full_page=True)
 
-            desktop.evaluate("() => goToChapter(6, 35, 0)")
+            desktop.evaluate("() => WanxiangGame.test.goToChapter(6, 35, 0)")
             desktop.wait_for_function(
                 "document.querySelector('#chapterLabel').textContent.includes('第七章') "
                 "&& document.querySelector('#beatIndex').textContent === '036'"
             )
             assert int(desktop.locator("#app").get_attribute("data-text-pages")) > 1
             assert desktop.locator("#app").get_attribute("data-text-page") == "1"
-            assert desktop.evaluate("state.readProgress.ch0007 || 0") == 0
-            full_paragraph = desktop.evaluate("currentBeat().text")
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0007 || 0") == 0
+            full_paragraph = desktop.evaluate("WanxiangGame.inspect().currentBeatText")
 
             desktop.click("#settingsBtn")
             desktop.uncheck("#paginateTextToggle")
@@ -274,11 +274,8 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#storyText").inner_text() == full_paragraph
             desktop.check("#paginateTextToggle")
             desktop.click("#closeSettingsBtn")
-            desktop.evaluate(
-                "delete state.readProgress.ch0007; "
-                "writeReadProgress(); updateChapterProgressItem(6)"
-            )
-            assert desktop.evaluate("state.readProgress.ch0007 || 0") == 0
+            desktop.evaluate("WanxiangGame.test.clearReadProgress('ch0007', 6)")
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0007 || 0") == 0
 
             page_count = int(desktop.locator("#app").get_attribute("data-text-pages"))
             assert page_count > 1
@@ -295,14 +292,14 @@ def main(args: argparse.Namespace) -> None:
                 assert desktop.locator("#storyText").evaluate(
                     "(el) => el.scrollHeight <= el.clientHeight + 1"
                 )
-                read_count = desktop.evaluate("state.readProgress.ch0007 || 0")
+                read_count = desktop.evaluate("WanxiangGame.inspect().readProgress.ch0007 || 0")
                 assert read_count == (36 if page_number == page_count else 0)
             assert "".join(page_fragments) == full_paragraph
-            assert desktop.evaluate("state.readProgress.ch0007") == 36
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0007") == 36
             assert desktop.locator("#nextBtnLabel").inner_text() == "下一句"
 
             desktop.click("#prevBtn")
-            assert desktop.evaluate("state.readProgress.ch0007") == 36
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0007") == 36
             saved_page = desktop.locator("#app").get_attribute("data-text-page")
             saved_page_text = desktop.locator("#storyText").inner_text()
             saved_before_reload = desktop.evaluate(
@@ -328,8 +325,8 @@ def main(args: argparse.Namespace) -> None:
                 )
                 restore_state = desktop.evaluate(
                     """() => ({
-                        page: state.textPageIndex,
-                        pages: state.textPages.map((text) => Array.from(text).length),
+                        page: WanxiangGame.inspect().textPageIndex,
+                        pages: WanxiangGame.inspect().textPageLengths,
                         clientWidth: storyText.clientWidth,
                         clientHeight: storyText.clientHeight,
                         scrollHeight: storyText.scrollHeight
@@ -343,15 +340,15 @@ def main(args: argparse.Namespace) -> None:
             desktop.screenshot(path=str(screenshots / "desktop-pagination-current.png"))
 
             desktop.evaluate(
-                "applySettings({ textSpeed: 3, reduceMotion: false }); "
-                "renderTextPage({ persist: false, schedule: false, reveal: true })"
+                "WanxiangGame.test.applySettings({ textSpeed: 3, reduceMotion: false }); "
+                "WanxiangGame.test.renderTextPage({ persist: false, schedule: false, reveal: true })"
             )
             desktop.wait_for_function(
                 "document.querySelector('#app').dataset.textReveal === 'active'"
             )
             reveal_beat = desktop.locator("#beatIndex").inner_text()
             reveal_page = desktop.locator("#app").get_attribute("data-text-page")
-            reveal_full_text = desktop.evaluate("currentTextPage()")
+            reveal_full_text = desktop.evaluate("WanxiangGame.inspect().currentTextPage")
             desktop.wait_for_timeout(160)
             reveal_partial_text = desktop.locator("#storyText").inner_text()
             assert 0 < len(reveal_partial_text) < len(reveal_full_text)
@@ -360,13 +357,15 @@ def main(args: argparse.Namespace) -> None:
             desktop.screenshot(path=str(screenshots / "desktop-reveal-current.png"))
 
             desktop.click("#autoBtn")
-            assert desktop.evaluate("state.auto && state.autoTimer === null") is True
+            assert desktop.evaluate(
+                "WanxiangGame.inspect().auto && !WanxiangGame.inspect().autoTimerActive"
+            ) is True
             desktop.click("#nextBtn")
             assert desktop.locator("#beatIndex").inner_text() == reveal_beat
             assert desktop.locator("#app").get_attribute("data-text-page") == reveal_page
             assert desktop.locator("#app").get_attribute("data-text-reveal") == "complete"
             assert desktop.locator("#storyText").inner_text() == reveal_full_text
-            assert desktop.evaluate("state.autoTimer !== null") is True
+            assert desktop.evaluate("WanxiangGame.inspect().autoTimerActive") is True
             desktop.click("#autoBtn")
 
             desktop.click("#nextBtn")
@@ -376,14 +375,17 @@ def main(args: argparse.Namespace) -> None:
             desktop.keyboard.press("Space")
             assert desktop.locator("#app").get_attribute("data-text-reveal") == "complete"
             desktop.evaluate(
-                "applySettings({ textSpeed: 3, reduceMotion: true }); "
-                "renderTextPage({ persist: false, schedule: false, reveal: true })"
+                "WanxiangGame.test.applySettings({ textSpeed: 3, reduceMotion: true }); "
+                "WanxiangGame.test.renderTextPage({ persist: false, schedule: false, reveal: true })"
             )
             assert desktop.locator("#app").get_attribute("data-text-reveal") == "complete"
-            assert desktop.locator("#storyText").inner_text() == desktop.evaluate("currentTextPage()")
+            assert desktop.locator("#storyText").inner_text() == desktop.evaluate(
+                "WanxiangGame.inspect().currentTextPage"
+            )
             desktop.evaluate(
-                "applySettings({ textSpeed: 0, reduceMotion: false }); "
-                "finishTextReveal({ schedule: false }); save(false)"
+                "WanxiangGame.test.applySettings({ textSpeed: 0, reduceMotion: false }); "
+                "WanxiangGame.test.finishTextReveal({ schedule: false }); "
+                "WanxiangGame.test.save(false)"
             )
 
             compatibility = browser.new_page(viewport={"width": 1120, "height": 760})
@@ -413,11 +415,11 @@ def main(args: argparse.Namespace) -> None:
             compatibility.reload(wait_until="networkidle")
             compatibility.click("#continueBtn")
             compatibility.wait_for_function(
-                "audioState.context?.state === 'running' "
+                "WanxiangGame.inspect().audio.contextState === 'running' "
                 "&& document.querySelector('#titleScreen').classList.contains('is-hidden')"
             )
             assert compatibility.locator("#ambientVolumeValue").inner_text() == "22%"
-            assert compatibility.evaluate("state.settings.audioMuted") is False
+            assert compatibility.evaluate("WanxiangGame.inspect().settings.audioMuted") is False
 
             compatibility.evaluate(
                 """() => {
@@ -445,24 +447,26 @@ def main(args: argparse.Namespace) -> None:
             compatibility.wait_for_function(
                 "document.querySelector('#titleScreen').classList.contains('is-hidden')"
             )
-            assert compatibility.evaluate("audioState.context") is None
+            assert compatibility.evaluate("WanxiangGame.inspect().audio.hasContext") is False
             assert compatibility.locator("html").get_attribute("data-audio-state") == "muted"
             assert compatibility.locator("#ambientVolumeValue").inner_text() == "37%"
             compatibility.click("#soundBtn")
-            compatibility.wait_for_function("audioState.context?.state === 'running'")
-            assert compatibility.evaluate("state.settings.audioMuted") is False
+            compatibility.wait_for_function(
+                "WanxiangGame.inspect().audio.contextState === 'running'"
+            )
+            assert compatibility.evaluate("WanxiangGame.inspect().settings.audioMuted") is False
             compatibility.close()
 
             mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, device_scale_factor=2)
             mobile.goto(url, wait_until="networkidle")
-            mobile.evaluate("applySettings({ textSpeed: 0 })")
+            mobile.evaluate("WanxiangGame.test.applySettings({ textSpeed: 0 })")
             mobile.click("#startBtn")
             mobile.wait_for_function("document.querySelector('#titleScreen').classList.contains('is-hidden')")
             assert mobile.locator("#titleScreen").evaluate("(el) => getComputedStyle(el).visibility") == "hidden"
             wait_for_scene(mobile)
             mobile.wait_for_function(
-                "audioState.context?.state === 'running' "
-                "&& audioState.layers.base?.mood === 'embers'"
+                "WanxiangGame.inspect().audio.contextState === 'running' "
+                "&& WanxiangGame.inspect().audio.baseLayer === 'embers'"
             )
             assert mobile.locator("#app").get_attribute("data-background") == "sacrifice_hall"
             assert mobile.locator("#app").get_attribute("data-overlay") == ""
@@ -517,7 +521,7 @@ def main(args: argparse.Namespace) -> None:
             mobile.screenshot(path=str(screenshots / "mobile-audio-settings-current.png"))
             mobile.click("#closeSettingsBtn")
 
-            mobile.evaluate("() => goToChapter(6, 35, 0)")
+            mobile.evaluate("() => WanxiangGame.test.goToChapter(6, 35, 0)")
             mobile.wait_for_function(
                 "document.querySelector('#chapterLabel').textContent.includes('第七章') "
                 "&& document.querySelector('#beatIndex').textContent === '036'"
@@ -536,15 +540,15 @@ def main(args: argparse.Namespace) -> None:
             mobile.screenshot(path=str(screenshots / "mobile-pagination-current.png"))
 
             mobile.evaluate(
-                "applySettings({ textSpeed: 3, reduceMotion: false }); "
-                "renderTextPage({ persist: false, schedule: false, reveal: true })"
+                "WanxiangGame.test.applySettings({ textSpeed: 3, reduceMotion: false }); "
+                "WanxiangGame.test.renderTextPage({ persist: false, schedule: false, reveal: true })"
             )
             mobile.wait_for_function(
                 "document.querySelector('#app').dataset.textReveal === 'active'"
             )
             mobile_reveal_beat = mobile.locator("#beatIndex").inner_text()
             mobile_reveal_page = mobile.locator("#app").get_attribute("data-text-page")
-            mobile_reveal_full_text = mobile.evaluate("currentTextPage()")
+            mobile_reveal_full_text = mobile.evaluate("WanxiangGame.inspect().currentTextPage")
             mobile.wait_for_timeout(160)
             mobile_reveal_partial_text = mobile.locator("#storyText").inner_text()
             assert 0 < len(mobile_reveal_partial_text) < len(mobile_reveal_full_text)

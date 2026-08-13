@@ -197,9 +197,6 @@ button:focus-visible {
   inset: 0;
   z-index: 8;
   display: flex;
-  align-items: center;
-  padding: 8vh 7vw 24vh;
-  background: linear-gradient(90deg, rgba(7, 8, 10, 0.86), rgba(7, 8, 10, 0.28) 56%, rgba(7, 8, 10, 0.08));
   transition: opacity 220ms ease, visibility 220ms ease;
 }
 
@@ -229,15 +226,9 @@ button:focus-visible {
   pointer-events: none !important;
 }
 
-.title-lockup {
-  max-width: 780px;
-}
-
 .kicker {
   margin: 0 0 14px;
-  color: var(--gold);
   font-size: 13px;
-  letter-spacing: 0;
   text-transform: uppercase;
 }
 
@@ -254,7 +245,6 @@ h1 {
 .title-meta {
   max-width: 620px;
   margin: 18px 0 0;
-  color: var(--muted);
   font-size: 16px;
   line-height: 1.7;
 }
@@ -262,7 +252,6 @@ h1 {
 .title-actions {
   display: flex;
   gap: 12px;
-  margin-top: 28px;
 }
 
 .primary-btn,
@@ -280,12 +269,8 @@ h1 {
 
 .hud {
   position: absolute;
-  top: 18px;
-  left: 20px;
-  right: 20px;
   z-index: 4;
   display: flex;
-  align-items: flex-start;
   justify-content: space-between;
   gap: 16px;
   pointer-events: none;
@@ -298,9 +283,6 @@ h1 {
 }
 
 .chapter-label {
-  max-width: min(700px, 68vw);
-  color: #fff7e7;
-  font-size: 18px;
   font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
@@ -308,19 +290,16 @@ h1 {
 }
 
 .progress-label {
-  margin-top: 4px;
   color: var(--muted);
   font-size: 13px;
 }
 
 .hud-actions {
   display: flex;
-  gap: 8px;
   pointer-events: auto;
 }
 
 .hud-actions button {
-  min-width: 58px;
   padding: 0 11px;
   backdrop-filter: blur(14px);
 }
@@ -339,7 +318,6 @@ h1 {
   width: auto;
   opacity: 0;
   filter: drop-shadow(0 28px 45px rgba(0, 0, 0, 0.7));
-  transition: opacity 180ms ease, transform 240ms ease;
 }
 
 .character.is-visible {
@@ -421,18 +399,10 @@ h1 {
 .textbox {
   position: absolute;
   left: 50%;
-  bottom: 22px;
   z-index: 5;
   width: min(1120px, calc(100vw - 40px));
-  min-height: 178px;
   transform: translateX(-50%);
-  padding: 18px 22px 16px;
   border: 1px solid rgba(238, 219, 174, 0.28);
-  border-radius: 8px;
-  background:
-    linear-gradient(180deg, rgba(30, 31, 34, 0.88), rgba(11, 12, 14, 0.88)),
-    rgba(13, 14, 16, 0.88);
-  box-shadow: var(--shadow);
   backdrop-filter: blur(18px);
 }
 
@@ -446,8 +416,6 @@ h1 {
 .speaker {
   display: inline-flex;
   align-items: center;
-  min-height: 28px;
-  padding: 0 12px;
   border-left: 3px solid var(--gold);
   color: #fff5dd;
   font-weight: 700;
@@ -471,18 +439,11 @@ h1 {
 }
 
 .story-text {
-  height: 78px;
-  margin: 12px 0 12px;
   overflow: auto;
-  color: var(--text);
-  font-size: var(--story-size);
-  line-height: 1.65;
-  letter-spacing: 0;
   animation: text-arrive 260ms ease-out;
 }
 
 .story-text.system {
-  color: #d9edf4;
   font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
 }
 
@@ -522,21 +483,13 @@ h1 {
   font-size: 18px;
 }
 
-.next-btn {
-  background: rgba(143, 45, 45, 0.56);
-  border-color: rgba(224, 155, 101, 0.5);
-}
-
 .side-panel {
   position: fixed;
   top: 0;
   bottom: 0;
   left: 0;
   z-index: 10;
-  width: min(420px, 92vw);
-  padding: 18px;
   border-right: 1px solid var(--line);
-  background: rgba(17, 18, 20, 0.94);
   box-shadow: var(--shadow);
   transform: translateX(-100%);
   transition: transform 180ms ease;
@@ -789,10 +742,7 @@ html[data-reduce-motion="true"] *::after {
 }
 
 .log-item {
-  margin: 0 0 12px;
-  padding: 0 0 12px;
   border-bottom: 1px solid rgba(238, 219, 174, 0.12);
-  color: #ddd6ca;
   font-size: 15px;
   line-height: 1.65;
 }
