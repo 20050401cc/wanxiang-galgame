@@ -82,6 +82,8 @@ const state = {
   titleVisible: true,
   auto: false,
   autoTimer: null,
+  skipRead: false,
+  skipTimer: null,
   revealTimer: null,
   revealGeneration: 0,
   revealCharacters: [],
@@ -237,6 +239,7 @@ function finishTextReveal({ schedule = true } = {}) {
   markCurrentBeatRead();
   updateNextButtonLabel();
   if (schedule && state.auto) scheduleAuto();
+  if (schedule && state.skipRead) scheduleSkipRead();
 }
 
 function startTextReveal({ animate = true, schedule = true, startIndex = 0 } = {}) {
@@ -250,6 +253,7 @@ function startTextReveal({ animate = true, schedule = true, startIndex = 0 } = {
   const shouldAnimate = (
     animate
     && !state.settings.reduceMotion
+    && !state.skipRead
     && state.settings.textSpeed > 0
     && state.revealIndex < characters.length
   );
@@ -434,6 +438,9 @@ function renderBeat(requestedTextPage = 0, requestedTextOffset = null) {
   const beat = currentBeat();
   if (!chapter || !beat) return;
   window.clearTimeout(state.autoTimer);
+  state.autoTimer = null;
+  window.clearTimeout(state.skipTimer);
+  state.skipTimer = null;
 
   stageController.setBackground(beat.background);
   stageController.setOverlay(beat.overlay);
@@ -462,6 +469,9 @@ function renderBeat(requestedTextPage = 0, requestedTextOffset = null) {
 async function nextBeat() {
   if (state.loadingChapter || !state.chapter) return;
   window.clearTimeout(state.autoTimer);
+  state.autoTimer = null;
+  window.clearTimeout(state.skipTimer);
+  state.skipTimer = null;
   if (!state.textRevealComplete) {
     finishTextReveal();
     return;
@@ -477,17 +487,17 @@ async function nextBeat() {
     renderBeat(0);
   } else if (state.chapterIndex < state.data.chapters.length - 1) {
     await goToChapter(state.chapterIndex + 1, 0, 0);
-  } else if (state.auto) {
-    state.auto = false;
-    q("#autoBtn").classList.remove("is-active");
-    q("#autoBtn").textContent = "自动";
-    window.clearTimeout(state.autoTimer);
+  } else {
+    if (state.auto) stopAuto();
+    if (state.skipRead) stopSkipRead("跳读结束：已到剧情结尾");
   }
 }
 
 async function prevBeat() {
   if (state.loadingChapter || !state.chapter) return;
+  stopSkipRead();
   window.clearTimeout(state.autoTimer);
+  state.autoTimer = null;
   if (state.textPageIndex > 0) {
     state.textPageIndex -= 1;
     renderTextPage();
@@ -649,10 +659,69 @@ function autoDelayMs() {
 
 function scheduleAuto() {
   window.clearTimeout(state.autoTimer);
+  state.autoTimer = null;
   if (!state.auto || !state.chapter || !state.textRevealComplete) return;
   state.autoTimer = window.setTimeout(() => {
+    state.autoTimer = null;
     void nextBeat();
   }, autoDelayMs());
+}
+
+function currentBeatIsRead() {
+  const chapter = currentChapter();
+  return Boolean(chapter && state.beatIndex < chapterReadCount(chapter));
+}
+
+function nextLocationIsRead() {
+  const chapter = currentChapter();
+  if (!chapter) return false;
+  if (state.textPageIndex < state.textPages.length - 1) return true;
+  if (state.beatIndex < chapter.beats.length - 1) {
+    return state.beatIndex + 1 < chapterReadCount(chapter);
+  }
+  const nextChapter = state.data.chapters[state.chapterIndex + 1];
+  return Boolean(nextChapter && chapterReadCount(nextChapter) > 0);
+}
+
+function atStoryEnd() {
+  const chapter = currentChapter();
+  return Boolean(
+    chapter
+    && state.textPageIndex >= state.textPages.length - 1
+    && state.beatIndex >= chapter.beats.length - 1
+    && state.chapterIndex >= state.data.chapters.length - 1
+  );
+}
+
+function stopSkipRead(message = "") {
+  const wasActive = state.skipRead;
+  window.clearTimeout(state.skipTimer);
+  state.skipTimer = null;
+  state.skipRead = false;
+  q("#skipBtn").classList.remove("is-active");
+  q("#skipBtn").textContent = "跳读";
+  q("#skipBtn").setAttribute("aria-pressed", "false");
+  if (wasActive && message) showToast(message);
+}
+
+function scheduleSkipRead() {
+  window.clearTimeout(state.skipTimer);
+  state.skipTimer = null;
+  if (!state.skipRead || !state.chapter || !state.textRevealComplete) return;
+  if (!currentBeatIsRead()) {
+    stopSkipRead("跳读已停在未读内容");
+    return;
+  }
+  if (!nextLocationIsRead()) {
+    const finished = atStoryEnd();
+    stopSkipRead(finished ? "跳读结束：已到剧情结尾" : "跳读已停在未读内容");
+    if (!finished) void nextBeat();
+    return;
+  }
+  state.skipTimer = window.setTimeout(() => {
+    state.skipTimer = null;
+    void nextBeat();
+  }, 110);
 }
 
 async function continueFromSave() {
@@ -826,14 +895,44 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function stopAuto() {
+  window.clearTimeout(state.autoTimer);
+  state.autoTimer = null;
+  state.auto = false;
+  q("#autoBtn").classList.remove("is-active");
+  q("#autoBtn").textContent = "自动";
+}
+
 function toggleAuto() {
-  state.auto = !state.auto;
-  q("#autoBtn").classList.toggle("is-active", state.auto);
-  q("#autoBtn").textContent = state.auto ? "暂停" : "自动";
   if (state.auto) {
-    scheduleAuto();
+    stopAuto();
+    return;
+  }
+  stopSkipRead();
+  state.auto = true;
+  q("#autoBtn").classList.add("is-active");
+  q("#autoBtn").textContent = "暂停";
+  scheduleAuto();
+}
+
+function toggleSkipRead() {
+  if (state.skipRead) {
+    stopSkipRead();
+    return;
+  }
+  if (!state.chapter || !currentBeatIsRead()) {
+    showToast("跳读只能从已读内容开始");
+    return;
+  }
+  stopAuto();
+  state.skipRead = true;
+  q("#skipBtn").classList.add("is-active");
+  q("#skipBtn").textContent = "停止";
+  q("#skipBtn").setAttribute("aria-pressed", "true");
+  if (state.textRevealComplete) {
+    scheduleSkipRead();
   } else {
-    window.clearTimeout(state.autoTimer);
+    finishTextReveal();
   }
 }
 
@@ -850,12 +949,14 @@ function closePanels(except = null) {
 }
 
 function openPanel(panel) {
+  stopSkipRead();
   closePanels(panel);
   panel.classList.add("is-open");
   closeMobileActions();
 }
 
 function togglePanel(panel) {
+  stopSkipRead();
   const willOpen = !panel.classList.contains("is-open");
   closePanels(willOpen ? panel : null);
   panel.classList.toggle("is-open", willOpen);
@@ -884,12 +985,14 @@ function wireControls() {
     void continueFromSave();
   });
   q("#nextBtn").addEventListener("click", () => {
+    stopSkipRead();
     void nextBeat();
   });
   q("#prevBtn").addEventListener("click", () => {
     void prevBeat();
   });
   q("#autoBtn").addEventListener("click", toggleAuto);
+  q("#skipBtn").addEventListener("click", toggleSkipRead);
   q("#chapterBtn").addEventListener("click", () => openPanel(chapterPanel));
   q("#logBtn").addEventListener("click", () => {
     renderLog();
@@ -980,6 +1083,7 @@ function wireControls() {
       closeMobileActions();
       return;
     }
+    stopSkipRead();
     void nextBeat();
   });
 
@@ -994,6 +1098,7 @@ function wireControls() {
     }
     if (event.key === "ArrowRight" || event.key === " ") {
       event.preventDefault();
+      stopSkipRead();
       void nextBeat();
     }
     if (event.key === "ArrowLeft") {
@@ -1016,6 +1121,10 @@ function wireControls() {
     }
     if (event.key.toLowerCase() === "m") {
       void setAudioMuted(!state.settings.audioMuted);
+    }
+    if (event.key.toLowerCase() === "k") {
+      event.preventDefault();
+      toggleSkipRead();
     }
     if (event.key === "Escape") {
       closePanels();
@@ -1074,6 +1183,8 @@ function inspectRuntime() {
     readProgress: { ...state.readProgress },
     auto: state.auto,
     autoTimerActive: state.autoTimer !== null,
+    skipRead: state.skipRead,
+    skipTimerActive: state.skipTimer !== null,
     audio: audioController.snapshot(),
     stage: stageController.snapshot(),
   });

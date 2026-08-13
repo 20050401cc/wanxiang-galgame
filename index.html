@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>万象清算 Galgame</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="styles.css?v=20260813-runtime-refactor" />
+    <link rel="stylesheet" href="styles.css?v=20260813-safe-skip" />
   </head>
   <body>
     <div id="app" class="app is-loading">
@@ -36,7 +36,7 @@
               <button id="startBtn" class="primary-btn" type="button">进入第一章 <span>→</span></button>
               <button id="continueBtn" class="ghost-btn" type="button">读取存档</button>
             </div>
-            <p class="title-hint">← → 翻页 · Space 补全 / 翻页 · L 回看 · C 目录 · S 设置 · V 存档 · M 静音</p>
+            <p class="title-hint">← → 翻页 · Space 补全 / 翻页 · K 跳读 · L 回看 · C 目录 · S 设置 · V 存档 · M 静音</p>
           </div>
           <div class="title-corner-label" aria-hidden="true">FATE / 0001—0430</div>
         </section>
@@ -89,6 +89,7 @@
           <div class="controls">
             <button id="prevBtn" type="button" title="上一句">‹</button>
             <button id="autoBtn" type="button" title="自动播放">自动</button>
+            <button id="skipBtn" type="button" title="只跳过已读段落（K）" aria-pressed="false">跳读</button>
             <button id="nextBtn" class="next-btn" type="button" title="下一页或下一句"><span id="nextBtnLabel">下一句</span> <span>›</span></button>
           </div>
           <div class="dialogue-mark" aria-hidden="true">◇</div>
@@ -175,11 +176,11 @@
       </aside>
     </div>
 
-    <script src="js/config.js?v=20260813-runtime-refactor"></script>
-    <script src="js/storage.js?v=20260813-runtime-refactor"></script>
-    <script src="js/text-core.js?v=20260813-runtime-refactor"></script>
-    <script src="js/audio.js?v=20260813-runtime-refactor"></script>
-    <script src="js/stage.js?v=20260813-runtime-refactor"></script>
-    <script type="module" src="app.js?v=20260813-runtime-refactor"></script>
+    <script src="js/config.js?v=20260813-safe-skip"></script>
+    <script src="js/storage.js?v=20260813-safe-skip"></script>
+    <script src="js/text-core.js?v=20260813-safe-skip"></script>
+    <script src="js/audio.js?v=20260813-safe-skip"></script>
+    <script src="js/stage.js?v=20260813-safe-skip"></script>
+    <script type="module" src="app.js?v=20260813-safe-skip"></script>
   </body>
 </html>

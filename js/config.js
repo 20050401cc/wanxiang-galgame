@@ -4,7 +4,7 @@
   const namespace = globalThis.WanxiangGameCore ||= {};
 
   namespace.config = Object.freeze({
-    buildId: "20260813-runtime-refactor",
+    buildId: "20260813-safe-skip",
     storageKeys: Object.freeze({
       save: "wanxiang-galgame-save-v5",
       saveSlots: "wanxiang-galgame-save-slots-v1",
@@ -83,6 +83,7 @@
       "#nextBtn",
       "#prevBtn",
       "#autoBtn",
+      "#skipBtn",
       "#chapterBtn",
       "#logBtn",
       "#settingsBtn",

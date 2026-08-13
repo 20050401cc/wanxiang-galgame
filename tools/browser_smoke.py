@@ -134,6 +134,44 @@ def main(args: argparse.Namespace) -> None:
             assert desktop.locator("#systemOverlay.is-active").count() == 0
 
             assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0001") == 52
+            desktop.evaluate(
+                "() => WanxiangGame.test.goToChapter(0, 48, Number.MAX_SAFE_INTEGER)"
+            )
+            desktop.wait_for_function(
+                "document.querySelector('#beatIndex').textContent === '049'"
+            )
+            desktop.evaluate(
+                "WanxiangGame.test.applySettings({ textSpeed: 3, reduceMotion: false }); "
+                "WanxiangGame.test.renderTextPage({ persist: false, schedule: false, reveal: true })"
+            )
+            desktop.wait_for_function(
+                "document.querySelector('#app').dataset.textReveal === 'active'"
+            )
+            desktop.keyboard.press("k")
+            assert desktop.evaluate(
+                "WanxiangGame.inspect().skipRead && WanxiangGame.inspect().skipTimerActive"
+            ) is True
+            assert desktop.locator("#skipBtn").get_attribute("aria-pressed") == "true"
+            desktop.wait_for_function(
+                "document.querySelector('#beatIndex').textContent === '053' "
+                "&& !WanxiangGame.inspect().skipRead "
+                "&& document.querySelector('#app').dataset.textReveal === 'active'"
+            )
+            assert desktop.evaluate("WanxiangGame.inspect().readProgress.ch0001") == 52
+            assert desktop.locator("#skipBtn").inner_text() == "跳读"
+            assert desktop.locator("#skipBtn").get_attribute("aria-pressed") == "false"
+            assert "未读内容" in desktop.locator("#toast").inner_text()
+            desktop.screenshot(path=str(screenshots / "desktop-skip-read-current.png"))
+            desktop.evaluate(
+                "() => { "
+                "WanxiangGame.test.applySettings({ textSpeed: 0 }); "
+                "return WanxiangGame.test.goToChapter(0, 51, Number.MAX_SAFE_INTEGER); "
+                "}"
+            )
+            desktop.wait_for_function(
+                "document.querySelector('#beatIndex').textContent === '052' "
+                "&& document.querySelector('#app').dataset.textReveal === 'complete'"
+            )
             desktop.click("#chapterBtn")
             assert desktop.locator(
                 ".chapter-item[data-index='0'] .chapter-item-progress"
@@ -473,6 +511,10 @@ def main(args: argparse.Namespace) -> None:
             assert mobile.locator("#app").get_attribute("data-audio-base") == "embers"
             box = mobile.locator(".textbox").bounding_box()
             assert box and box["width"] <= 390 and box["height"] > 180
+            assert mobile.locator("#skipBtn").is_visible()
+            assert mobile.locator(".controls").evaluate(
+                "el => el.scrollWidth <= el.clientWidth"
+            ) is True
             assert mobile.locator(".hud-actions button:visible").count() == 2
             assert mobile.locator(".character.is-visible").count() <= 2
             mobile.click("#chapterBtn")

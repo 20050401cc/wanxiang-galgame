@@ -475,7 +475,7 @@ h1 {
 
 .controls {
   display: grid;
-  grid-template-columns: 54px minmax(72px, 120px) 1fr;
+  grid-template-columns: 54px minmax(72px, 104px) minmax(72px, 104px) 1fr;
   gap: 10px;
 }
 
@@ -842,7 +842,8 @@ html[data-reduce-motion="true"] *::after {
   }
 
   .controls {
-    grid-template-columns: 50px 86px 1fr;
+    grid-template-columns: 50px 72px 72px 1fr;
+    gap: 8px;
   }
 }
 
