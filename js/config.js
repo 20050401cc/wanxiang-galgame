@@ -4,7 +4,7 @@
   const namespace = globalThis.WanxiangGameCore ||= {};
 
   namespace.config = Object.freeze({
-    buildId: "20260813-safe-skip",
+    buildId: "20261225-panel-fit",
     storageKeys: Object.freeze({
       save: "wanxiang-galgame-save-v5",
       saveSlots: "wanxiang-galgame-save-slots-v1",

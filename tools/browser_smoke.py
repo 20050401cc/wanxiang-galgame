@@ -30,6 +30,41 @@ def wait_for_scene(page) -> None:
     page.wait_for_function("document.querySelector('.background.is-ready.is-active') !== null")
 
 
+def assert_list_end_visible(page, list_selector: str) -> None:
+    """Scroll a side-panel list to its end; the last item must be fully on screen."""
+    box = page.evaluate(
+        """selector => {
+            const list = document.querySelector(selector);
+            const previous = list.scrollTop;
+            list.scrollTop = list.scrollHeight;
+            const bottom = list.lastElementChild.getBoundingClientRect().bottom;
+            const result = {
+                bottom,
+                listBottom: list.getBoundingClientRect().bottom,
+                viewport: window.innerHeight,
+                scrollable: list.scrollHeight > list.clientHeight,
+                squashed: [...list.children].filter(item => item.scrollHeight > item.clientHeight + 1).length,
+            };
+            list.scrollTop = previous;
+            return result;
+        }""",
+        list_selector,
+    )
+    assert box["scrollable"], f"{list_selector} is too short to exercise scrolling: {box}"
+    assert box["squashed"] == 0, f"{list_selector} squashes its items: {box}"
+    assert box["bottom"] <= box["listBottom"] + 1, f"{list_selector} clips its last item: {box}"
+    assert box["listBottom"] <= box["viewport"], f"{list_selector} runs off screen: {box}"
+
+
+def assert_full_log_fits(page) -> None:
+    page.evaluate("() => WanxiangGame.test.goToChapter(0, 100, 0)")
+    page.wait_for_function("document.querySelector('#beatIndex').textContent === '101'")
+    page.evaluate("() => document.querySelector('#logBtn').click()")
+    page.wait_for_selector("#logPanel.is-open")
+    assert_list_end_visible(page, "#textLog")
+    page.click("#closeLogBtn")
+
+
 def main(args: argparse.Namespace) -> None:
     screenshots = args.output_dir.resolve()
     screenshots.mkdir(parents=True, exist_ok=True)
@@ -183,6 +218,7 @@ def main(args: argparse.Namespace) -> None:
             desktop.wait_for_timeout(350)
             desktop_chapter_box = desktop.locator("#chapterPanel").bounding_box()
             assert desktop_chapter_box and desktop_chapter_box["x"] >= 0
+            assert_list_end_visible(desktop, "#chapterList")
             desktop.screenshot(path=str(screenshots / "desktop-chapter-progress-current.png"))
             desktop.evaluate("() => WanxiangGame.test.goToChapter(0, 171, Number.MAX_SAFE_INTEGER)")
             desktop.wait_for_function(
@@ -530,6 +566,7 @@ def main(args: argparse.Namespace) -> None:
             assert mobile_chapter_box and mobile_chapter_box["x"] >= 0
             assert mobile_chapter_box["width"] <= 390
             assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth") is True
+            assert_list_end_visible(mobile, "#chapterList")
             mobile.screenshot(path=str(screenshots / "mobile-chapter-progress-current.png"))
             mobile.click("#closeChapterBtn")
             mobile.click("#moreBtn")
@@ -601,7 +638,9 @@ def main(args: argparse.Namespace) -> None:
             assert mobile.locator("#app").get_attribute("data-text-page") == mobile_reveal_page
             assert mobile.locator("#app").get_attribute("data-text-reveal") == "complete"
             assert mobile.locator("#storyText").inner_text() == mobile_reveal_full_text
+            assert_full_log_fits(mobile)
             mobile.close()
+            assert_full_log_fits(desktop)
             browser.close()
     finally:
         server.shutdown()

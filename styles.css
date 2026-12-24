@@ -668,9 +668,21 @@ html[data-reduce-motion="true"] *::after {
   transition-duration: 1ms !important;
 }
 
-.chapter-list,
-.text-log {
-  max-height: calc(100vh - 90px);
+#chapterPanel,
+#logPanel {
+  display: flex;
+  flex-direction: column;
+}
+
+#chapterPanel > *,
+#logPanel > * {
+  flex: none;
+}
+
+#chapterPanel > .chapter-list,
+#logPanel > .text-log {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow: auto;
   padding-right: 4px;
 }
@@ -1481,8 +1493,9 @@ html[data-reduce-motion="true"] *::after {
 
 .text-log {
   display: grid;
+  grid-auto-rows: max-content;
+  align-content: start;
   gap: 8px;
-  max-height: calc(100vh - 154px);
 }
 
 .log-item {
@@ -1705,10 +1718,6 @@ html[data-reduce-motion="true"] *::after {
 
   .panel-subtitle {
     max-width: 260px;
-  }
-
-  .text-log {
-    max-height: calc(100vh - 142px);
   }
 
   .save-slot {
