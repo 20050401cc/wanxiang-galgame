@@ -9,7 +9,8 @@
       "text": "烈火从骨缝里钻出来。",
       "kind": "narration",
       "speaker": "",
-      "background": "key_art",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -18,6 +19,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -26,8 +28,9 @@
       "id": "ch0001_b0003",
       "text": "“沉渊，忍一忍。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -36,6 +39,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -44,6 +48,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "yunheng_zhenren"
       ]
@@ -52,8 +57,9 @@
       "id": "ch0001_b0006",
       "text": "“你身负玄骨，本就是为天命而生。今日以你为祭，助无缺登临帝路，你也算死得其所。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "qin_wuque"
       ]
@@ -64,6 +70,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -74,6 +81,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -81,7 +89,8 @@
       "text": "他十三岁拜入青岚圣地，被云衡真人收为亲传。十年间，他替圣地斩妖，替师门挡劫，替未婚妻林清雪夺下寒月灵脉，甚至为秦无缺这个所谓天命圣子，亲手打穿三大禁区。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue",
         "qin_wuque",
@@ -94,6 +103,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -102,6 +112,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -109,7 +120,8 @@
       "text": "台阶下，林清雪垂眸而立，身上穿着他亲手夺来的月神霓裳，眉眼清冷如霜。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -117,9 +129,10 @@
     {
       "id": "ch0001_b0013",
       "text": "陆沉渊嘶声道：“清雪……你也知情？”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "lin_family_hall",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue"
@@ -130,7 +143,8 @@
       "text": "林清雪抬起眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -140,15 +154,17 @@
       "text": "那双曾让他甘愿赴死的眸子，此刻平静得可怕。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0016",
       "text": "“陆沉渊，你挡了无缺的路。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "speaker": "林清雪",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "qin_wuque"
@@ -159,7 +175,8 @@
       "text": "一句话，比鼎火更冷。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -167,7 +184,8 @@
       "text": "陆沉渊怔住。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -177,7 +195,8 @@
       "text": "秦无缺从她身后走来，金袍猎猎，眉心天命印璀璨。他看着炉中血肉模糊的陆沉渊，笑意温雅。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "qin_wuque"
@@ -187,8 +206,9 @@
       "id": "ch0001_b0020",
       "text": "“陆师兄，别这么看我。天命只需一个人。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "speaker": "秦无缺",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -196,7 +216,8 @@
       "text": "他伸手握住林清雪的手。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -205,8 +226,9 @@
       "id": "ch0001_b0022",
       "text": "“你护了她十年，可她终究会站在天命身边。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "speaker": "秦无缺",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -214,7 +236,8 @@
       "text": "陆沉渊胸腔里有什么东西彻底碎了。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -225,14 +248,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0025",
       "text": "云衡真人淡淡开口：“时辰到了。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "yunheng_zhenren"
       ]
@@ -243,6 +268,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -251,6 +277,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -260,7 +287,8 @@
       "text": "秦无缺张开双臂，贪婪吸收那本该属于陆沉渊的一切。林清雪站在他身旁，没有回头。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lin_qingxue",
@@ -272,7 +300,8 @@
       "text": "痛。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -280,7 +309,8 @@
       "text": "恨。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -288,7 +318,8 @@
       "text": "无边无际。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -296,7 +327,8 @@
       "text": "陆沉渊用最后一丝残魂盯着三人，喉咙里挤出不成声的低吼。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -306,7 +338,8 @@
       "text": "“若有来世……”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -314,7 +347,8 @@
       "text": "云衡真人眉头微皱。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "yunheng_zhenren"
       ]
@@ -323,8 +357,9 @@
       "id": "ch0001_b0035",
       "text": "“还想来世？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "speaker": "云衡真人",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -332,15 +367,17 @@
       "text": "他一掌压下。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0037",
       "text": "“祭品，就该魂飞魄散。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "云衡真人",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -349,6 +386,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -357,6 +395,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -365,6 +404,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -375,6 +415,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -382,7 +423,8 @@
       "text": "【检测到宿主濒死怨念突破极限。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sacrifice_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -390,7 +432,8 @@
       "text": "【万象借势系统绑定中……】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sacrifice_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -398,7 +441,8 @@
       "text": "【绑定失败。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "reverse_causality_space",
       "characters": []
     },
     {
@@ -406,7 +450,8 @@
       "text": "【宿主已死亡。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "reverse_causality_space",
       "characters": []
     },
     {
@@ -414,7 +459,8 @@
       "text": "【启动备用方案：逆转因果。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "reverse_causality_space",
       "characters": []
     },
     {
@@ -422,7 +468,8 @@
       "text": "【目标时间：青岚城陆家大比前夜。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "reverse_causality_space",
       "characters": []
     },
     {
@@ -430,7 +477,8 @@
       "text": "【重生开始。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "reverse_causality_space",
       "characters": []
     },
     {
@@ -438,7 +486,8 @@
       "text": "……",
       "kind": "narration",
       "speaker": "",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -446,7 +495,8 @@
       "text": "陆沉渊猛地坐起。",
       "kind": "narration",
       "speaker": "",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -456,7 +506,8 @@
       "text": "冷汗浸透衣衫。",
       "kind": "narration",
       "speaker": "",
-      "background": "reverse_causality_space",
+      "background": "sacrifice_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -465,6 +516,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -473,6 +525,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -483,6 +536,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -490,7 +544,8 @@
       "text": "没有镇魂钉。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -498,7 +553,8 @@
       "text": "没有被抽离的玄骨。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -506,7 +562,8 @@
       "text": "他低头，看见一双还算完整的手。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -514,7 +571,8 @@
       "text": "年轻，瘦削，指节处有练剑磨出的茧。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -522,7 +580,8 @@
       "text": "这不是圣地亲传陆沉渊的手。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacred_judgement_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -532,7 +591,8 @@
       "text": "这是十六岁时，青岚城陆家少主陆沉渊的手。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -543,6 +603,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -551,6 +612,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -559,6 +621,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -566,7 +629,8 @@
       "text": "这一年，他还没离开青岚城。父亲陆镇南失踪三年，母亲早逝，少主之位名存实亡。明日陆家大比，他会被堂兄陆川当众打碎三根肋骨，被族老判定根骨低劣，剥夺少主身份。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan"
@@ -577,7 +641,8 @@
       "text": "也正是那日之后，林家退婚。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -585,7 +650,8 @@
       "text": "林清雪第一次出现在陆家，冷冰冰地把婚书摔在他脚边。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -595,7 +661,8 @@
       "text": "后来云衡真人路过青岚城，称他心性坚韧，收他为徒。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "yunheng_zhenren"
       ]
@@ -605,7 +672,8 @@
       "text": "曾经的陆沉渊以为那是命运眷顾。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -615,7 +683,8 @@
       "text": "现在想来，不过是云衡真人早已看中他体内玄骨，放长线，养祭品。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "yunheng_zhenren"
       ]
@@ -625,7 +694,8 @@
       "text": "雨声越来越密。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -633,7 +703,8 @@
       "text": "陆沉渊抬手按住胸口。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -643,7 +714,8 @@
       "text": "那里没有伤，却残留着前世被鼎火焚烧的痛感。每一次呼吸，都像有火舌从肺腑舔过。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -651,7 +723,8 @@
       "text": "他笑了。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -659,7 +732,8 @@
       "text": "一开始只是低低的笑，后来笑到肩膀发颤，笑到眼眶发红。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -667,7 +741,8 @@
       "text": "“云衡。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "yunheng_zhenren"
       ]
@@ -677,7 +752,8 @@
       "text": "“林清雪。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -687,7 +763,8 @@
       "text": "“秦无缺。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "qin_wuque"
       ]
@@ -697,7 +774,8 @@
       "text": "“我回来了。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "lin_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -706,6 +784,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -714,14 +793,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0081",
       "text": "“少主，你醒了吗？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "小竹",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -732,6 +813,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "xiaozhu"
       ]
@@ -742,6 +824,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -752,14 +835,16 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0085",
       "text": "小竹隔着门道：“二爷那边派人送话，说少主若是明日怕丢脸，可以称病不去。族中会替少主保留最后一点体面。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "小竹",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "xiaozhu",
@@ -772,6 +857,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -781,7 +867,8 @@
       "text": "二爷陆承远，他二叔。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -791,7 +878,8 @@
       "text": "父亲失踪后，陆承远一直想扶自己的儿子陆川上位。前世明日大比，正是他安排陆川下狠手，再借族老之口，夺走少主令。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chuan",
@@ -803,15 +891,17 @@
       "text": "所谓保留体面，不过是逼他认怂。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0090",
       "text": "陆沉渊淡淡道：“告诉他们，明日我会去。”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "lu_family_hall",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -821,15 +911,17 @@
       "text": "门外安静了一瞬。",
       "kind": "narration",
       "speaker": "",
-      "background": "lu_family_hall",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0092",
       "text": "小竹小声道：“少主，你身子还没好，陆川少爷已经开脉七重了，他们都说……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "小竹",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "xiaozhu",
@@ -842,14 +934,16 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0094",
       "text": "“说你只有开脉三重，上去也是挨打。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "小竹",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -858,6 +952,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -868,6 +963,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -876,6 +972,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -884,6 +981,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -892,6 +990,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -900,6 +999,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -907,7 +1007,8 @@
       "text": "【万象借势系统绑定成功。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -915,7 +1016,8 @@
       "text": "陆沉渊眼神一凝。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": [
         "lu_chenyuan"
       ]
@@ -925,7 +1027,8 @@
       "text": "眼前浮现出一片半透明光幕。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -933,7 +1036,8 @@
       "text": "【宿主：陆沉渊】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": [
         "lu_chenyuan"
       ]
@@ -943,7 +1047,8 @@
       "text": "【境界：开脉三重】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -951,7 +1056,8 @@
       "text": "【震惊值：0】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -959,7 +1065,8 @@
       "text": "【显圣值：0】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -967,7 +1074,8 @@
       "text": "【系统宗旨：借天下之势，清万古之账。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -975,7 +1083,8 @@
       "text": "【核心资源：震惊值。宿主令他人震惊、敬畏、怀疑人生，即可获得震惊值。震惊对象身份越高、情绪越强，奖励越高。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -983,7 +1092,8 @@
       "text": "【新手任务：明日陆家大比，完成第一次公开显圣。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -991,7 +1101,8 @@
       "text": "【任务奖励：未知。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -999,7 +1110,8 @@
       "text": "陆沉渊盯着那行“公开显圣”，沉默片刻。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1009,7 +1121,8 @@
       "text": "“显圣？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1017,7 +1130,8 @@
       "text": "【是的。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1025,7 +1139,8 @@
       "text": "系统声音毫无波澜。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1033,7 +1148,8 @@
       "text": "【低调出手后让全场震惊，属于高级显圣。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1041,7 +1157,8 @@
       "text": "陆沉渊嘴角微抽。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1051,7 +1168,8 @@
       "text": "他前世修道三百年，杀过魔尊，斩过圣主，最后被最信任的人炼成祭品。重生回来，竟绑定了这么个系统。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1059,7 +1177,8 @@
       "text": "但他很快冷静下来。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1067,7 +1186,8 @@
       "text": "震惊值。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1075,7 +1195,8 @@
       "text": "这东西来得正好。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1083,7 +1204,8 @@
       "text": "前世他的玄骨还在体内，只是尚未觉醒。云衡真人能看中它，说明它绝非凡物。若系统能帮他提前打开这份底蕴，明日大比就不是劫，而是第一场清算。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "yunheng_zhenren"
       ]
@@ -1091,9 +1213,10 @@
     {
       "id": "ch0001_b0123",
       "text": "“新手礼包呢？”陆沉渊问。",
-      "kind": "narration",
-      "speaker": "",
-      "background": "causality_debt_ledger",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1103,7 +1226,8 @@
       "text": "【检测到宿主第一次绑定系统。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1111,7 +1235,8 @@
       "text": "【新手礼包发放中。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1119,7 +1244,8 @@
       "text": "【获得：万古道胎碎片一枚。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1127,7 +1253,8 @@
       "text": "【获得：玄骨觉醒引一份。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1135,7 +1262,8 @@
       "text": "【获得：显圣护体三次。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1143,7 +1271,8 @@
       "text": "陆沉渊眉梢一挑。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1153,7 +1282,8 @@
       "text": "“显圣护体是什么？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -1161,7 +1291,8 @@
       "text": "【当宿主处于公开显圣场景时，可短暂抵消不符合显圣形象的狼狈状态。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -1169,7 +1300,8 @@
       "text": "“说人话。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "background": "rebirth_room",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -1177,7 +1309,8 @@
       "text": "【比如不被打飞，不吐血，不趴地，不破音。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -1185,7 +1318,8 @@
       "text": "陆沉渊沉默。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1195,7 +1329,8 @@
       "text": "这个系统确实不太正经。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1203,7 +1338,8 @@
       "text": "但下一刻，一枚暗金色碎片凭空没入他眉心。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1211,7 +1347,8 @@
       "text": "轰！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1219,7 +1356,8 @@
       "text": "陆沉渊体内像被雷霆劈开。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1230,6 +1368,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1240,6 +1379,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1248,6 +1388,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1256,6 +1397,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1266,6 +1408,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1274,6 +1417,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1282,6 +1426,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1290,6 +1435,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1298,6 +1444,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1306,6 +1453,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1316,6 +1464,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1324,6 +1473,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1331,7 +1481,8 @@
       "text": "【宿主完成初步蜕变。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1339,7 +1490,8 @@
       "text": "【当前境界：开脉七重。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1347,7 +1499,8 @@
       "text": "【注意：宿主玄骨只觉醒一线，请勿过早暴露完整底牌。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "system_mission_panel",
       "characters": []
     },
     {
@@ -1355,7 +1508,8 @@
       "text": "陆沉渊垂下眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1365,7 +1519,8 @@
       "text": "开脉七重，与陆川相同。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1375,7 +1530,8 @@
       "text": "但若真动起手，十个陆川也不够他杀。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chuan"
       ]
@@ -1385,7 +1541,8 @@
       "text": "他起身，走到铜镜前。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1393,7 +1550,8 @@
       "text": "镜中少年脸色仍旧苍白，身形偏瘦，看起来像大病初愈。可那双眼睛，黑得深不见底。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1401,7 +1559,8 @@
       "text": "前世他太信人。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1409,7 +1568,8 @@
       "text": "信师尊，信未婚妻，信天命公道。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lin_qingxue",
         "yunheng_zhenren"
@@ -1420,15 +1580,17 @@
       "text": "这一世，他只信自己手里的刀。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0162",
       "text": "“少主？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "clan_stage",
+      "speaker": "小竹",
+      "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1439,6 +1601,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "xiaozhu"
       ]
@@ -1449,6 +1612,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1459,14 +1623,16 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0001_b0166",
       "text": "小竹犹豫道：“可陆川少爷真的很强……”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "小竹",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "xiaozhu",
         "lu_chuan"
@@ -1478,6 +1644,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1488,6 +1655,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1496,6 +1664,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1504,6 +1673,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "rebirth_room",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1512,6 +1682,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "qinglan_city_night",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1519,7 +1690,8 @@
       "text": "没人知道，陆家那个病弱少主，已经从三百年后的血色祭台爬了回来。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "qinglan_city_night",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]

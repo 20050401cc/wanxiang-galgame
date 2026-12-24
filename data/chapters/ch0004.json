@@ -9,7 +9,8 @@
       "text": "夜色压下青岚城时，陆家祖祠没有一盏闲灯。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "黑瓦深檐，石阶如兽脊，祠堂大门紧闭，两侧镇族石狮在月光里露出森白牙口。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -25,7 +27,8 @@
       "text": "陆沉渊独自走到门前。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -36,6 +39,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -46,14 +50,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0006",
       "text": "“少主，祖祠夜间封闭，无族老令不得入内。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -61,9 +67,10 @@
     {
       "id": "ch0004_b0007",
       "text": "陆沉渊抬手亮出令牌：“少主令可入主脉祠堂。”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -71,17 +78,19 @@
     {
       "id": "ch0004_b0008",
       "text": "老仆眼神躲闪：“大长老有令，今日族中不宁，任何人不得擅入。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0009",
       "text": "“任何人？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -90,6 +99,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -100,6 +110,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -110,14 +121,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0013",
       "text": "其中一人咬牙：“少主莫要为难小的。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -126,16 +139,18 @@
       "id": "ch0004_b0014",
       "text": "“让开。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0015",
       "text": "“少主……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -146,6 +161,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -156,6 +172,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -164,6 +181,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -172,6 +190,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -182,6 +201,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -190,6 +210,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -198,6 +219,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -205,7 +227,8 @@
       "text": "香灰味、旧木味、血脉誓印残留的铁腥味混成一线，钻入鼻腔。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -213,7 +236,8 @@
       "text": "陆沉渊迈入祠堂。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -223,7 +247,8 @@
       "text": "身后铜门自动合拢。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -231,7 +256,8 @@
       "text": "祠堂深处，层层牌位高悬。最上方供着陆家先祖，下方主脉、支脉依序排列。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -239,7 +265,8 @@
       "text": "而在主脉牌位前，一面半人高的铜镜蒙着黑布。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -247,7 +274,8 @@
       "text": "祖祠骨镜。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -256,6 +284,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -264,6 +293,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -274,6 +304,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -282,6 +313,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -290,6 +322,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -298,6 +331,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -308,6 +342,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -316,6 +351,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -324,6 +360,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -331,7 +368,8 @@
       "text": "系统提示响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -339,7 +377,8 @@
       "text": "【检测到玄骨遮蔽痕迹】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -347,7 +386,8 @@
       "text": "【遮蔽等级：残缺古封】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -355,7 +395,8 @@
       "text": "【封印源头：陆镇南血脉印】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -363,7 +404,8 @@
       "text": "陆沉渊心口猛地一震。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -373,7 +415,8 @@
       "text": "父亲。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -381,7 +424,8 @@
       "text": "陆镇南。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -390,6 +434,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -400,6 +445,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan",
         "lu_chengyuan"
@@ -411,6 +457,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -418,7 +465,8 @@
       "text": "他体内玄骨不是没有。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -426,7 +474,8 @@
       "text": "是被遮住了。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -434,7 +483,8 @@
       "text": "陆沉渊伸手按向胸口。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -444,7 +494,8 @@
       "text": "前世他修行迟缓，被人嘲废物，被陆家夺权，被林家退婚，被青岚城践踏。原来从一开始，便有人在他的根骨上动过手脚。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -452,7 +503,8 @@
       "text": "不，不是毁。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -460,7 +512,8 @@
       "text": "是遮蔽。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -468,7 +521,8 @@
       "text": "陆镇南为何要遮住他的玄骨？",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -476,15 +530,17 @@
       "text": "祠堂后方忽然传来一道低笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0056",
       "text": "“我就知道，你会来。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "speaker": "",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -492,7 +548,8 @@
       "text": "陆沉渊转身。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -503,6 +560,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -511,14 +569,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0060",
       "text": "“少主夜闯祖祠，私启骨镜，按族规，可拿下。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -526,9 +586,10 @@
     {
       "id": "ch0004_b0061",
       "text": "陆沉渊冷笑：“你们守在这里，不就是等我启镜？”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -536,9 +597,10 @@
     {
       "id": "ch0004_b0062",
       "text": "陆明岳眼神一沉：“聪明，可惜聪明得太晚。”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -547,6 +609,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -555,6 +618,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -565,6 +629,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -575,6 +640,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -585,6 +651,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -593,6 +660,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -601,6 +669,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -609,6 +678,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -617,6 +687,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -624,9 +695,10 @@
     {
       "id": "ch0004_b0072",
       "text": "陆明岳眼中一喜：“收！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -635,6 +707,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -645,6 +718,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -655,6 +729,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -662,7 +737,8 @@
       "text": "【消耗震惊值300】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -670,7 +746,8 @@
       "text": "【借取祖祠主脉残势】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "shock_value_surge",
       "characters": []
     },
     {
@@ -678,7 +755,8 @@
       "text": "嗡！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -686,7 +764,8 @@
       "text": "祠堂内主脉牌位齐齐震动。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -694,7 +773,8 @@
       "text": "一股沉厚威压从四面压下，缠在陆沉渊手臂上的缚灵索瞬间反噬，黑衣人惨叫一声，整条手臂软了下去。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -704,7 +784,8 @@
       "text": "陆明岳脸色大变。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -712,7 +793,8 @@
       "text": "“你能调祖祠势？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -720,7 +802,8 @@
       "text": "陆沉渊一步踏出，掌风直压。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -730,7 +813,8 @@
       "text": "陆明岳拄杖横挡。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -738,7 +822,8 @@
       "text": "咔！",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -746,7 +831,8 @@
       "text": "拐杖折断。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -754,7 +840,8 @@
       "text": "他整个人倒飞出去，撞在柱上，喉咙一甜，喷出血来。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -762,7 +849,8 @@
       "text": "四名黑衣人还想再上，陆沉渊抬脚踢翻香案前的铜炉。铜炉滚地，火星炸开，逼得几人连连后退。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -772,7 +860,8 @@
       "text": "陆沉渊没有恋战，转身看向骨镜。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -782,7 +871,8 @@
       "text": "镜面中，那灰黑锁纹开始退散一角。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -790,7 +880,8 @@
       "text": "胸口被遮住的位置，露出一缕暗金色光芒。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -798,7 +889,8 @@
       "text": "仅仅一缕，整个祖祠便猛地一震。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -806,7 +898,8 @@
       "text": "牌位上的灰尘簌簌落下。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -814,7 +907,8 @@
       "text": "陆明岳瞳孔缩成针尖。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -822,7 +916,8 @@
       "text": "“玄骨……真的是玄骨……”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -830,15 +925,17 @@
       "text": "他说漏嘴了。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0097",
       "text": "陆沉渊回头：“你早知道？”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "sacrifice_hall",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -848,7 +945,8 @@
       "text": "陆明岳脸色煞白，立刻闭嘴。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -856,7 +954,8 @@
       "text": "陆沉渊向他走去。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -867,6 +966,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -874,17 +974,19 @@
     {
       "id": "ch0004_b0101",
       "text": "陆明岳往后挪，嘴角挂血，仍狞笑道：“你以为知道又如何？陆镇南把你藏了这么多年，就是怕你死。现在封印被你自己触动，你活不过三日！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0102",
       "text": "“那就先送你上路？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -893,6 +995,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -900,17 +1003,19 @@
     {
       "id": "ch0004_b0104",
       "text": "陆明岳急忙大喊：“我是族老！你敢杀我，祖祠会记你的罪！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0105",
       "text": "“你带人伏杀少主，祖祠先记谁？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "族老",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -921,6 +1026,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -931,6 +1037,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -938,7 +1045,8 @@
       "text": "镜中陆镇南的血脉印彻底浮现，化成一道高大虚影。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -946,7 +1054,8 @@
       "text": "那虚影背对陆沉渊，肩宽如山，手中握着一柄断刀。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -956,15 +1065,17 @@
       "text": "祠堂内所有人都僵住。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0111",
       "text": "陆明岳更是惊得跪倒在地：“陆……陆镇南！”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "ancient_world_gate",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -972,7 +1083,8 @@
       "text": "虚影没有看他。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -980,15 +1092,17 @@
       "text": "一道低沉声音从镜中传出。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_world_gate",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0114",
       "text": "“沉渊，若你看到此印，说明陆家已经护不住你了。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "clan_stage",
+      "speaker": "",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -996,7 +1110,8 @@
       "text": "陆沉渊心脏像被重锤砸中。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1006,15 +1121,17 @@
       "text": "“父亲……”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0117",
       "text": "虚影继续道：“你的玄骨并非凡骨，名为镇天玄骨。此骨一出，青岚不宁。为父当年以血脉封印遮你锋芒，不是要废你，是要等你自己醒来。”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "ancient_world_gate",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1022,7 +1139,8 @@
       "text": "“陆家之内，有人勾连外宗。你母亲留下的东西，是他们真正想要的。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1030,7 +1148,8 @@
       "text": "陆沉渊眼神骤寒。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1040,7 +1159,8 @@
       "text": "母亲。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1048,7 +1168,8 @@
       "text": "前世父亲失踪后，关于母亲的一切都被陆家抹得干干净净。没人敢提，没人愿说。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1056,15 +1177,17 @@
       "text": "虚影抬手，指向主脉牌位最下方。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0123",
       "text": "“少主令可开暗格。取走她的玉簪，去找云纹半印。记住，别信陆家族库里的那份族谱。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1075,14 +1198,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0125",
       "text": "陆明岳突然扑起，满脸疯狂：“不能让他拿到！”",
-      "kind": "narration",
-      "speaker": "",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1091,6 +1216,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1099,6 +1225,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1109,6 +1236,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1117,6 +1245,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1125,6 +1254,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1135,6 +1265,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1143,6 +1274,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1151,6 +1283,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1159,6 +1292,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1167,6 +1301,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1175,6 +1310,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1182,9 +1318,10 @@
     {
       "id": "ch0004_b0137",
       "text": "陆明岳嘴角淌血，却露出诡异笑容：“你娘不是陆家能提的人……陆沉渊，你以为你醒了玄骨就是好事？那是催命符！你父亲当年都保不住她，你更保不住自己！”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "sacrifice_hall",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1194,7 +1331,8 @@
       "text": "陆沉渊五指收紧。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1204,7 +1342,8 @@
       "text": "陆明岳脖颈咔咔作响。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1212,7 +1351,8 @@
       "text": "“说。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1220,7 +1360,8 @@
       "text": "陆明岳眼中忽然闪过一抹黑芒。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1228,7 +1369,8 @@
       "text": "陆沉渊立刻松手后退。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1238,7 +1380,8 @@
       "text": "下一瞬，陆明岳眉心炸开一道黑烟，整个人抽搐两下，气绝当场。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1246,7 +1389,8 @@
       "text": "又是灭口。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1254,7 +1398,8 @@
       "text": "陆沉渊脸色阴沉。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1264,7 +1409,8 @@
       "text": "剩下四名黑衣人见状，转身就逃。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1272,7 +1418,8 @@
       "text": "陆沉渊没有追。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1283,6 +1430,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1293,6 +1441,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1301,6 +1450,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1309,6 +1459,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1317,6 +1468,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1325,6 +1477,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1335,6 +1488,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1343,6 +1497,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1350,7 +1505,8 @@
       "text": "系统提示响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1358,7 +1514,8 @@
       "text": "【获得母亲遗物线索：云纹半印】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1366,7 +1523,8 @@
       "text": "【触发因果链：被抹去的族谱】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1374,7 +1532,8 @@
       "text": "【显圣值+3】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1382,7 +1541,8 @@
       "text": "【因果点+5】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1390,7 +1550,8 @@
       "text": "陆沉渊拿起玉簪。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1400,7 +1561,8 @@
       "text": "玉簪入手的一瞬，他胸口玄骨猛然发烫。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1408,7 +1570,8 @@
       "text": "骨镜中的灰黑锁纹裂开第二道缝，暗金光芒冲出，竟在祠堂地面映出一幅残缺地图。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1416,7 +1579,8 @@
       "text": "地图只出现三息。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1424,7 +1588,8 @@
       "text": "陆沉渊却看清了一个地名。",
       "kind": "narration",
       "speaker": "",
-      "background": "sacrifice_hall",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1434,7 +1599,8 @@
       "text": "青岚城外，寒鸦岭。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1442,15 +1608,17 @@
       "text": "而在地图最深处，标着两个血色小字。",
       "kind": "narration",
       "speaker": "",
-      "background": "clan_stage",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0004_b0168",
       "text": "“沈墓。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "burial_emperor_plain",
+      "speaker": "陆承远",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1458,7 +1626,8 @@
       "text": "铜门外，脚步声密集逼近。",
       "kind": "narration",
       "speaker": "",
-      "background": "burial_emperor_plain",
+      "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1467,6 +1636,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chengyuan"
       ]
@@ -1475,8 +1645,9 @@
       "id": "ch0004_b0171",
       "text": "“陆沉渊，私杀族老，盗取祖祠秘物。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "陆承远",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1485,8 +1656,9 @@
       "id": "ch0004_b0172",
       "text": "“开门，伏诛。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "lu_family_hall",
+      "overlay": "",
       "characters": []
     }
   ]

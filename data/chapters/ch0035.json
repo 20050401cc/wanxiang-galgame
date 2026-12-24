@@ -9,7 +9,8 @@
       "text": "禁区线后，赤月如血。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -17,7 +18,8 @@
       "text": "陆沉渊踏过石碑的一瞬，身后那道被玄烬残剑压回的缝隙重新合拢，荒原上的嘈杂声像被一层厚重水幕隔开。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -27,7 +29,8 @@
       "text": "他没有立刻深入。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -35,7 +38,8 @@
       "text": "因为脚下的赤色阵纹正在吞血。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -43,7 +47,8 @@
       "text": "禁区并非只有天然规则。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -51,7 +56,8 @@
       "text": "秦无极退走之前捏碎的那枚血色玉符，已经把另一层杀局唤醒。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -59,7 +65,8 @@
       "text": "四周，赤云门弟子结成火煞大阵，十八面赤纹铜镜悬在半空，镜面里映出的不是陆沉渊的身影，而是一道道被扭曲的命数丝线。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -69,7 +76,8 @@
       "text": "秦无极的人也终于露面了。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -77,15 +85,17 @@
       "text": "为首者披着黑金斗篷，面容藏在暗影里，只露出一双冷得近乎无情的眼睛。他站在阵外，手中捏着一枚玉符，玉符上烙着秦氏雷纹。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0010",
       "text": "“陆沉渊，走到这里，已经算你有几分本事。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "speaker": "",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -95,15 +105,17 @@
       "text": "那人声音不大，却借着阵势传入每个人耳中。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0012",
       "text": "“可惜，本事越大，越该死。秦公子说过，你若安分，或许还能留几日性命。你偏偏不肯安分，还敢查赤月秘境的核心区。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -112,14 +124,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0014",
       "text": "“何必与他废话？他身上有秘宝，能在外区连破三关，又能逼得我们提前动手，绝不能给他喘息机会。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "长老",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -128,6 +142,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -137,7 +152,8 @@
       "text": "他身后是禁区深雾。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -145,7 +161,8 @@
       "text": "前方是赤云门火煞大阵，左右两侧是秦无极麾下暗卫，背后是无人敢踏的禁区更深处。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -153,7 +170,8 @@
       "text": "换作任何一个凝脉境修士，此刻都像被推到死路尽头。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -161,7 +179,8 @@
       "text": "偏偏陆沉渊笑了。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -171,7 +190,8 @@
       "text": "“你们倒是把路选得好。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -179,7 +199,8 @@
       "text": "赤衡眼神一沉，“死到临头，还笑得出来？”",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -187,7 +208,8 @@
       "text": "“当然。”陆沉渊缓缓抬起染血的手，指向石碑，“因为你们站的位置，比我更差。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -197,15 +219,17 @@
       "text": "众人一怔。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0024",
       "text": "下一瞬，黑金斗篷人猛地喝道：“动手！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -213,7 +237,8 @@
       "text": "十八面赤纹铜镜同时爆发火光，镜面里的命数丝线骤然收紧。赤云门弟子齐齐结印，火煞从地底涌出，如一条条赤蛇缠向陆沉渊双腿。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -223,7 +248,8 @@
       "text": "同一时间，三名暗卫从阴影里掠出。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -231,7 +257,8 @@
       "text": "他们没有拔剑。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -239,7 +266,8 @@
       "text": "剑早已出鞘。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -247,7 +275,8 @@
       "text": "三道寒芒分别刺向陆沉渊眉心、心口、丹田，角度刁钻，速度快到只剩残影。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -257,7 +286,8 @@
       "text": "陆沉渊没有躲。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -267,7 +297,8 @@
       "text": "或者说，他只退了半步。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -275,7 +306,8 @@
       "text": "半步之后，他的后脚踩在禁区线内。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -283,7 +315,8 @@
       "text": "轰！",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -291,7 +324,8 @@
       "text": "禁区石碑猛然震颤，赤月光芒骤然暗了一瞬。所有人只觉得耳边响起一声沉闷古钟，心神被狠狠撞了一下。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -299,7 +333,8 @@
       "text": "三名暗卫的剑锋距离陆沉渊只剩寸许，却在那一刻停住。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -309,7 +344,8 @@
       "text": "不是他们想停。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -317,7 +353,8 @@
       "text": "而是禁区线内伸出三只无形大手，精准扣住了他们的脖颈。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -325,7 +362,8 @@
       "text": "三名凝脉暗卫眼中同时浮现惊恐。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -333,15 +371,17 @@
       "text": "“不可能！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0040",
       "text": "黑金斗篷人脸色大变：“禁区之力为何只镇他们，不镇你？”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "ancient_battlefield",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -349,7 +389,8 @@
       "text": "陆沉渊眸光平静，掌心一道淡金符纹微微闪烁。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -359,7 +400,8 @@
       "text": "那是他先前在第三座断碑前，用震惊值换来的借势标记。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -367,7 +409,8 @@
       "text": "万象借势系统冷冰冰的提示在他脑海中响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -375,7 +418,8 @@
       "text": "【检测到赤月禁区残存古禁：噬命线。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -383,7 +427,8 @@
       "text": "【检测到敌方强行借阵抽取宿主命数，因果链成立。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -391,7 +436,8 @@
       "text": "【可借势目标：赤月禁区边界规则。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -399,7 +445,8 @@
       "text": "【消耗因果点一百二十，可将敌方攻击判定为越线侵扰。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -407,7 +454,8 @@
       "text": "陆沉渊早在被逼到这里之前，就已经选择了借势。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -417,7 +465,8 @@
       "text": "他从来不是被追到绝路。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -425,7 +474,8 @@
       "text": "他是把这些人引到判词落下的位置。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -433,7 +483,8 @@
       "text": "“你们动了我的命数。”陆沉渊淡淡道，“禁区不管我，却要管你们。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -443,7 +494,8 @@
       "text": "他五指一握。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -451,15 +503,17 @@
       "text": "三名暗卫喉骨同时爆碎，整个人被无形大力提起，像三具破布袋一样砸向赤火大阵。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0054",
       "text": "赤衡怒吼：“稳阵！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -467,7 +521,8 @@
       "text": "可已经晚了。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -475,7 +530,8 @@
       "text": "三名暗卫的尸身撞入火煞阵眼，原本整齐的赤纹铜镜有三面当场裂开，阵势缺口暴露。陆沉渊脚下赤纹涌动，一步踏出，身形如锋刃切入缺口。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -485,7 +541,8 @@
       "text": "赤云门弟子仓促变阵。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -493,7 +550,8 @@
       "text": "陆沉渊掌心脉力凝成灰金色漩涡，反手一掌拍在最近一面铜镜之上。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -503,7 +561,8 @@
       "text": "咔嚓！",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -511,7 +570,8 @@
       "text": "铜镜碎裂。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -519,7 +579,8 @@
       "text": "镜中命数丝线崩断，赤云门弟子齐齐吐血。有人惊恐地发现，自己体内的灵力竟顺着阵纹倒灌而出，反被陆沉渊脚下那道赤色禁线吞噬。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -528,16 +589,18 @@
       "id": "ch0035_b0062",
       "text": "“他在借禁区的势！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "speaker": "弟子",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0063",
       "text": "“退！快退！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "speaker": "",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -545,7 +608,8 @@
       "text": "赤衡脸色铁青，抬手祭出一枚赤色骨铃。骨铃一响，四周火煞化作一头三丈高的炎兽，张口朝陆沉渊咬来。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -555,7 +619,8 @@
       "text": "这头炎兽不是真兽，却有凝脉后期的威势。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -563,7 +628,8 @@
       "text": "寻常凝脉中期碰上，连一息都撑不住。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -571,7 +637,8 @@
       "text": "陆沉渊只是抬头，眼底浮现一抹冰冷光芒。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -581,7 +648,8 @@
       "text": "“万象借势系统，兑换显圣。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -589,7 +657,8 @@
       "text": "【当前显圣值：充足。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -597,7 +666,8 @@
       "text": "【可触发小范围显圣：赤月照身。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -605,15 +675,17 @@
       "text": "【是否触发？】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
       "id": "ch0035_b0072",
       "text": "“触发。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "speaker": "",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -622,6 +694,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -630,6 +703,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -638,6 +712,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -647,7 +722,8 @@
       "text": "血光之中，他衣袍猎猎，伤口以肉眼可见的速度止血，脚下禁区线如活物般延伸，绕着他形成一圈古老符纹。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -655,7 +731,8 @@
       "text": "炎兽扑到他面前的一瞬，陆沉渊一拳轰出。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -665,7 +742,8 @@
       "text": "拳势并不华丽。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -673,7 +751,8 @@
       "text": "可这一拳借了赤月之压，借了禁区之规，借了敌方大阵反噬之因。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -681,7 +760,8 @@
       "text": "炎兽哀鸣着崩碎，火焰倒卷回赤衡身前。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -689,15 +769,17 @@
       "text": "赤衡被震得连退七步，胸口衣襟炸开，露出一道焦黑拳印。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0082",
       "text": "“这不可能！”赤衡嘶声道，“你只是凝脉初期，凭什么压我？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "speaker": "",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -705,7 +787,8 @@
       "text": "陆沉渊迈步而来。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -715,7 +798,8 @@
       "text": "“凭你欠账。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -723,7 +807,8 @@
       "text": "“凭赤云门替秦无极做刀。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -732,6 +817,7 @@
       "kind": "dialogue",
       "speaker": "陆沉渊",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -740,6 +826,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -748,38 +835,43 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0089",
       "text": "“那是什么？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0090",
       "text": "“有人在禁区线显圣！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "speaker": "",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0091",
       "text": "“赤月秘境开了这么多年，从未有人能借赤月现身！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0092",
       "text": "“那是陆沉渊！我见过他的背影！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -790,6 +882,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -797,7 +890,8 @@
       "text": "系统提示密集响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -805,7 +899,8 @@
       "text": "【震惊值增加。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -813,7 +908,8 @@
       "text": "【检测到多人认知崩塌，显圣值增加。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -821,7 +917,8 @@
       "text": "【检测到赤云门弟子心防破裂，因果点增加。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -829,7 +926,8 @@
       "text": "陆沉渊眼神没有波动。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -839,7 +937,8 @@
       "text": "他要的不是被人看见。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -847,7 +946,8 @@
       "text": "他要的是借所有人的眼睛，把这一场清算刻进赤月秘境。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -855,7 +955,8 @@
       "text": "黑金斗篷人终于不再观望，玉符被他捏碎。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -863,15 +964,17 @@
       "text": "雷光冲天而起。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0103",
       "text": "“陆沉渊，你以为只有你能借势？”他冷声道，“秦公子早知你有诡异手段，这枚天雷符，专为你备下！”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "speaker": "",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -881,7 +984,8 @@
       "text": "轰隆！",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -890,6 +994,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -900,14 +1005,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0107",
       "text": "赤衡眼中重新燃起凶光：“好！天雷落下，看你如何借禁区！”",
-      "kind": "narration",
+      "kind": "dialogue",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -915,7 +1022,8 @@
       "text": "陆沉渊停下脚步。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -925,7 +1033,8 @@
       "text": "雷光映在他脸上，照得他神情异常清晰。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -933,7 +1042,8 @@
       "text": "“你们还没懂。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -941,7 +1051,8 @@
       "text": "他抬起左手，掌心那道淡金符纹已经变成赤金色。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -949,7 +1060,8 @@
       "text": "“我借的不是某一道禁区规则。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -957,7 +1069,8 @@
       "text": "“我借的是你们所有人的杀意。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -965,7 +1078,8 @@
       "text": "系统提示再次响起。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -973,7 +1087,8 @@
       "text": "【检测到秦氏天雷符引动外来规则。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -981,7 +1096,8 @@
       "text": "【检测到赤月秘境核心区排斥外来雷法。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -989,7 +1105,8 @@
       "text": "【检测到敌方杀意、阵势、秘境规则三方冲突。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -997,7 +1114,8 @@
       "text": "【可触发大范围显圣：万象清算。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1005,7 +1123,8 @@
       "text": "【是否触发？】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1013,7 +1132,8 @@
       "text": "陆沉渊嘴角微扬。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1023,7 +1143,8 @@
       "text": "“触发。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1032,6 +1153,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1040,6 +1162,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1048,6 +1171,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1056,6 +1180,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1064,6 +1189,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1071,7 +1197,8 @@
       "text": "随后，一道道金赤色因果线从虚空中浮现。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1079,7 +1206,8 @@
       "text": "赤云门弟子身上缠着红线，红线连向赤衡，又从赤衡背后连向黑金斗篷人，最后一路延伸到远方某座被云雾遮蔽的山峰虚影。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1087,31 +1215,35 @@
       "text": "那山峰之上，一道模糊人影端坐高台，虽看不清面容，却有无数雷纹环绕。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0130",
       "text": "有人失声喊道：“那是秦无极的因果影！”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "causality_debt_ledger",
+      "kind": "dialogue",
+      "speaker": "众人",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0131",
       "text": "“赤云门真的受他指使！”",
       "kind": "dialogue",
-      "speaker": "",
-      "background": "causality_debt_ledger",
+      "speaker": "众人",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0132",
       "text": "“他们围杀陆沉渊，不是临时起意，是早有布局！”",
       "kind": "dialogue",
-      "speaker": "",
-      "background": "causality_debt_ledger",
+      "speaker": "众人",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1121,7 +1253,8 @@
       "text": "大范围显圣之下，所有藏在暗处的算计，都被赤月光辉照得无所遁形。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1129,7 +1262,8 @@
       "text": "林清雪站在更远处的一片断崖后，白衣被风吹起，眼神复杂。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1139,7 +1273,8 @@
       "text": "她原本只是跟随暗线而来，想确认秦无极究竟布了什么局。可当因果线显化时，她的手指猛然收紧。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1147,7 +1282,8 @@
       "text": "因为她看见自己脚边，也有一条极细的银线。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1155,7 +1291,8 @@
       "text": "那条银线没有连向陆沉渊。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1165,15 +1302,17 @@
       "text": "却连向了秦无极的人。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0139",
       "text": "林清雪脸色微白，低声道：“他连我也算进去了……”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "lin_family_hall",
+      "kind": "dialogue",
+      "speaker": "林清雪",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1183,7 +1322,8 @@
       "text": "战场中央，雷霆终于落下。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1191,7 +1331,8 @@
       "text": "但它没有劈中陆沉渊。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1201,7 +1342,8 @@
       "text": "因为赤月秘境的排斥规则被因果显圣彻底激发，外来雷法被判为侵界之力。那道原本要灭杀陆沉渊的天雷，在半空猛然折转，劈向黑金斗篷人。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1211,7 +1353,8 @@
       "text": "“不！”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1219,7 +1362,8 @@
       "text": "黑金斗篷人仓促祭出护符，雷光却带着赤月禁区的清算之力，一击击穿他的护体灵光。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1227,7 +1371,8 @@
       "text": "斗篷炸碎。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1235,15 +1380,17 @@
       "text": "他露出一张苍白的脸，眉心有秦氏奴印。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0147",
       "text": "“秦公子不会放过你……”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "speaker": "",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1251,7 +1398,8 @@
       "text": "话未说完，第二道反噬雷光落下，将他整个人劈成焦黑。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1259,7 +1407,8 @@
       "text": "赤衡瞳孔骤缩。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1267,7 +1416,8 @@
       "text": "秦氏暗卫已死，天雷符反噬，火煞大阵崩了大半。可他毕竟是赤云门长老，反应极快，转身就要逃。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1275,7 +1425,8 @@
       "text": "陆沉渊看都没看他，伸手朝虚空一抓。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1285,7 +1436,8 @@
       "text": "那些显化出的因果线像锁链一样收紧，直接缠住赤衡四肢。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1293,7 +1445,8 @@
       "text": "“你刚才说，何必废话。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1301,7 +1454,8 @@
       "text": "陆沉渊一步步走近。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1309,9 +1463,10 @@
     {
       "id": "ch0035_b0155",
       "text": "赤衡脸色惨白，强撑着怒吼：“陆沉渊，你敢杀我，赤云门必与你不死不休！”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "causality_debt_ledger",
+      "kind": "dialogue",
+      "speaker": "陆沉渊",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1321,7 +1476,8 @@
       "text": "陆沉渊停在他面前，眼神漠然。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1331,7 +1487,8 @@
       "text": "“赤云门已经欠我一笔。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1339,7 +1496,8 @@
       "text": "“你只是第一笔利息。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1347,7 +1505,8 @@
       "text": "他一掌落下。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1355,7 +1514,8 @@
       "text": "赤衡胸口塌陷，整个人砸入崩裂的阵眼，残存火煞瞬间倒灌，将他烧成灰烬。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1363,7 +1523,8 @@
       "text": "赤云门弟子彻底崩溃。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1371,7 +1532,8 @@
       "text": "有人跪地求饶，有人转身逃命，有人疯狂撕扯身上的因果线，却发现那线并不会因为恐惧而断。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1379,7 +1541,8 @@
       "text": "陆沉渊没有滥杀。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1389,7 +1552,8 @@
       "text": "他只看向那些因果线最粗、杀意最重的人。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1397,7 +1561,8 @@
       "text": "每一掌落下，都是一笔账被划掉。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1405,7 +1570,8 @@
       "text": "每一道惨叫响起，远处观战者心中的震惊便更深一层。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1413,7 +1579,8 @@
       "text": "这不是普通反杀。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1421,7 +1588,8 @@
       "text": "这是当着所有人的面，把围杀者的布局、靠山、动机和死因一并清算。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1430,6 +1598,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1437,15 +1606,17 @@
       "text": "所有人都看见了那道站在禁区线前的身影。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0171",
       "text": "有人低声喃喃：“今日之后，谁还敢说陆沉渊只是陆家弃子？”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "clan_stage",
+      "kind": "dialogue",
+      "speaker": "众人",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1454,8 +1625,9 @@
       "id": "ch0035_b0172",
       "text": "“弃子？”旁边一名散修咽了口唾沫，“你见过能让赤月显圣的弃子？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "shock_value_surge",
+      "speaker": "众人",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1463,7 +1635,8 @@
       "text": "系统提示几乎连成一片。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1471,7 +1644,8 @@
       "text": "【检测到赤月秘境内多方势力认知改写，万象清算显圣完成。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1479,7 +1653,8 @@
       "text": "【评价：小成。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1487,7 +1662,8 @@
       "text": "陆沉渊站在满地碎镜与灰烬之间，气息虽有起伏，眼神却越发清明。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1497,7 +1673,8 @@
       "text": "他没有沉浸在胜利里。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1505,7 +1682,8 @@
       "text": "因为他看见，在因果线显化的尽头，秦无极那道模糊影子似乎微微抬头，隔着秘境、隔着无数云雾，朝他看了一眼。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1513,7 +1691,8 @@
       "text": "那眼神并不愤怒。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1521,7 +1700,8 @@
       "text": "反而带着一丝审视。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1529,7 +1709,8 @@
       "text": "像是在确认一枚棋子是否终于值得上桌。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1537,7 +1718,8 @@
       "text": "陆沉渊冷笑。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1547,7 +1729,8 @@
       "text": "“秦无极。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1555,7 +1738,8 @@
       "text": "“上一世你让别人替你出手，这一世还想躲在云后？”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1563,7 +1747,8 @@
       "text": "他抬手一挥，赤月光辉斩断虚空中的雷纹因果影。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1571,7 +1756,8 @@
       "text": "远方山峰虚影崩碎。",
       "kind": "narration",
       "speaker": "",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1580,6 +1766,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1588,14 +1775,16 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0189",
       "text": "“有意思。”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
+      "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1604,6 +1793,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1612,6 +1802,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1620,6 +1811,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1627,7 +1819,8 @@
       "text": "禁区线前，陆沉渊收回目光。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1637,7 +1830,8 @@
       "text": "赤月显圣渐渐散去，禁区石碑恢复死寂。幸存者们无人敢靠近，只能远远望着他。",
       "kind": "narration",
       "speaker": "",
-      "background": "shock_value_surge",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1645,7 +1839,8 @@
       "text": "林清雪从断崖后走出半步，又停住。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1655,7 +1850,8 @@
       "text": "她看见陆沉渊的视线落在她藏身的方向。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1665,7 +1861,8 @@
       "text": "那一瞬间，她几乎以为自己已经暴露所有心思。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1673,7 +1870,8 @@
       "text": "但陆沉渊只是淡淡看了她一眼，随后转身，迈向禁区更深处。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1683,23 +1881,26 @@
       "text": "禁区线后的雾气翻滚，像一张吞人的口。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0200",
       "text": "远处有人惊呼：“他还要进去？”",
-      "kind": "narration",
-      "speaker": "",
-      "background": "ancient_battlefield",
+      "kind": "dialogue",
+      "speaker": "众人",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
       "id": "ch0035_b0201",
       "text": "“刚经历围杀，还敢入禁区？”",
       "kind": "dialogue",
-      "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "speaker": "众人",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1707,7 +1908,8 @@
       "text": "陆沉渊没有回头。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1717,7 +1919,8 @@
       "text": "因为系统在他耳边弹出新的提示。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1725,7 +1928,8 @@
       "text": "【万象清算显圣牵动前世因果残片。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "causality_debt_ledger",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1733,7 +1937,8 @@
       "text": "【检测到禁区深处存在宿主前世死亡链一角。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1741,7 +1946,8 @@
       "text": "【建议进入。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_interface",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1749,7 +1955,8 @@
       "text": "【警告：残影将触发高强度心神冲击。】",
       "kind": "system",
       "speaker": "万象借势系统",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "system_interface",
       "characters": []
     },
     {
@@ -1757,7 +1964,8 @@
       "text": "陆沉渊脚步停了半息。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1767,7 +1975,8 @@
       "text": "前世。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1775,7 +1984,8 @@
       "text": "死亡链。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1783,7 +1993,8 @@
       "text": "他眼底冷意骤然沉下去。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1791,7 +2002,8 @@
       "text": "上一世的很多事，他记得不完整。",
       "kind": "narration",
       "speaker": "",
-      "background": "system_mission_panel",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1799,7 +2011,8 @@
       "text": "他记得陆镇南的沉默，记得陆家夜里的血，记得林清雪那双复杂到近乎破碎的眼睛，记得秦无极高坐云端时的淡然。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lin_qingxue"
       ]
@@ -1809,7 +2022,8 @@
       "text": "却有一段最关键的记忆，像被人生生挖掉。",
       "kind": "narration",
       "speaker": "",
-      "background": "lin_family_hall",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1817,7 +2031,8 @@
       "text": "现在，赤月禁区告诉他，答案的一角就在前方。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1825,7 +2040,8 @@
       "text": "陆沉渊握紧拳头，伤口再次渗血。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": [
         "lu_chenyuan"
       ]
@@ -1835,7 +2051,8 @@
       "text": "“那就看清楚。”",
       "kind": "dialogue",
       "speaker": "陆沉渊",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1843,7 +2060,8 @@
       "text": "他踏入雾中。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1852,6 +2070,7 @@
       "kind": "narration",
       "speaker": "",
       "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     },
     {
@@ -1859,7 +2078,8 @@
       "text": "而禁区深处，一面早已蒙尘的黑色古镜，缓缓亮起。",
       "kind": "narration",
       "speaker": "",
-      "background": "ancient_battlefield",
+      "background": "sect_trial_realm",
+      "overlay": "",
       "characters": []
     }
   ]
